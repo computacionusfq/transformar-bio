@@ -1,0 +1,24 @@
+/*******************************
+     User Global Variables
+*******************************/
+@fontName: 'Plus Jakarta Sans';
+@pageBackground: #f6f9f8;
+
+@primaryColor   : @green;
+@secondaryColor : #f6f9f8;
+
+@red            : #B03060;
+@orange         : #FE9A76;
+@yellow         : #FFD700;
+@olive          : #32CD32;
+
+@green          : #26d07c;
+@teal           : #98f5bf;
+@blue           : #5564fa;
+@black          : #222223;
+@grey           : #c3d7ee;
+
+@violet         : #EE82EE;
+@purple         : #B413EC;
+@pink           : #FF1493;
+@brown          : #A52A2A;

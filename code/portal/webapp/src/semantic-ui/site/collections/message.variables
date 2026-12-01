@@ -1,0 +1,13 @@
+/*******************************
+    User Variable Overrides
+*******************************/
+
+@headerFontSize: 14px;
+
+/* Info Message */
+@infoBackgroundColor: #F6F9F8;
+@infoTextColor: #324D41;
+@infoHeaderColor: @infoTextColor;
+@infoBoxShadow: 0px 0px 0px 1px #AFCFC2 inset, 0px 0px 0px 0px #AFCFC2;
+
+@headerParagraphDistance: 1em;

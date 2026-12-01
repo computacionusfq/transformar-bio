@@ -1,0 +1,46 @@
+# Site Information
+site_name: Webapp Documentation
+site_description: Documentation for Transformar's Webapp.
+site_author: USFQ-BID
+site_url: https://el-bid.github.io/transformar-docs/webapp/
+
+# Theme Customization
+theme:
+  name: gitbook
+  language: en
+  direction: ltr
+
+# Extras
+extra_css:
+  - stylesheets/extra.css
+
+# Extensions
+markdown_extensions:
+  - toc:
+      permalink: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:pymdownx.emoji.twemoji
+      emoji_generator: !!python/name:pymdownx.emoji.to_svg
+  - pymdownx.mark
+  - pymdownx.tabbed
+  - pymdownx.tasklist
+  - pymdownx.betterem
+  - pymdownx.highlight
+  - pymdownx.superfences
+
+# Plugins
+plugins:
+  - minify:
+      minify_html: true
+  - git-revision-date-localized:
+      type: date
+
+# Navigation
+nav:
+  - Home: index.md
+  - Development:
+    - Developing Locally: development/developing-locally.md
+    - Scripts: development/scripts.md
+    - Code Style: development/code-style.md
+  - Deployment:
+    - Deploying to AWS: deployment/aws-deploy.md

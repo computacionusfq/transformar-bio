@@ -1,0 +1,46 @@
+name: Publish Site (Reusable)
+
+on:
+  workflow_call:
+    inputs:
+      subsite:
+        description: Name of the mkdocs subsite to build and publish. 
+        required: true
+        type: string
+
+jobs:
+  publish:
+    name: Build & Publish
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ./${{ inputs.subsite }}
+
+    steps:
+      - name: Checkout the Repository
+        uses: actions/checkout@v2
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v2
+        with:
+          python-version: 3.x
+
+      - name: Install Dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build Site
+        run: mkdocs build --clean
+
+      - name: Publish Site
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: public
+          publish_dir: ./${{ inputs.subsite }}/site
+          destination_dir: ${{ inputs.subsite }}/
+          enable_jekyll: false
+          allow_empty_commit: true
+          commit_message: ${{ github.event.head_commit.message }}
+

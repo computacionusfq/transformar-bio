@@ -1,0 +1,2171 @@
+[
+ {
+  "id_transformation": 169,
+  "language": "en",
+  "portal": {
+   "id_transformation": 169,
+   "id_language": 1,
+   "status": "CHANGES_REQUESTED",
+   "created_at": "2025-04-28T14:05:51.987-05:00",
+   "original_language": false,
+   "basic_information": {
+    "producing_species_name": "Manihot esculenta; Hevea brasiliensis",
+    "common_names": [
+     "yuca (Manihot esculenta)",
+     "cassava",
+     "shiringa o caucho (Hevea brasiliensis)"
+    ],
+    "biomass_class": "N",
+    "organic_material_name": "cassava starch and shiringa resin (rubber)",
+    "brief_biomass_description": "Using as raw materials cassava starch (Manihot esculenta), a food in the human diet, and shiringa or rubber resin (Hevea brasiliensis), an important input with industrial and commercial uses, a biodegradable sheet is made for manufacturing bags of biodegradable biomaterial. It is an alternative to conventional synthetic plastic that, according to the author, degrades in water in 15 minutes and in compost in 35 days, and withstands 5 kg.",
+    "current_uses_or_transformations": [
+     "Human consumption: starch is extracted from cassava",
+     "Industrial and commercial use of rubber: the sap (plant resin) is extracted from shiringa",
+     "Biodegradable biomaterial sheet at TRL 5; patent pending in Peru"
+    ],
+    "current_negative_impact": "No",
+    "source_type": "Agricultural crops",
+    "source_class": "Vegetables and certain roots and tubers; edible",
+    "source_sub_class": "Starch crops",
+    "trl_eu": "TLR5: Technology validated in relevant environment",
+    "location": {
+     "name": "Peru",
+     "short_name": "PE"
+    }
+   },
+   "transformation_process": {
+    "developed_technologies": [
+     "Acid hydrolysis of the cassava starch with HCl and neutralization with sodium bicarbonate",
+     "Gelatinization at 60 °C with glycerol as plasticizer",
+     "Incorporation of shiringa resin dissolved in ethanol",
+     "Casting in glass molds and oven drying at 60 °C"
+    ],
+    "products_or_services": [
+     "Biodegradable sheet"
+    ],
+    "industrial_applications": [
+     "packaging companies",
+     "industry",
+     "agro-industry",
+     "bakeries"
+    ],
+    "associated_pollutants": [
+     "no"
+    ],
+    "patents_associated": "yes",
+    "licenses_emitted": "no",
+    "free_access": "no",
+    "brief_description": "Production of biomaterial sheets and biodegradable bags from cassava starch (Manihot esculenta) and shiringa plant resin (Hevea brasiliensis). The starch is prepared by acid hydrolysis with HCl, neutralization with sodium bicarbonate and repeated washing; it is then dissolved in water and heated to 60 °C until a viscous gel forms, to which glycerol is added as a plasticizer. Shiringa resin dissolved in ethanol is incorporated, the mixture is poured into glass molds and dried in an oven at 60 °C; the sheets are cut and stored in a dry place. According to the author, the material degrades in water in 15 minutes and in compost in 35 days.",
+    "evidences": [
+     {
+      "evidence_url": "https://www.gob.pe/institucion/itp/noticias/909977-fabrican-bolsas-y-empaques-biodegradables-a-base-de-mucilago-de-yuca-y-pituca",
+      "publishing_year": 2024,
+      "url_description": "News item from the Instituto Tecnológico de la Producción (ITP, Peru), 2024: «Fabrican bolsas y empaques biodegradables a base de mucílago de yuca y pituca» (biodegradable bags and packaging made from cassava and pituca mucilage). The author provides it as evidence of the development of the biomaterial from resources of the Peruvian Amazon: cassava (Manihot esculenta), shiringa (Hevea brasiliensis) and papa huitina (Colocasia esculenta)."
+     }
+    ]
+   },
+   "scalability": {
+    "required_equipment": [
+     "laminator with silicone belt",
+     "trays to form the sheets"
+    ],
+    "required_supplies": [
+     "cassava (Manihot esculenta)",
+     "cassava grater",
+     "energy",
+     "stainless-steel tray"
+    ],
+    "required_skills": [
+     "starch extraction",
+     "experience in collecting plant resin",
+     "laminating-machine operator"
+    ],
+    "min_value": 1000,
+    "min_unit": "kilograms",
+    "max_value": 4000,
+    "max_unit": "kilograms",
+    "logistical_scalability": "yes",
+    "logistical_scalability_challenges": "Promoting the planting of cassava (Manihot esculenta) and the afforestation of shiringa (Hevea brasiliensis), a source of plant resin, in the communities of the Amazon. Planting and growing cassava and shiringa in the communities can take years and involves logistics different from those of producing the starch-and-rubber biofilm.",
+    "economical_scalability": "yes",
+    "economical_scalability_challenges": "with a focus on increasing sales by 20% per year",
+    "technical_scalability": "yes",
+    "technical_scalability_challenges": "Adapting new technologies to produce the biomaterial in laminated sheets and rolls. Peru is one of South America's largest cassava producers, with a projected output of 2.3 million tonnes for 2024, and the Ministry of Agrarian Development and Irrigation (MIDAGRI) is promoting the bioeconomy. The author holds letters of commitment from the native community of Lupuna and the peasant community of Dos de Mayo de Muyuy, in the Amazon basin, to secure year-round production, and is working on commitments with more communities. References: https://es.scribd.com/document/702694094/produccion-de-la-yuca-en-el-Peru · https://www.gob.pe/institucion/midagri/noticias/961305-casacor-peru-2024-midagri-y-mincetur",
+    "geographical_location": null,
+    "annual_availability": 4095,
+    "climate": "Tropical/Subtropical Forest biome"
+   },
+   "sustainability": {
+    "contributes_species_preservation": "The transformation yields a high value-added product, the packaging biofilm, which adds value to cassava and shiringa. According to the author, the sheet degrades in water in 15 minutes, serves as food for fish and is compostable. Video: https://youtu.be/0e5gXBObR2w",
+    "contributes_circular_economy": "It does not contribute to the circular economy in the strict sense, because the product is not made from residues or waste. However, it does contribute to the bioeconomy of the area where the processing plant is located. The material is biodegradable (it breaks down in the environment through the action of microorganisms, water and temperature), which is not the same as being recyclable. The author had described it as biodegradable and recyclable.",
+    "closes_productive_cycle_gap": false,
+    "replaces_materials_fossil_origin": true,
+    "reduces_greenhouse_effect_gasses": true,
+    "sustainable_development_goals": [
+     "Sustainable Cities and Communities",
+     "Life On Land",
+     "Responsible Consumption and Production",
+     "Decent work and economic growth",
+     "Industry, innovation and infrastructure"
+    ]
+   },
+   "market": {
+    "production_estimated_value": 10,
+    "production_estimated_unit": "kilograms",
+    "economical_estimated_value": 20,
+    "economical_estimated_unit": "kilograms",
+    "market_analysis": "Biodegradable products are on the rise in the market today; packaging companies and manufacturers of biodegradable bags and packaging are at the forefront of new products",
+    "structure_costs_analysis": "Costs include: raw-material procurement (collection of cassava starch), processing (extraction of plant resin, starch treatment), labor and logistics, energy and water use, and equipment maintenance.",
+    "referent_region_businesses": [
+     "Asociacion OT del plastico sac",
+     "opac sac",
+     "industria del plastico sac",
+     "almidón peru sac",
+     "panaderia oriental eirl"
+    ],
+    "donors_financing_institutions": [
+     "banco interamericano del desarrollo"
+    ],
+    "production_estimated_currency": {
+     "name": "United States dollar",
+     "unit": "USD"
+    },
+    "economical_estimated_currency": {
+     "name": "United States dollar",
+     "unit": "USD"
+    }
+   },
+   "regulations": {
+    "indigenous_people_logistics": "Native, peasant and rural communities play a key role in the sustainable supply of cassava starch (Manihot esculenta) and plant resin (Hevea brasiliensis). The transformation contributes to the local bioeconomy: it creates jobs for community members, raises their income and improves their quality of life.",
+    "permissions_access_resource": "certificate of origin",
+    "regulations": "environmental certifications and the regulations on the use of natural resources, Law No. 26821",
+    "certifications": "The author provided two certification documents through links to private files, which are not reproduced in the archive.",
+    "quality_risks_standards": "Environmental and climatic conditions at the time of starch production and plant-resin collection, which affect the quality of the final product. According to the expert review, these conditions also affect the crops: cassava growth, yield per hectare and quality (starch content, moisture), as well as shiringa cultivation; all of this bears on obtaining the starch and the resin.",
+    "waste_management": "The author states that no waste is generated. The expert review notes that residues are in fact generated at several stages: growing and harvesting the cassava, washing, peeling, milling, and extracting and drying the starch; the cassava pulp (fiber) also remains, a by-product whose use has not been described. An equivalent analysis is missing for obtaining shiringa resin."
+   },
+   "metadata": {
+    "picture": "https://transformar.bio/static/img/transformations/17.jpg"
+   }
+  },
+  "provenance": {
+   "status": "expert-edited",
+   "portal_status": "CHANGES_REQUESTED",
+   "contribution": "human",
+   "contributor_role": "contributor",
+   "original_language": "es",
+   "reviewed_at": "2026-10-20",
+   "reviewer_role": "expert",
+   "curation_rounds": 3,
+   "curated_at": null,
+   "validated_at": "2026-11-18",
+   "edited_fields": [
+    {
+     "field": "basic_information.producing_species_name",
+     "kind": "expert"
+    },
+    {
+     "field": "basic_information.organic_material_name",
+     "kind": "expert"
+    },
+    {
+     "field": "basic_information.common_names",
+     "kind": "expert"
+    },
+    {
+     "field": "basic_information.brief_biomass_description",
+     "kind": "expert"
+    },
+    {
+     "field": "basic_information.current_uses_or_transformations",
+     "kind": "privacy"
+    },
+    {
+     "field": "transformation_process.brief_description",
+     "kind": "expert"
+    },
+    {
+     "field": "transformation_process.developed_technologies",
+     "kind": "editorial"
+    },
+    {
+     "field": "transformation_process.products_or_services",
+     "kind": "editorial"
+    },
+    {
+     "field": "transformation_process.industrial_applications",
+     "kind": "editorial"
+    },
+    {
+     "field": "transformation_process.evidences",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.technical_scalability_challenges",
+     "kind": "privacy"
+    },
+    {
+     "field": "scalability.logistical_scalability_challenges",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.required_supplies",
+     "kind": "editorial"
+    },
+    {
+     "field": "sustainability.id_sustainable_development_goals",
+     "kind": "expert"
+    },
+    {
+     "field": "sustainability.contributes_species_preservation",
+     "kind": "expert"
+    },
+    {
+     "field": "sustainability.contributes_circular_economy",
+     "kind": "expert"
+    },
+    {
+     "field": "regulations.certifications",
+     "kind": "privacy"
+    },
+    {
+     "field": "regulations.waste_management",
+     "kind": "expert"
+    },
+    {
+     "field": "regulations.quality_risks_standards",
+     "kind": "expert"
+    },
+    {
+     "field": "regulations.indigenous_people_logistics",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.required_equipment",
+     "kind": "expert"
+    },
+    {
+     "field": "market.market_analysis",
+     "kind": "expert"
+    },
+    {
+     "field": "market.structure_costs_analysis",
+     "kind": "expert"
+    }
+   ],
+   "translation": "automatic",
+   "translated_by": "archive",
+   "review_notes": {
+    "transformation_process": "The only documentary evidence is an institutional news item from 2024, not a scientific publication.",
+    "market": "According to the expert review, the cost structure covers processing only (raw material, extraction, equipment maintenance, labor, water and energy): it does not include land, infrastructure, equipment depreciation, permits or business administration. The market analysis sets out no short-, medium- or long-term planning, nor does it state whether the product targets the local, regional, national or international market.",
+    "regulations": "The fate of the cassava pulp (fiber) still needs to be described, along with an equivalent analysis of the residues from obtaining shiringa resin."
+   }
+  }
+ },
+ {
+  "id_transformation": 169,
+  "language": "es",
+  "portal": {
+   "id_transformation": 169,
+   "id_language": 2,
+   "status": "CHANGES_REQUESTED",
+   "created_at": "2025-04-28T14:05:51.987-05:00",
+   "original_language": true,
+   "basic_information": {
+    "producing_species_name": "Manihot esculenta; Hevea brasiliensis",
+    "common_names": [
+     "yuca (Manihot esculenta)",
+     "cassava",
+     "shiringa o caucho (Hevea brasiliensis)"
+    ],
+    "biomass_class": "N",
+    "organic_material_name": "almidón de yuca y resina (caucho) de shiringa",
+    "brief_biomass_description": "Usando como materias primas el almidón de yuca (Manihot esculenta), un alimento de la dieta humana, y la resina de shiringa o caucho (Hevea brasiliensis), un importante insumo de uso industrial y comercial, se elabora una lámina biodegradable para fabricar bolsas de biomaterial biodegradable. Una alternativa al plástico sintético tradicional, que según la contribución original, se degrada en agua en 15 minutos y en compostaje en 35 días, y soporta 5 kg.",
+    "current_uses_or_transformations": [
+     "Consumo humano: de la yuca se extrae el almidón",
+     "Uso industrial y comercial del caucho: de la shiringa se extrae la savia (resina vegetal)",
+     "Lámina de biomaterial biodegradable con TRL 5; patente en trámite en el Perú"
+    ],
+    "current_negative_impact": "NO",
+    "source_type": "Cultivos agrÍcolas",
+    "source_class": "Hortalizas y ciertas raíces y tubérculos; comestible",
+    "source_sub_class": "Cultivos de almidón",
+    "trl_eu": "TLR5: Tecnología validada en el entorno relevante",
+    "location": {
+     "name": "Perú",
+     "short_name": "PE"
+    }
+   },
+   "transformation_process": {
+    "developed_technologies": [
+     "Hidrólisis ácida del almidón de yuca con HCl y neutralización con bicarbonato de sodio",
+     "Gelatinización a 60 °C con glicerol como plastificante",
+     "Incorporación de resina de shiringa disuelta en etanol",
+     "Moldeo en vidrio y secado en estufa a 60 °C"
+    ],
+    "products_or_services": [
+     "Lámina biodegradable"
+    ],
+    "industrial_applications": [
+     "empresas de embalaje",
+     "industrias",
+     "agroindustrias",
+     "panificadoras"
+    ],
+    "associated_pollutants": [
+     "no"
+    ],
+    "patents_associated": "yes",
+    "licenses_emitted": "no",
+    "free_access": "no",
+    "brief_description": "Elaboración de láminas de biomaterial y bolsas biodegradables a partir de almidón de yuca (Manihot esculenta) y resina vegetal de shiringa (Hevea brasiliensis). El almidón se prepara por hidrólisis ácida con HCl, neutralización con bicarbonato de sodio y lavados repetidos; después se disuelve en agua y se calienta a 60 °C hasta obtener un gel viscoso, al que se añade glicerol como plastificante. Se incorpora la resina de shiringa disuelta en etanol, la mezcla se vierte en moldes de vidrio y se seca en estufa a 60 °C; las láminas se cortan y se almacenan en un lugar seco. Según la contribución original, el material se degrada en agua en 15 minutos y en compostaje en 35 días.",
+    "evidences": [
+     {
+      "evidence_url": "https://www.gob.pe/institucion/itp/noticias/909977-fabrican-bolsas-y-empaques-biodegradables-a-base-de-mucilago-de-yuca-y-pituca",
+      "publishing_year": 2024,
+      "url_description": "Noticia del Instituto Tecnológico de la Producción (ITP, Perú), 2024: «Fabrican bolsas y empaques biodegradables a base de mucílago de yuca y pituca». Se aporta como evidencia del desarrollo del biomaterial a partir de recursos de la Amazonía peruana: yuca (Manihot esculenta), shiringa (Hevea brasiliensis) y papa huitina (Colocasia esculenta)."
+     }
+    ]
+   },
+   "scalability": {
+    "required_equipment": [
+     "laminadora con banda de silicona",
+     "bandejas para formar las láminas"
+    ],
+    "required_supplies": [
+     "yuca (Manihot esculenta)",
+     "ralladora de yuca",
+     "energía",
+     "bandeja de acero inoxidable"
+    ],
+    "required_skills": [
+     "extracción del almidón",
+     "experiencia en la recolección de resina vegetal",
+     "operador de la maquina laminadora"
+    ],
+    "min_value": 1000,
+    "min_unit": "kilogramos",
+    "max_value": 4000,
+    "max_unit": "kilogramos",
+    "logistical_scalability": "yes",
+    "logistical_scalability_challenges": "Promover la siembra de yuca (Manihot esculenta) y la forestación de shiringa (Hevea brasiliensis) - resina vegetal, en las comunidades de la Amazonía. La siembra y el cultivo de yuca y de shiringa en las comunidades pueden durar años e implican una logística distinta de la de la obtención de la biopelícula de almidón y caucho.",
+    "economical_scalability": "yes",
+    "economical_scalability_challenges": "con el enfoque aumentar las ventas de 20%  por año",
+    "technical_scalability": "yes",
+    "technical_scalability_challenges": "Adaptación de nuevas tecnologías para la elaboración de biomaterial laminado y embobinado. El Perú es uno de los mayores productores de yuca de Sudamérica, con una producción proyectada de 2,3 millones de toneladas para 2024, y el MIDAGRI está promoviendo e impulsando la bioeconomía. La contribución declara cartas de compromiso de la comunidad nativa de Lupuna y de la comunidad campesina de Dos de Mayo de Muyuy, de la cuenca amazónica, para asegurar la producción durante todo el año, y compromisos en trámite con más comunidades. Referencias: https://es.scribd.com/document/702694094/produccion-de-la-yuca-en-el-Peru · https://www.gob.pe/institucion/midagri/noticias/961305-casacor-peru-2024-midagri-y-mincetur",
+    "geographical_location": null,
+    "annual_availability": 4095,
+    "climate": "Bioma del bosque tropical/subtropical"
+   },
+   "sustainability": {
+    "contributes_species_preservation": "La transformación genera un producto de alto valor agregado, el biofilm para embalaje, lo que valoriza la yuca y la shiringa. Según la contribución original, la lámina se degrada en agua en 15 minutos, sirve de alimento para los peces y es compostable. Video: https://youtu.be/0e5gXBObR2w",
+    "contributes_circular_economy": "No contribuye a la economía circular en sentido estricto, porque el producto no se elabora a partir de residuos o desechos. Sin embargo, sí contribuye a la bioeconomía de la zona donde se ubica la planta procesadora. El material es biodegradable (se degrada en el ambiente por la acción de microorganismos, agua y temperatura), lo que no equivale a que sea reciclable. La contribución original lo describía como biodegradable y reciclable.",
+    "closes_productive_cycle_gap": false,
+    "replaces_materials_fossil_origin": true,
+    "reduces_greenhouse_effect_gasses": true,
+    "sustainable_development_goals": [
+     "Ciudades y Comunidades sostenibles",
+     "Vida de ecosistemas terrestres",
+     "Producción y consumo responsables",
+     "Trabajo Decente y Crecimiento Económico.",
+     "Industria, Innovación e Infraestructuras"
+    ]
+   },
+   "market": {
+    "production_estimated_value": 10,
+    "production_estimated_unit": "kilogramos",
+    "economical_estimated_value": 20,
+    "economical_estimated_unit": "kilogramos",
+    "market_analysis": "hoy en dia los productos biodegradables están en aumento en el mercado las empresas de embalaje fabricantes de bolsas biodegradable, y empaques biodegradable están a la vanguardia de nuevos productos",
+    "structure_costs_analysis": "Los costos incluyen: adquisición de materia prima (recolección de almidon de yuca), procesamiento (extracción de resina vegetal, tratamiento de almidon), mano de obra y logística, uso de energía y agua, mantenimiento del equipo.",
+    "referent_region_businesses": [
+     "Asociacion OT del plastico sac",
+     "opac sac",
+     "industria del plastico sac",
+     "almidón peru sac",
+     "panaderia oriental eirl"
+    ],
+    "donors_financing_institutions": [
+     "banco interamericano del desarrollo"
+    ],
+    "production_estimated_currency": {
+     "name": "Dólar estadounidense",
+     "unit": "USD"
+    },
+    "economical_estimated_currency": {
+     "name": "Dólar estadounidense",
+     "unit": "USD"
+    }
+   },
+   "regulations": {
+    "indigenous_people_logistics": "Las comunidades nativas, campesinas y rurales desempeñan un papel clave en el abastecimiento sostenible de almidón de yuca (Manihot esculenta) y de resina vegetal (Hevea brasiliensis). La transformación contribuye a la bioeconomía local: genera empleo para los habitantes de las comunidades, aumenta sus ingresos y mejora su calidad de vida.",
+    "permissions_access_resource": "certificación de origen",
+    "regulations": "certificaciones ambientales y normativa de aprovechamiento de recurso naturales Ley Nº 26821",
+    "certifications": "La contribución original incluía dos documentos de certificación mediante enlaces a archivos privados, que no se reproducen en el archivo.",
+    "quality_risks_standards": "Condiciones ambientales y climáticas al momento de la elaboración de almidón y recolección de resina vegetal que afectan a la calidad del producto final. Según la revisión experta, esas condiciones afectan también a los cultivos: el crecimiento de la yuca, su rendimiento por hectárea y su calidad (contenido de almidón, humedad), así como el cultivo de la shiringa; todo ello incide en la obtención del almidón y de la resina.",
+    "waste_management": "La contribución original indica que no se generan desechos. La revisión experta señala que sí se generan residuos en varias etapas: el cultivo y la cosecha de la yuca, el lavado, el pelado, la molienda y la extracción y el secado del almidón; queda además la pulpa (fibra) de la yuca, un subproducto cuyo uso no se ha descrito. Falta un análisis equivalente para la obtención de la resina de shiringa."
+   },
+   "metadata": {
+    "picture": "https://transformar.bio/static/img/transformations/17.jpg"
+   }
+  },
+  "provenance": {
+   "status": "expert-edited",
+   "portal_status": "CHANGES_REQUESTED",
+   "contribution": "human",
+   "contributor_role": "contributor",
+   "original_language": "es",
+   "reviewed_at": "2026-10-20",
+   "reviewer_role": "expert",
+   "curation_rounds": 3,
+   "curated_at": null,
+   "validated_at": "2026-11-18",
+   "edited_fields": [
+    {
+     "field": "basic_information.producing_species_name",
+     "kind": "expert"
+    },
+    {
+     "field": "basic_information.organic_material_name",
+     "kind": "expert"
+    },
+    {
+     "field": "basic_information.common_names",
+     "kind": "expert"
+    },
+    {
+     "field": "basic_information.brief_biomass_description",
+     "kind": "expert"
+    },
+    {
+     "field": "basic_information.current_uses_or_transformations",
+     "kind": "privacy"
+    },
+    {
+     "field": "transformation_process.brief_description",
+     "kind": "expert"
+    },
+    {
+     "field": "transformation_process.developed_technologies",
+     "kind": "editorial"
+    },
+    {
+     "field": "transformation_process.products_or_services",
+     "kind": "editorial"
+    },
+    {
+     "field": "transformation_process.industrial_applications",
+     "kind": "editorial"
+    },
+    {
+     "field": "transformation_process.evidences",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.technical_scalability_challenges",
+     "kind": "privacy"
+    },
+    {
+     "field": "scalability.logistical_scalability_challenges",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.required_supplies",
+     "kind": "editorial"
+    },
+    {
+     "field": "sustainability.id_sustainable_development_goals",
+     "kind": "expert"
+    },
+    {
+     "field": "sustainability.contributes_species_preservation",
+     "kind": "expert"
+    },
+    {
+     "field": "sustainability.contributes_circular_economy",
+     "kind": "expert"
+    },
+    {
+     "field": "regulations.certifications",
+     "kind": "privacy"
+    },
+    {
+     "field": "regulations.waste_management",
+     "kind": "expert"
+    },
+    {
+     "field": "regulations.quality_risks_standards",
+     "kind": "expert"
+    },
+    {
+     "field": "regulations.indigenous_people_logistics",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.required_equipment",
+     "kind": "expert"
+    },
+    {
+     "field": "market.market_analysis",
+     "kind": "expert"
+    },
+    {
+     "field": "market.structure_costs_analysis",
+     "kind": "expert"
+    }
+   ],
+   "translation": "original",
+   "translated_by": null,
+   "review_notes": {
+    "transformation_process": "La única evidencia documental es una noticia institucional de 2024, no una publicación científica.",
+    "market": "Según la revisión experta, la estructura de costos solo considera el procesamiento (materia prima, extracción, mantenimiento de equipos, mano de obra, agua y energía): no incluye el terreno, la infraestructura, la amortización de los equipos, los permisos ni la administración del negocio. El análisis de mercado no plantea una planificación a corto, mediano o largo plazo, ni indica si el producto se dirige al mercado local, regional, nacional o internacional.",
+    "regulations": "Falta describir el destino de la pulpa (fibra) de la yuca y hacer un análisis equivalente de los residuos de la obtención de la resina de shiringa."
+   }
+  }
+ },
+ {
+  "id_transformation": 169,
+  "language": "pt",
+  "portal": {
+   "id_transformation": 169,
+   "id_language": 3,
+   "status": "CHANGES_REQUESTED",
+   "created_at": "2025-04-28T14:05:51.987-05:00",
+   "original_language": false,
+   "basic_information": {
+    "producing_species_name": "Manihot esculenta; Hevea brasiliensis",
+    "common_names": [
+     "yuca (Manihot esculenta)",
+     "cassava",
+     "shiringa o caucho (Hevea brasiliensis)"
+    ],
+    "biomass_class": "N",
+    "organic_material_name": "amido de mandioca e resina (borracha) de seringueira",
+    "brief_biomass_description": "Usando como matérias-primas o amido de mandioca (Manihot esculenta), um alimento da dieta humana, e a resina de seringueira ou borracha (Hevea brasiliensis), um importante insumo de uso industrial e comercial, produz-se uma lâmina biodegradável para fabricar sacolas de biomaterial biodegradável. Uma alternativa ao plástico sintético tradicional que, segundo a contribuição original, se degrada na água em 15 minutos e em compostagem em 35 dias, e suporta 5 kg.",
+    "current_uses_or_transformations": [
+     "Consumo humano: da mandioca extrai-se o amido",
+     "Uso industrial e comercial da borracha: da seringueira extrai-se a seiva (resina vegetal)",
+     "Lâmina de biomaterial biodegradável com TRL 5; patente em tramitação no Peru"
+    ],
+    "current_negative_impact": "Não",
+    "source_type": "Culturas agrícolas",
+    "source_class": "Legumes e certas raízes e tubérculos; legumes comestíveis",
+    "source_sub_class": "Culturas de amido",
+    "trl_eu": "TLR5: Tecnologia validada em ambiente relevante",
+    "location": {
+     "name": "Perú",
+     "short_name": "PE"
+    }
+   },
+   "transformation_process": {
+    "developed_technologies": [
+     "Hidrólise ácida do amido de mandioca com HCl e neutralização com bicarbonato de sódio",
+     "Gelatinização a 60 °C com glicerol como plastificante",
+     "Incorporação de resina de seringueira dissolvida em etanol",
+     "Moldagem em vidro e secagem em estufa a 60 °C"
+    ],
+    "products_or_services": [
+     "Lâmina biodegradável"
+    ],
+    "industrial_applications": [
+     "empresas de embalagem",
+     "indústrias",
+     "agroindústrias",
+     "panificadoras"
+    ],
+    "associated_pollutants": [
+     "não"
+    ],
+    "patents_associated": "yes",
+    "licenses_emitted": "no",
+    "free_access": "no",
+    "brief_description": "Produção de lâminas de biomaterial e sacolas biodegradáveis a partir de amido de mandioca (Manihot esculenta) e resina vegetal de seringueira (Hevea brasiliensis). O amido é preparado por hidrólise ácida com HCl, neutralização com bicarbonato de sódio e lavagens repetidas; em seguida é dissolvido em água e aquecido a 60 °C até se obter um gel viscoso, ao qual se adiciona glicerol como plastificante. Incorpora-se a resina de seringueira dissolvida em etanol, a mistura é vertida em moldes de vidro e seca em estufa a 60 °C; as lâminas são cortadas e armazenadas em local seco. Segundo a contribuição original, o material degrada-se na água em 15 minutos e em compostagem em 35 dias.",
+    "evidences": [
+     {
+      "evidence_url": "https://www.gob.pe/institucion/itp/noticias/909977-fabrican-bolsas-y-empaques-biodegradables-a-base-de-mucilago-de-yuca-y-pituca",
+      "publishing_year": 2024,
+      "url_description": "Notícia do Instituto Tecnológico de la Producción (ITP, Peru), 2024: «Fabrican bolsas y empaques biodegradables a base de mucílago de yuca y pituca» (sacolas e embalagens biodegradáveis à base de mucilagem de mandioca e pituca). É apresentada como evidência do desenvolvimento do biomaterial a partir de recursos da Amazônia peruana: mandioca (Manihot esculenta), seringueira (Hevea brasiliensis) e papa huitina (Colocasia esculenta)."
+     }
+    ]
+   },
+   "scalability": {
+    "required_equipment": [
+     "laminadora com esteira de silicone",
+     "bandejas para formar as lâminas"
+    ],
+    "required_supplies": [
+     "mandioca (Manihot esculenta)",
+     "ralador de mandioca",
+     "energia",
+     "bandeja de aço inoxidável"
+    ],
+    "required_skills": [
+     "extração do amido",
+     "experiência na coleta de resina vegetal",
+     "operador da máquina laminadora"
+    ],
+    "min_value": 1000,
+    "min_unit": "quilogramas",
+    "max_value": 4000,
+    "max_unit": "quilogramas",
+    "logistical_scalability": "yes",
+    "logistical_scalability_challenges": "Promover o plantio de mandioca (Manihot esculenta) e o florestamento de seringueira (Hevea brasiliensis), fonte de resina vegetal, nas comunidades da Amazônia. O plantio e o cultivo de mandioca e de seringueira nas comunidades podem durar anos e implicam uma logística diferente da obtenção do biofilme de amido e borracha.",
+    "economical_scalability": "yes",
+    "economical_scalability_challenges": "com o foco em aumentar as vendas em 20% por ano",
+    "technical_scalability": "yes",
+    "technical_scalability_challenges": "Adaptação de novas tecnologias para a produção do biomaterial laminado e em bobinas. O Peru é um dos maiores produtores de mandioca da América do Sul, com uma produção projetada de 2,3 milhões de toneladas para 2024, e o Ministério do Desenvolvimento Agrário e Irrigação (MIDAGRI) está promovendo e impulsionando a bioeconomia. A contribuição declara cartas de compromisso da comunidade nativa de Lupuna e da comunidade camponesa de Dos de Mayo de Muyuy, da bacia amazônica, para assegurar a produção durante todo o ano, e compromissos em tramitação com mais comunidades. Referências: https://es.scribd.com/document/702694094/produccion-de-la-yuca-en-el-Peru · https://www.gob.pe/institucion/midagri/noticias/961305-casacor-peru-2024-midagri-y-mincetur",
+    "geographical_location": null,
+    "annual_availability": 4095,
+    "climate": "Bioma da floresta tropical/subtropical"
+   },
+   "sustainability": {
+    "contributes_species_preservation": "A transformação gera um produto de alto valor agregado, o biofilme para embalagem, o que valoriza a mandioca e a seringueira. Segundo a contribuição original, a lâmina degrada-se na água em 15 minutos, serve de alimento para os peixes e é compostável. Vídeo: https://youtu.be/0e5gXBObR2w",
+    "contributes_circular_economy": "Não contribui para a economia circular em sentido estrito, porque o produto não é feito a partir de resíduos ou rejeitos. No entanto, contribui, sim, para a bioeconomia da região onde se localiza a unidade de processamento. O material é biodegradável (degrada-se no ambiente pela ação de microrganismos, água e temperatura), o que não equivale a ser reciclável. A contribuição original o descrevia como biodegradável e reciclável.",
+    "closes_productive_cycle_gap": false,
+    "replaces_materials_fossil_origin": true,
+    "reduces_greenhouse_effect_gasses": true,
+    "sustainable_development_goals": [
+     "Cidades e comunidades sustentáveis",
+     "Proteger a vida terrestre",
+     "Produção e consumo sustentáveis",
+     "Trabalho digno e crescimento económico",
+     "Indústria, Inovação e Infraestruturas"
+    ]
+   },
+   "market": {
+    "production_estimated_value": 10,
+    "production_estimated_unit": "quilogramas",
+    "economical_estimated_value": 20,
+    "economical_estimated_unit": "quilogramas",
+    "market_analysis": "Hoje os produtos biodegradáveis estão em alta no mercado; as empresas de embalagem e os fabricantes de sacolas e embalagens biodegradáveis estão na vanguarda de novos produtos",
+    "structure_costs_analysis": "Os custos incluem: aquisição de matéria-prima (coleta de amido de mandioca), processamento (extração de resina vegetal, tratamento do amido), mão de obra e logística, uso de energia e água, manutenção do equipamento.",
+    "referent_region_businesses": [
+     "Asociacion OT del plastico sac",
+     "opac sac",
+     "industria del plastico sac",
+     "almidón peru sac",
+     "panaderia oriental eirl"
+    ],
+    "donors_financing_institutions": [
+     "banco interamericano del desarrollo"
+    ],
+    "production_estimated_currency": {
+     "name": "Dólar dos Estados Unidos",
+     "unit": "USD"
+    },
+    "economical_estimated_currency": {
+     "name": "Dólar dos Estados Unidos",
+     "unit": "USD"
+    }
+   },
+   "regulations": {
+    "indigenous_people_logistics": "As comunidades nativas, camponesas e rurais desempenham um papel fundamental no abastecimento sustentável de amido de mandioca (Manihot esculenta) e resina vegetal (Hevea brasiliensis). A transformação contribui para a bioeconomia local: gera emprego para os habitantes das comunidades, aumenta a sua renda e melhora a sua qualidade de vida.",
+    "permissions_access_resource": "certificação de origem",
+    "regulations": "certificações ambientais e normas de aproveitamento de recursos naturais, Lei n.º 26821",
+    "certifications": "A contribuição original incluía dois documentos de certificação por meio de links para arquivos privados, que não são reproduzidos no arquivo.",
+    "quality_risks_standards": "Condições ambientais e climáticas no momento da produção do amido e da coleta da resina vegetal, que afetam a qualidade do produto final. Segundo a revisão especializada, essas condições afetam também os cultivos: o crescimento da mandioca, o seu rendimento por hectare e a sua qualidade (teor de amido, umidade), bem como o cultivo da seringueira; tudo isso incide na obtenção do amido e da resina.",
+    "waste_management": "A contribuição original indica que não são gerados rejeitos. A revisão especializada assinala que são gerados resíduos em várias etapas: o cultivo e a colheita da mandioca, a lavagem, o descascamento, a moagem e a extração e secagem do amido; resta ainda a polpa (fibra) da mandioca, um subproduto cujo uso não foi descrito. Falta uma análise equivalente para a obtenção da resina de seringueira."
+   },
+   "metadata": {
+    "picture": "https://transformar.bio/static/img/transformations/17.jpg"
+   }
+  },
+  "provenance": {
+   "status": "expert-edited",
+   "portal_status": "CHANGES_REQUESTED",
+   "contribution": "human",
+   "contributor_role": "contributor",
+   "original_language": "es",
+   "reviewed_at": "2026-10-20",
+   "reviewer_role": "expert",
+   "curation_rounds": 3,
+   "curated_at": null,
+   "validated_at": "2026-11-18",
+   "edited_fields": [
+    {
+     "field": "basic_information.producing_species_name",
+     "kind": "expert"
+    },
+    {
+     "field": "basic_information.organic_material_name",
+     "kind": "expert"
+    },
+    {
+     "field": "basic_information.common_names",
+     "kind": "expert"
+    },
+    {
+     "field": "basic_information.brief_biomass_description",
+     "kind": "expert"
+    },
+    {
+     "field": "basic_information.current_uses_or_transformations",
+     "kind": "privacy"
+    },
+    {
+     "field": "transformation_process.brief_description",
+     "kind": "expert"
+    },
+    {
+     "field": "transformation_process.developed_technologies",
+     "kind": "editorial"
+    },
+    {
+     "field": "transformation_process.products_or_services",
+     "kind": "editorial"
+    },
+    {
+     "field": "transformation_process.industrial_applications",
+     "kind": "editorial"
+    },
+    {
+     "field": "transformation_process.evidences",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.technical_scalability_challenges",
+     "kind": "privacy"
+    },
+    {
+     "field": "scalability.logistical_scalability_challenges",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.required_supplies",
+     "kind": "editorial"
+    },
+    {
+     "field": "sustainability.id_sustainable_development_goals",
+     "kind": "expert"
+    },
+    {
+     "field": "sustainability.contributes_species_preservation",
+     "kind": "expert"
+    },
+    {
+     "field": "sustainability.contributes_circular_economy",
+     "kind": "expert"
+    },
+    {
+     "field": "regulations.certifications",
+     "kind": "privacy"
+    },
+    {
+     "field": "regulations.waste_management",
+     "kind": "expert"
+    },
+    {
+     "field": "regulations.quality_risks_standards",
+     "kind": "expert"
+    },
+    {
+     "field": "regulations.indigenous_people_logistics",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.required_equipment",
+     "kind": "expert"
+    },
+    {
+     "field": "market.market_analysis",
+     "kind": "expert"
+    },
+    {
+     "field": "market.structure_costs_analysis",
+     "kind": "expert"
+    }
+   ],
+   "translation": "automatic",
+   "translated_by": "archive",
+   "review_notes": {
+    "transformation_process": "A única evidência documental é uma notícia institucional de 2024, não uma publicação científica.",
+    "market": "Segundo a revisão especializada, a estrutura de custos considera apenas o processamento (matéria-prima, extração, manutenção de equipamentos, mão de obra, água e energia): não inclui o terreno, a infraestrutura, a amortização dos equipamentos, as licenças nem a administração do negócio. A análise de mercado não apresenta um planejamento de curto, médio ou longo prazo, nem indica se o produto se destina ao mercado local, regional, nacional ou internacional.",
+    "regulations": "Falta descrever o destino da polpa (fibra) da mandioca e fazer uma análise equivalente dos resíduos da obtenção da resina de seringueira."
+   }
+  }
+ },
+ {
+  "id_transformation": 213,
+  "language": "en",
+  "portal": {
+   "id_transformation": 213,
+   "id_language": 1,
+   "status": "CHANGES_REQUESTED",
+   "created_at": "2025-10-24T12:48:10.279-05:00",
+   "original_language": false,
+   "basic_information": {
+    "producing_species_name": "Quassia amara",
+    "common_names": [
+     "Quassia",
+     "hombre grande",
+     "bitterwood"
+    ],
+    "biomass_class": "N",
+    "organic_material_name": "bark and wood",
+    "brief_biomass_description": "Quassia amara is an evergreen tropical shrub, a non-timber forest species widespread in Central and South America. Its bark, wood and leaves accumulate bitter compounds known as quassinoids, with a wide range of uses in traditional pharmacopoeia.",
+    "current_uses_or_transformations": [
+     "Antimalarial",
+     "digestive",
+     "cosmetic",
+     "insecticide"
+    ],
+    "current_negative_impact": "It is not considered an endangered or protected species.",
+    "source_type": "Plants",
+    "source_class": "Trees and other plants, live; bulbs, roots and the like; cut flowers and ornamental foliage",
+    "source_sub_class": "Tree",
+    "trl_eu": "TLR5: Technology validated in relevant environment",
+    "location": {
+     "name": "Peru",
+     "short_name": "PE"
+    }
+   },
+   "transformation_process": {
+    "developed_technologies": [
+     "Hydroalcoholic extraction",
+     "formulation"
+    ],
+    "products_or_services": [
+     "Biological insecticide for agricultural use."
+    ],
+    "industrial_applications": [
+     "Pest control in agriculture",
+     "Control of the mite Tetranychus urticae",
+     "control of the thrips Frankliniella occidentalis"
+    ],
+    "associated_pollutants": [
+     "No"
+    ],
+    "patents_associated": "yes",
+    "licenses_emitted": "yes",
+    "free_access": "no",
+    "brief_description": "Quassia amara extracts are obtained by hydroalcoholic extraction of the chipped bark and wood.",
+    "evidences": [
+     {
+      "evidence_url": "https://repositorio.catie.ac.cr/handle/11554/3434",
+      "publishing_year": 1995,
+      "url_description": "This document describes the basics of the agronomy and use of Quassia in Central America, including its potential use as a bioinsecticide"
+     },
+     {
+      "evidence_url": "https://patentscope.wipo.int/search/en/WO2024228153",
+      "publishing_year": 2024,
+      "url_description": "This describes the patent for the agricultural formulation developed."
+     },
+     {
+      "evidence_url": "https://doi.org/10.31015/jaefs.2026.3.16",
+      "publishing_year": 2026,
+      "url_description": "“Efficacy of plant-based formulations containing Chrysanthemum cinerariifolium, Cinnamomum zeylanicum, Urtica dioica, Quassia amara and Brassica napus extracts against Spodoptera littoralis (Boisduval, 1833) (Lepidoptera: Noctuidae)”. International Journal of Agriculture, Environment and Food Sciences.",
+      "added_by": "expert-review"
+     },
+     {
+      "evidence_url": "https://doi.org/10.3390/agronomy16202002",
+      "publishing_year": 2026,
+      "url_description": "“Biopesticide Active Substances from Botanical Origin Under the European Phytopharmaceutical Regulation: A Regulatory Outline”. Agronomy.",
+      "added_by": "expert-review"
+     },
+     {
+      "evidence_url": "https://doi.org/10.2174/012210299X471470260814141907",
+      "publishing_year": 2026,
+      "url_description": "“Evaluation of Phytochemical-based Formulations for the Management of Protozoal Infections”. Current Indian Science.",
+      "added_by": "expert-review"
+     },
+     {
+      "evidence_url": "https://doi.org/10.4018/979-8-3373-5821-5.ch003",
+      "publishing_year": 2025,
+      "url_description": "“Amazon Ethnomedicine and Malaria Control in Latin America, Field Based Plant Surveys and Partnership With Indigenous Communities”. In: Natural Antimalarial Drug Discovery and Development in the Global South.",
+      "added_by": "expert-review"
+     },
+     {
+      "evidence_url": "https://doi.org/10.3390/agronomy16050577",
+      "publishing_year": 2026,
+      "url_description": "“The Efficacy of Botanical Insecticides Sold in the EU Against Metopolophium dirhodum, and Their Safety for Aphid Predators Aphidoletes aphidimyza and Chrysoperla carnea”. Agronomy.",
+      "added_by": "expert-review"
+     },
+     {
+      "evidence_url": "https://doi.org/10.1007/s11356-026-38040-z",
+      "publishing_year": 2026,
+      "url_description": "“Exploring oxidative stress and epigenetic biomarkers in bees: insights into health effects of air pollution and diet – a pilot study”. Environmental Science and Pollution Research.",
+      "added_by": "expert-review"
+     }
+    ]
+   },
+   "scalability": {
+    "required_equipment": [
+     "Industrial wood chipper",
+     "Greenhouse",
+     "LED lights"
+    ],
+    "required_supplies": [
+     "Ethanol",
+     "Formulation ingredients"
+    ],
+    "required_skills": [
+     "In vitro culture",
+     "Formulation"
+    ],
+    "min_value": null,
+    "min_unit": null,
+    "max_value": null,
+    "max_unit": null,
+    "logistical_scalability": "no",
+    "logistical_scalability_challenges": "The supply chain needs to be developed to achieve a steady supply of raw material with a stable concentration of the active ingredients.",
+    "economical_scalability": "no",
+    "economical_scalability_challenges": "Producing at a price competitive with agricultural insecticides, including generic neonicotinoids.",
+    "technical_scalability": "yes",
+    "technical_scalability_challenges": "Scaling up a biomass source sufficient to meet demand. A method for the in vitro multiplication of the species is being developed.",
+    "geographical_location": null,
+    "annual_availability": 4095,
+    "climate": "Tropical/Subtropical Forest biome"
+   },
+   "sustainability": {
+    "contributes_species_preservation": "Yes. The species Quassia amara is not considered threatened. However, its industrialization has been difficult given the long wait until harvest, around four years, and the difficulty of extraction.",
+    "contributes_circular_economy": "It does not contribute, because it does not use agricultural or agro-industrial residues: it uses the chipped wood and bark of the whole tree directly.",
+    "closes_productive_cycle_gap": false,
+    "replaces_materials_fossil_origin": true,
+    "reduces_greenhouse_effect_gasses": false,
+    "sustainable_development_goals": [
+     "Responsible Consumption and Production",
+     "Life On Land",
+     "Zero hunger",
+     "Good health and well-being",
+     "Industry, innovation and infrastructure",
+     "Sustainable Cities and Communities"
+    ]
+   },
+   "market": {
+    "production_estimated_value": null,
+    "production_estimated_unit": null,
+    "economical_estimated_value": null,
+    "economical_estimated_unit": null,
+    "market_analysis": "The global biopesticide market is valued at an estimated 3 billion dollars. Depending on the source, the CAGR to 2030 is estimated at between 7% and 14%, while growth in the chemical sector is 4%. The plant-extract segment is highly fragmented, and the main agent used is neem oil, with sales of close to 55 million. It is followed by pyrethrins, with 50 million, and garlic extract, with 23 million.",
+    "structure_costs_analysis": null,
+    "referent_region_businesses": [
+     "STK",
+     "Gowan",
+     "Certis USA"
+    ],
+    "donors_financing_institutions": [
+     "BID",
+     "Accelerator Centre",
+     "The Ganesha Lab"
+    ],
+    "production_estimated_currency": null,
+    "economical_estimated_currency": null
+   },
+   "regulations": {
+    "indigenous_people_logistics": "No indigenous communities were involved. Sourcing for research purposes has been done through registered nurseries.",
+    "permissions_access_resource": "A permit for access to the genetic resource for commercial purposes is required, and the application to the government of Peru is being processed.",
+    "regulations": "Access to genetic resources under the Nagoya Protocol and local legislation for registration.",
+    "certifications": "The crop-protection industry is highly regulated. The main certification required is the sales permit, which generally involves complex studies in three key areas: toxicology, environmental impact and product efficacy. There are three regulatory strands: North America, Europe and Latin America. North America and Europe have no separate categories for bio-inputs, and their differences stem from the risk-based US approach (risk = hazard × exposure), in contrast with the EU's hazard-based approach. Since 2020, Brazil has established itself as a leader in the adoption of biological pest-control agents, which are used on a massive scale in extensive crops such as maize, sugarcane and soybean. This success results not only from first-rate research and technology-transfer programs driven by market demand, but also from the evolution of the legal infrastructure for registration.",
+    "quality_risks_standards": "The efficacy, viability and mixing potential of a pest- and disease-control agent are tied to its formulation. The crude extract can be used, but lower efficacy, possible variations in control and a high cost due to the alcohol used should be expected.",
+    "waste_management": "The waste is not considered hazardous, since the active ingredient is extracted and the residual biomass is compostable."
+   },
+   "metadata": {
+    "picture": "https://transformar.bio/static/img/transformations/11.jpg"
+   }
+  },
+  "provenance": {
+   "status": "expert-edited",
+   "portal_status": "CHANGES_REQUESTED",
+   "contribution": "human",
+   "contributor_role": "contributor",
+   "original_language": "es",
+   "reviewed_at": "2026-10-20",
+   "reviewer_role": "expert",
+   "curation_rounds": 2,
+   "curated_at": null,
+   "validated_at": "2026-11-18",
+   "edited_fields": [
+    {
+     "field": "basic_information.brief_biomass_description",
+     "kind": "expert"
+    },
+    {
+     "field": "transformation_process.evidences",
+     "kind": "expert"
+    },
+    {
+     "field": "regulations.permissions_access_resource",
+     "kind": "expert"
+    },
+    {
+     "field": "sustainability.id_sustainable_development_goals",
+     "kind": "expert"
+    },
+    {
+     "field": "sustainability.contributes_circular_economy",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.min_value",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.max_value",
+     "kind": "expert"
+    },
+    {
+     "field": "market.market_analysis",
+     "kind": "expert"
+    },
+    {
+     "field": "transformation_process.brief_description",
+     "kind": "expert"
+    }
+   ],
+   "translation": "automatic",
+   "translated_by": "archive",
+   "review_notes": {
+    "transformation_process": "The temperature and time conditions of the hydroalcoholic extraction are missing. According to the expert review, the process description is incomplete: it should cover biomass collection, sample preparation (drying, milling, sieving), solvent preparation, extraction conditions and the equipment used. The author's main evidence dates from 1995; the review added six references from 2025 and 2026 and warns that the regulatory status of the extract as a pesticide must be checked in each market (it notes that it is not approved as a pesticide in the United States).",
+    "sustainability": "It is not explained why extraction is difficult.",
+    "market": "The cost estimate is missing."
+   }
+  }
+ },
+ {
+  "id_transformation": 213,
+  "language": "es",
+  "portal": {
+   "id_transformation": 213,
+   "id_language": 2,
+   "status": "CHANGES_REQUESTED",
+   "created_at": "2025-10-24T12:48:10.279-05:00",
+   "original_language": true,
+   "basic_information": {
+    "producing_species_name": "Quassia amara",
+    "common_names": [
+     "Quassia",
+     "hombre grande",
+     "bitterwood"
+    ],
+    "biomass_class": "N",
+    "organic_material_name": "corteza y madera",
+    "brief_biomass_description": "Quassia amara es un arbusto tropical de hoja perenne, una especie forestal no maderable ampliamente extendida en Centro y Sur América. Su corteza, madera y hojas acumulan compuestos amargos conocidos como quasinoides, con un amplio rango de usos en la farmacopea tradicional.",
+    "current_uses_or_transformations": [
+     "Anti-malárico",
+     "digestivo",
+     "cosmético",
+     "insecticida"
+    ],
+    "current_negative_impact": "No se considera una especie en riesgo o protegida.",
+    "source_type": "Plantas",
+    "source_class": "Árboles y otras plantas, vivos; bulbos, raíces y similares; flores cortadas y follaje ornamental",
+    "source_sub_class": "Árbol",
+    "trl_eu": "TLR5: Tecnología validada en el entorno relevante",
+    "location": {
+     "name": "Perú",
+     "short_name": "PE"
+    }
+   },
+   "transformation_process": {
+    "developed_technologies": [
+     "Extracción hidro alcohólica",
+     "formulación"
+    ],
+    "products_or_services": [
+     "Insecticida biológico de uso agrícola."
+    ],
+    "industrial_applications": [
+     "Control de plagas en Agricultura",
+     "Control de ácaros Tetranychus urticae",
+     "control de thrips Frankliniella occidentalis"
+    ],
+    "associated_pollutants": [
+     "No"
+    ],
+    "patents_associated": "yes",
+    "licenses_emitted": "yes",
+    "free_access": "no",
+    "brief_description": "Los extractos de Quassia amara se efectúan mediante extracción hidroalcohólica de la corteza y madera desastillada.",
+    "evidences": [
+     {
+      "evidence_url": "https://repositorio.catie.ac.cr/handle/11554/3434",
+      "publishing_year": 1995,
+      "url_description": "En este documento se describen los aspectos básicos de agronomía y utilización de la Quassia en Centro América, incluyendo su potencial uso como bioinsecticida"
+     },
+     {
+      "evidence_url": "https://patentscope.wipo.int/search/en/WO2024228153",
+      "publishing_year": 2024,
+      "url_description": "Aquí se describe la patente para la formulación agrícola desarrollada."
+     },
+     {
+      "evidence_url": "https://doi.org/10.31015/jaefs.2026.3.16",
+      "publishing_year": 2026,
+      "url_description": "“Efficacy of plant-based formulations containing Chrysanthemum cinerariifolium, Cinnamomum zeylanicum, Urtica dioica, Quassia amara and Brassica napus extracts against Spodoptera littoralis (Boisduval, 1833) (Lepidoptera: Noctuidae)”. International Journal of Agriculture, Environment and Food Sciences.",
+      "added_by": "expert-review"
+     },
+     {
+      "evidence_url": "https://doi.org/10.3390/agronomy16202002",
+      "publishing_year": 2026,
+      "url_description": "“Biopesticide Active Substances from Botanical Origin Under the European Phytopharmaceutical Regulation: A Regulatory Outline”. Agronomy.",
+      "added_by": "expert-review"
+     },
+     {
+      "evidence_url": "https://doi.org/10.2174/012210299X471470260814141907",
+      "publishing_year": 2026,
+      "url_description": "“Evaluation of Phytochemical-based Formulations for the Management of Protozoal Infections”. Current Indian Science.",
+      "added_by": "expert-review"
+     },
+     {
+      "evidence_url": "https://doi.org/10.4018/979-8-3373-5821-5.ch003",
+      "publishing_year": 2025,
+      "url_description": "“Amazon Ethnomedicine and Malaria Control in Latin America, Field Based Plant Surveys and Partnership With Indigenous Communities”. En: Natural Antimalarial Drug Discovery and Development in the Global South.",
+      "added_by": "expert-review"
+     },
+     {
+      "evidence_url": "https://doi.org/10.3390/agronomy16050577",
+      "publishing_year": 2026,
+      "url_description": "“The Efficacy of Botanical Insecticides Sold in the EU Against Metopolophium dirhodum, and Their Safety for Aphid Predators Aphidoletes aphidimyza and Chrysoperla carnea”. Agronomy.",
+      "added_by": "expert-review"
+     },
+     {
+      "evidence_url": "https://doi.org/10.1007/s11356-026-38040-z",
+      "publishing_year": 2026,
+      "url_description": "“Exploring oxidative stress and epigenetic biomarkers in bees: insights into health effects of air pollution and diet – a pilot study”. Environmental Science and Pollution Research.",
+      "added_by": "expert-review"
+     }
+    ]
+   },
+   "scalability": {
+    "required_equipment": [
+     "Desastilladora industrial (Chipper)",
+     "Invernadero",
+     "Luces LED"
+    ],
+    "required_supplies": [
+     "Etanol",
+     "Ingredientes de formulación"
+    ],
+    "required_skills": [
+     "Cultivo in vitro",
+     "Formulación"
+    ],
+    "min_value": null,
+    "min_unit": null,
+    "max_value": null,
+    "max_unit": null,
+    "logistical_scalability": "no",
+    "logistical_scalability_challenges": "Es necesario desarrollar la cadena de suministro para lograr el abastecimiento constante de materia prima con una concentración estable de los principios activos.",
+    "economical_scalability": "no",
+    "economical_scalability_challenges": "Producir a un precio competitivo con insecticidas de uso agrícola, incluyendo genéricos de neonicotinoides.",
+    "technical_scalability": "yes",
+    "technical_scalability_challenges": "Escalar una fuente de biomasa suficiente para abastecer la demanda. Se está desarrollando un método para la multiplicación in vitro de la especie.",
+    "geographical_location": null,
+    "annual_availability": 4095,
+    "climate": "Bioma del bosque tropical/subtropical"
+   },
+   "sustainability": {
+    "contributes_species_preservation": "Si. La especie Quassia amara no está considerada amenazada. Sin embargo, su industrialización ha sido difícil dado el largo tiempo de espera a cosecha, alrededor de los cuatro años, y la dificultad de la extracción.",
+    "contributes_circular_economy": "No contribuye porque no usa residuos agrícolas o agroindustriales, usa directamente la madera y corteza desastilladas del árbol completo.",
+    "closes_productive_cycle_gap": false,
+    "replaces_materials_fossil_origin": true,
+    "reduces_greenhouse_effect_gasses": false,
+    "sustainable_development_goals": [
+     "Producción y consumo responsables",
+     "Vida de ecosistemas terrestres",
+     "Hambre Cero.",
+     "Salud y Bienestar.",
+     "Industria, Innovación e Infraestructuras",
+     "Ciudades y Comunidades sostenibles"
+    ]
+   },
+   "market": {
+    "production_estimated_value": null,
+    "production_estimated_unit": null,
+    "economical_estimated_value": null,
+    "economical_estimated_unit": null,
+    "market_analysis": "El mercado mundial de biopesticidas tiene un valor estimado de 3.000 millones de dólares. Dependiendo de la fuente, el CAGR se estima entre el 7% y el 14% a 2030, mientras que el crecimiento en el sector químico es del 4%. El segmento de extractos vegetales está muy atomizado, y el principal agente usado es el aceite de Neem con ventas cerca a los 55 millones. Le siguen las piretrinas con 50 millones, y el extracto de ajo con 23 millones.",
+    "structure_costs_analysis": null,
+    "referent_region_businesses": [
+     "STK",
+     "Gowan",
+     "Certis USA"
+    ],
+    "donors_financing_institutions": [
+     "BID",
+     "Accelerator Centre",
+     "The Ganesha Lab"
+    ],
+    "production_estimated_currency": null,
+    "economical_estimated_currency": null
+   },
+   "regulations": {
+    "indigenous_people_logistics": "No se involucraron comunidades indígenas. El aprovisionamiento con fines de investigación se ha hecho con viveros registrados.",
+    "permissions_access_resource": "Se requiere un permiso de acceso al recurso genético con fines comerciales y se está tramitando su solicitud al gobierno del Perú.",
+    "regulations": "Acceso a los recursos genéticos bajo el protocolo de Nagoya y legislación local para el registro.",
+    "certifications": "La industria de protección vegetal está altamente regulada. La principal certificación requerida es el permiso de venta y  generalmente implica estudios complejos en tres áreas fundamentales: toxicología, impacto ambiental y eficacia del producto. Se distinguen tres vertientes regulatorias, Norteamérica, Europa y Latinoamérica. Norteamérica y Europa no contemplan categorías separadas para bio insumos, y sus diferencias se derivan del enfoque estadounidense basado en el riesgo (riesgo = peligro x exposición), en contraste con el enfoque de peligro de la UE. A partir de 2020, Brasil se consolidó como líder en la adopción de agentes biológicos de control de plagas que se utilizan masivamente en cultivos extensivos, como maíz, caña de azúcar y soja. Este éxito es resultado no solo de programas de investigación y transferencia de tecnología de primer nivel, basados ​​en la demanda del mercado, sino también de la evolución de la infraestructura legal para el registro.",
+    "quality_risks_standards": "La eficacia, viablidad y potencial de mezcla de un agente de control de plagas y enfermedades están ligadas a la formulación. El extracto crudo puede ser utilizado, pero debe esperarse una menor eficacia, posibles variaciones en el control, y un costo alto debido al alcohol utilizado.",
+    "waste_management": "Los desechos no se consideran peligrosos, dado que el activo se extrae y la biomasa residual es compostable."
+   },
+   "metadata": {
+    "picture": "https://transformar.bio/static/img/transformations/11.jpg"
+   }
+  },
+  "provenance": {
+   "status": "expert-edited",
+   "portal_status": "CHANGES_REQUESTED",
+   "contribution": "human",
+   "contributor_role": "contributor",
+   "original_language": "es",
+   "reviewed_at": "2026-10-20",
+   "reviewer_role": "expert",
+   "curation_rounds": 2,
+   "curated_at": null,
+   "validated_at": "2026-11-18",
+   "edited_fields": [
+    {
+     "field": "basic_information.brief_biomass_description",
+     "kind": "expert"
+    },
+    {
+     "field": "transformation_process.evidences",
+     "kind": "expert"
+    },
+    {
+     "field": "regulations.permissions_access_resource",
+     "kind": "expert"
+    },
+    {
+     "field": "sustainability.id_sustainable_development_goals",
+     "kind": "expert"
+    },
+    {
+     "field": "sustainability.contributes_circular_economy",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.min_value",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.max_value",
+     "kind": "expert"
+    },
+    {
+     "field": "market.market_analysis",
+     "kind": "expert"
+    },
+    {
+     "field": "transformation_process.brief_description",
+     "kind": "expert"
+    }
+   ],
+   "translation": "original",
+   "translated_by": null,
+   "review_notes": {
+    "transformation_process": "Faltan las condiciones de temperatura y tiempo de la extracción hidroalcohólica. Según la revisión experta, la descripción del proceso está incompleta: debería abarcar la recolección de la biomasa, la preparación de la muestra (secado, molienda, tamizado), la preparación del solvente, las condiciones de la extracción y los equipos empleados. La evidencia principal de la contribución es de 1995; la revisión añadió seis referencias de 2025 y 2026 y advierte que la situación regulatoria del extracto como plaguicida debe comprobarse en cada mercado (señala que no está aprobado como plaguicida en los Estados Unidos).",
+    "sustainability": "No se explica por qué es difícil la extracción.",
+    "market": "Falta la estimación de costos."
+   }
+  }
+ },
+ {
+  "id_transformation": 213,
+  "language": "pt",
+  "portal": {
+   "id_transformation": 213,
+   "id_language": 3,
+   "status": "CHANGES_REQUESTED",
+   "created_at": "2025-10-24T12:48:10.279-05:00",
+   "original_language": false,
+   "basic_information": {
+    "producing_species_name": "Quassia amara",
+    "common_names": [
+     "Quassia",
+     "hombre grande",
+     "bitterwood"
+    ],
+    "biomass_class": "N",
+    "organic_material_name": "casca e madeira",
+    "brief_biomass_description": "Quassia amara é um arbusto tropical de folha perene, uma espécie florestal não madeireira amplamente distribuída na América Central e do Sul. A sua casca, madeira e folhas acumulam compostos amargos conhecidos como quassinoides, com ampla gama de usos na farmacopeia tradicional.",
+    "current_uses_or_transformations": [
+     "Antimalárico",
+     "digestivo",
+     "cosmético",
+     "inseticida"
+    ],
+    "current_negative_impact": "Não é considerada uma espécie em risco ou protegida.",
+    "source_type": "Plantas",
+    "source_class": "Árvores vivas e outras plantas; bolbos, raízes e afins; flores cortadas e folhagem ornamental",
+    "source_sub_class": "Árvore",
+    "trl_eu": "TLR5: Tecnologia validada em ambiente relevante",
+    "location": {
+     "name": "Perú",
+     "short_name": "PE"
+    }
+   },
+   "transformation_process": {
+    "developed_technologies": [
+     "Extração hidroalcoólica",
+     "formulação"
+    ],
+    "products_or_services": [
+     "Inseticida biológico de uso agrícola."
+    ],
+    "industrial_applications": [
+     "Controle de pragas na agricultura",
+     "Controle do ácaro Tetranychus urticae",
+     "controle do tripes Frankliniella occidentalis"
+    ],
+    "associated_pollutants": [
+     "Não"
+    ],
+    "patents_associated": "yes",
+    "licenses_emitted": "yes",
+    "free_access": "no",
+    "brief_description": "Os extratos de Quassia amara são obtidos por extração hidroalcoólica da casca e da madeira em lascas.",
+    "evidences": [
+     {
+      "evidence_url": "https://repositorio.catie.ac.cr/handle/11554/3434",
+      "publishing_year": 1995,
+      "url_description": "Este documento descreve os aspectos básicos de agronomia e utilização da Quassia na América Central, incluindo o seu potencial uso como bioinseticida"
+     },
+     {
+      "evidence_url": "https://patentscope.wipo.int/search/en/WO2024228153",
+      "publishing_year": 2024,
+      "url_description": "Aqui se descreve a patente da formulação agrícola desenvolvida."
+     },
+     {
+      "evidence_url": "https://doi.org/10.31015/jaefs.2026.3.16",
+      "publishing_year": 2026,
+      "url_description": "“Efficacy of plant-based formulations containing Chrysanthemum cinerariifolium, Cinnamomum zeylanicum, Urtica dioica, Quassia amara and Brassica napus extracts against Spodoptera littoralis (Boisduval, 1833) (Lepidoptera: Noctuidae)”. International Journal of Agriculture, Environment and Food Sciences.",
+      "added_by": "expert-review"
+     },
+     {
+      "evidence_url": "https://doi.org/10.3390/agronomy16202002",
+      "publishing_year": 2026,
+      "url_description": "“Biopesticide Active Substances from Botanical Origin Under the European Phytopharmaceutical Regulation: A Regulatory Outline”. Agronomy.",
+      "added_by": "expert-review"
+     },
+     {
+      "evidence_url": "https://doi.org/10.2174/012210299X471470260814141907",
+      "publishing_year": 2026,
+      "url_description": "“Evaluation of Phytochemical-based Formulations for the Management of Protozoal Infections”. Current Indian Science.",
+      "added_by": "expert-review"
+     },
+     {
+      "evidence_url": "https://doi.org/10.4018/979-8-3373-5821-5.ch003",
+      "publishing_year": 2025,
+      "url_description": "“Amazon Ethnomedicine and Malaria Control in Latin America, Field Based Plant Surveys and Partnership With Indigenous Communities”. Em: Natural Antimalarial Drug Discovery and Development in the Global South.",
+      "added_by": "expert-review"
+     },
+     {
+      "evidence_url": "https://doi.org/10.3390/agronomy16050577",
+      "publishing_year": 2026,
+      "url_description": "“The Efficacy of Botanical Insecticides Sold in the EU Against Metopolophium dirhodum, and Their Safety for Aphid Predators Aphidoletes aphidimyza and Chrysoperla carnea”. Agronomy.",
+      "added_by": "expert-review"
+     },
+     {
+      "evidence_url": "https://doi.org/10.1007/s11356-026-38040-z",
+      "publishing_year": 2026,
+      "url_description": "“Exploring oxidative stress and epigenetic biomarkers in bees: insights into health effects of air pollution and diet – a pilot study”. Environmental Science and Pollution Research.",
+      "added_by": "expert-review"
+     }
+    ]
+   },
+   "scalability": {
+    "required_equipment": [
+     "Picador industrial de madeira",
+     "Estufa",
+     "Luzes LED"
+    ],
+    "required_supplies": [
+     "Etanol",
+     "Ingredientes de formulação"
+    ],
+    "required_skills": [
+     "Cultivo in vitro",
+     "Formulação"
+    ],
+    "min_value": null,
+    "min_unit": null,
+    "max_value": null,
+    "max_unit": null,
+    "logistical_scalability": "no",
+    "logistical_scalability_challenges": "É necessário desenvolver a cadeia de suprimento para obter um abastecimento constante de matéria-prima com concentração estável dos princípios ativos.",
+    "economical_scalability": "no",
+    "economical_scalability_challenges": "Produzir a um preço competitivo com os inseticidas de uso agrícola, incluindo genéricos de neonicotinoides.",
+    "technical_scalability": "yes",
+    "technical_scalability_challenges": "Escalar uma fonte de biomassa suficiente para atender à demanda. Está sendo desenvolvido um método para a multiplicação in vitro da espécie.",
+    "geographical_location": null,
+    "annual_availability": 4095,
+    "climate": "Bioma da floresta tropical/subtropical"
+   },
+   "sustainability": {
+    "contributes_species_preservation": "Sim. A espécie Quassia amara não é considerada ameaçada. No entanto, a sua industrialização tem sido difícil devido ao longo tempo de espera até a colheita, cerca de quatro anos, e à dificuldade da extração.",
+    "contributes_circular_economy": "Não contribui, porque não utiliza resíduos agrícolas ou agroindustriais: utiliza diretamente a madeira e a casca em lascas da árvore inteira.",
+    "closes_productive_cycle_gap": false,
+    "replaces_materials_fossil_origin": true,
+    "reduces_greenhouse_effect_gasses": false,
+    "sustainable_development_goals": [
+     "Produção e consumo sustentáveis",
+     "Proteger a vida terrestre",
+     "Erradicar a fome",
+     "Saúde de qualidade",
+     "Indústria, Inovação e Infraestruturas",
+     "Cidades e comunidades sustentáveis"
+    ]
+   },
+   "market": {
+    "production_estimated_value": null,
+    "production_estimated_unit": null,
+    "economical_estimated_value": null,
+    "economical_estimated_unit": null,
+    "market_analysis": "O mercado mundial de biopesticidas tem um valor estimado de 3 bilhões de dólares. Dependendo da fonte, o CAGR até 2030 é estimado entre 7% e 14%, enquanto o crescimento no setor químico é de 4%. O segmento de extratos vegetais é muito fragmentado, e o principal agente utilizado é o óleo de neem, com vendas de cerca de 55 milhões. Seguem-se as piretrinas, com 50 milhões, e o extrato de alho, com 23 milhões.",
+    "structure_costs_analysis": null,
+    "referent_region_businesses": [
+     "STK",
+     "Gowan",
+     "Certis USA"
+    ],
+    "donors_financing_institutions": [
+     "BID",
+     "Accelerator Centre",
+     "The Ganesha Lab"
+    ],
+    "production_estimated_currency": null,
+    "economical_estimated_currency": null
+   },
+   "regulations": {
+    "indigenous_people_logistics": "Não houve envolvimento de comunidades indígenas. O abastecimento para fins de pesquisa foi feito com viveiros registrados.",
+    "permissions_access_resource": "É necessária uma licença de acesso ao recurso genético para fins comerciais, e o pedido ao governo do Peru está em tramitação.",
+    "regulations": "Acesso aos recursos genéticos ao abrigo do Protocolo de Nagoia e legislação local para o registro.",
+    "certifications": "A indústria de proteção vegetal é altamente regulada. A principal certificação exigida é a autorização de venda, que geralmente implica estudos complexos em três áreas fundamentais: toxicologia, impacto ambiental e eficácia do produto. Distinguem-se três vertentes regulatórias: América do Norte, Europa e América Latina. A América do Norte e a Europa não preveem categorias separadas para bioinsumos, e as suas diferenças decorrem da abordagem norte-americana baseada no risco (risco = perigo × exposição), em contraste com a abordagem de perigo da UE. A partir de 2020, o Brasil consolidou-se como líder na adoção de agentes biológicos de controle de pragas, utilizados em larga escala em culturas extensivas como milho, cana-de-açúcar e soja. Esse êxito resulta não só de programas de pesquisa e transferência de tecnologia de primeiro nível, baseados na demanda do mercado, mas também da evolução da infraestrutura legal para o registro.",
+    "quality_risks_standards": "A eficácia, a viabilidade e o potencial de mistura de um agente de controle de pragas e doenças estão ligados à formulação. O extrato bruto pode ser utilizado, mas deve-se esperar menor eficácia, possíveis variações no controle e um custo elevado devido ao álcool utilizado.",
+    "waste_management": "Os resíduos não são considerados perigosos, uma vez que o ativo é extraído e a biomassa residual é compostável."
+   },
+   "metadata": {
+    "picture": "https://transformar.bio/static/img/transformations/11.jpg"
+   }
+  },
+  "provenance": {
+   "status": "expert-edited",
+   "portal_status": "CHANGES_REQUESTED",
+   "contribution": "human",
+   "contributor_role": "contributor",
+   "original_language": "es",
+   "reviewed_at": "2026-10-20",
+   "reviewer_role": "expert",
+   "curation_rounds": 2,
+   "curated_at": null,
+   "validated_at": "2026-11-18",
+   "edited_fields": [
+    {
+     "field": "basic_information.brief_biomass_description",
+     "kind": "expert"
+    },
+    {
+     "field": "transformation_process.evidences",
+     "kind": "expert"
+    },
+    {
+     "field": "regulations.permissions_access_resource",
+     "kind": "expert"
+    },
+    {
+     "field": "sustainability.id_sustainable_development_goals",
+     "kind": "expert"
+    },
+    {
+     "field": "sustainability.contributes_circular_economy",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.min_value",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.max_value",
+     "kind": "expert"
+    },
+    {
+     "field": "market.market_analysis",
+     "kind": "expert"
+    },
+    {
+     "field": "transformation_process.brief_description",
+     "kind": "expert"
+    }
+   ],
+   "translation": "automatic",
+   "translated_by": "archive",
+   "review_notes": {
+    "transformation_process": "Faltam as condições de temperatura e tempo da extração hidroalcoólica. Segundo a revisão especializada, a descrição do processo está incompleta: deveria abranger a coleta da biomassa, a preparação da amostra (secagem, moagem, peneiramento), a preparação do solvente, as condições de extração e os equipamentos utilizados. A principal evidência da contribuição é de 1995; a revisão acrescentou seis referências de 2025 e 2026 e adverte que a situação regulatória do extrato como pesticida deve ser verificada em cada mercado (indica que não está aprovado como pesticida nos Estados Unidos).",
+    "sustainability": "Não se explica por que a extração é difícil.",
+    "market": "Falta a estimativa de custos."
+   }
+  }
+ },
+ {
+  "id_transformation": 228,
+  "language": "en",
+  "portal": {
+   "id_transformation": 228,
+   "id_language": 1,
+   "status": "CHANGES_REQUESTED",
+   "created_at": "2026-06-24T09:31:38.906-05:00",
+   "original_language": true,
+   "basic_information": {
+    "producing_species_name": "Musa x paradisiaca",
+    "common_names": [
+     "Banana"
+    ],
+    "biomass_class": "R",
+    "organic_material_name": "banana pseudostem fiber",
+    "brief_biomass_description": "Banana pseudostem, a post-harvest by-product of the banana industry.",
+    "current_uses_or_transformations": [
+     "animal feed",
+     "compost",
+     "fiber for paper, textiles and biodegradable packaging",
+     "substrate for microbial-based products",
+     "culinary ingredient"
+    ],
+    "current_negative_impact": "attracts pests",
+    "source_type": "Agricultural residues",
+    "source_class": "Vegetable textile fibres; paper yarn and woven fabrics of paper yarn",
+    "source_sub_class": "Stalks",
+    "trl_eu": "TLR6: Technology demonstrated in relevant environment",
+    "location": {
+     "name": "Ecuador",
+     "short_name": "EC"
+    }
+   },
+   "transformation_process": {
+    "developed_technologies": [
+     "Cleaning and extraction of banana pseudostem fibers",
+     "Treatment with a 15% NaOH solution to remove lignin",
+     "Treatment with chitosan to enhance mechanical strength",
+     "Drying, spinning into ropes, and weaving into geotextile mats"
+    ],
+    "products_or_services": [
+     "geomat"
+    ],
+    "industrial_applications": [
+     "erosion control blanket"
+    ],
+    "associated_pollutants": [
+     "unknown"
+    ],
+    "patents_associated": "idk",
+    "licenses_emitted": "idk",
+    "free_access": "yes",
+    "brief_description": "Cleaning and extraction of banana pseudostem fibers; treatment with a 15% NaOH solution to remove lignin; treatment with chitosan to enhance mechanical strength; drying, spinning into ropes, and weaving into geotextile mats.",
+    "evidences": [
+     {
+      "evidence_url": "https://doi.org/10.21776/ub.rekayasasipil.2025.019.01.5",
+      "publishing_year": 2025,
+      "url_description": "“Banana Stem Fiber Potential as an Alternative Natural Geosynthetic Material for Soil Reinforcement and Protection”. Rekayasa Sipil, 19(1), 32–38.",
+      "added_by": "expert-review"
+     },
+     {
+      "evidence_url": "https://doi.org/10.3390/jcs10020059",
+      "publishing_year": 2026,
+      "url_description": "“Designing Bio-Hybrid Sandwich Composites: Charpy Impact Performance of Polyester/Glass Systems Reinforced with Musa paradisiaca Fibres”. Journal of Composites Science.",
+      "added_by": "expert-review"
+     },
+     {
+      "evidence_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7197911",
+      "publishing_year": 2026,
+      "url_description": "“Sustainable Extraction and Characterization of Cellulose from Plantain (Musa paradisiaca) Pseudo-stem Collected in Ekpoma, Edo State, Nigeria”. Preprint (SSRN), under review.",
+      "added_by": "expert-review"
+     }
+    ]
+   },
+   "scalability": {
+    "required_equipment": [
+     "The equipment required for scalability has not yet been investigated."
+    ],
+    "required_supplies": [
+     "The inputs necessary for scalability have not yet been investigated."
+    ],
+    "required_skills": [
+     "manual skills and strength"
+    ],
+    "min_value": null,
+    "min_unit": null,
+    "max_value": null,
+    "max_unit": null,
+    "logistical_scalability": "no",
+    "logistical_scalability_challenges": "get access to machines for the extraction of the fibers",
+    "economical_scalability": "idk",
+    "economical_scalability_challenges": "The economic challenges of scalability have not yet been investigated.",
+    "technical_scalability": "no",
+    "technical_scalability_challenges": "Scale-up has not been studied yet.",
+    "geographical_location": null,
+    "annual_availability": 4095,
+    "climate": "Tropical/Subtropical Forest biome"
+   },
+   "sustainability": {
+    "contributes_species_preservation": "Yes: the project converts a by-product of the banana industry into a high value-added product, a geomat (a geotextile used as soil-reinforcement material), promoting the circular bioeconomy in the communities near the processing plant. According to the author, the geomat also promotes plant growth on slopes.",
+    "contributes_circular_economy": "Yes, by transforming the plant waste from banana plantations.",
+    "closes_productive_cycle_gap": true,
+    "replaces_materials_fossil_origin": true,
+    "reduces_greenhouse_effect_gasses": true,
+    "sustainable_development_goals": [
+     "Industry, innovation and infrastructure",
+     "Responsible Consumption and Production",
+     "Decent work and economic growth"
+    ]
+   },
+   "market": {
+    "production_estimated_value": null,
+    "production_estimated_unit": null,
+    "economical_estimated_value": null,
+    "economical_estimated_unit": null,
+    "market_analysis": null,
+    "structure_costs_analysis": null,
+    "referent_region_businesses": null,
+    "donors_financing_institutions": null,
+    "production_estimated_currency": null,
+    "economical_estimated_currency": null
+   },
+   "regulations": {
+    "indigenous_people_logistics": "Local communities are part of the chain by directly transforming waste from plantations near their communities",
+    "permissions_access_resource": "Permits to access banana industry waste are not required in Ecuador.",
+    "regulations": "Regulations for the use of waste from the banana industry have not yet been established.",
+    "certifications": "unknown",
+    "quality_risks_standards": null,
+    "waste_management": null
+   },
+   "metadata": {
+    "picture": "https://transformar.bio/static/img/transformations/8.jpg"
+   }
+  },
+  "provenance": {
+   "status": "expert-edited",
+   "portal_status": "CHANGES_REQUESTED",
+   "contribution": "human",
+   "contributor_role": "contributor",
+   "original_language": "en",
+   "reviewed_at": "2026-10-20",
+   "reviewer_role": "expert",
+   "curation_rounds": 1,
+   "curated_at": null,
+   "validated_at": "2026-11-18",
+   "edited_fields": [
+    {
+     "field": "basic_information.brief_biomass_description",
+     "kind": "expert"
+    },
+    {
+     "field": "basic_information.current_uses_or_transformations",
+     "kind": "expert"
+    },
+    {
+     "field": "transformation_process.developed_technologies",
+     "kind": "editorial"
+    },
+    {
+     "field": "scalability.technical_scalability_challenges",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.economical_scalability_challenges",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.required_supplies",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.required_equipment",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.min_value",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.max_value",
+     "kind": "expert"
+    },
+    {
+     "field": "sustainability.contributes_species_preservation",
+     "kind": "expert"
+    },
+    {
+     "field": "market.production_estimated_value",
+     "kind": "expert"
+    },
+    {
+     "field": "regulations.regulations",
+     "kind": "expert"
+    },
+    {
+     "field": "regulations.permissions_access_resource",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.economical_scalability",
+     "kind": "expert"
+    },
+    {
+     "field": "transformation_process.evidences",
+     "kind": "expert"
+    },
+    {
+     "field": "basic_information.organic_material_name",
+     "kind": "expert"
+    },
+    {
+     "field": "transformation_process.brief_description",
+     "kind": "expert"
+    }
+   ],
+   "translation": "original",
+   "translated_by": null,
+   "review_notes": {
+    "scalability": "The economic challenges, the necessary inputs and the equipment required for scale-up have not yet been investigated, nor have the minimum and maximum production.",
+    "market": "The production value of a geomat has not yet been calculated.",
+    "regulations": "Regulations for the use of waste from the banana industry have not yet been established."
+   }
+  }
+ },
+ {
+  "id_transformation": 228,
+  "language": "es",
+  "portal": {
+   "id_transformation": 228,
+   "id_language": 2,
+   "status": "CHANGES_REQUESTED",
+   "created_at": "2026-06-24T09:31:38.906-05:00",
+   "original_language": false,
+   "basic_information": {
+    "producing_species_name": "Musa x paradisiaca",
+    "common_names": [
+     "Banana"
+    ],
+    "biomass_class": "R",
+    "organic_material_name": "fibra del pseudotallo de banano",
+    "brief_biomass_description": "Pseudotallo de banano, un subproducto poscosecha de la industria bananera.",
+    "current_uses_or_transformations": [
+     "alimento para animales",
+     "compost",
+     "fibra para papel, textiles y empaques biodegradables",
+     "sustrato para productos de base microbiana",
+     "ingrediente culinario"
+    ],
+    "current_negative_impact": "atrae plagas",
+    "source_type": "Residuos agrícolas",
+    "source_class": "Fibras textiles vegetales; hilados de papel y tejidos de hilados de papel",
+    "source_sub_class": "Tallos",
+    "trl_eu": "TLR6: Tecnología demostrada en el entorno relevante",
+    "location": {
+     "name": "Ecuador",
+     "short_name": "EC"
+    }
+   },
+   "transformation_process": {
+    "developed_technologies": [
+     "Limpieza y extracción de las fibras del pseudotallo de banano",
+     "Tratamiento con una solución de NaOH al 15 % para eliminar la lignina",
+     "Tratamiento con quitosano para mejorar la resistencia mecánica",
+     "Secado, hilado en cuerdas y tejido de mantas geotextiles"
+    ],
+    "products_or_services": [
+     "geomanta"
+    ],
+    "industrial_applications": [
+     "manta para el control de la erosión"
+    ],
+    "associated_pollutants": [
+     "desconocidos"
+    ],
+    "patents_associated": "idk",
+    "licenses_emitted": "idk",
+    "free_access": "yes",
+    "brief_description": "Limpieza y extracción de las fibras del pseudotallo de banano; tratamiento con una solución de NaOH al 15 % para eliminar la lignina; tratamiento con quitosano para mejorar la resistencia mecánica; secado, hilado en cuerdas y tejido de mantas geotextiles.",
+    "evidences": [
+     {
+      "evidence_url": "https://doi.org/10.21776/ub.rekayasasipil.2025.019.01.5",
+      "publishing_year": 2025,
+      "url_description": "“Banana Stem Fiber Potential as an Alternative Natural Geosynthetic Material for Soil Reinforcement and Protection”. Rekayasa Sipil, 19(1), 32–38.",
+      "added_by": "expert-review"
+     },
+     {
+      "evidence_url": "https://doi.org/10.3390/jcs10020059",
+      "publishing_year": 2026,
+      "url_description": "“Designing Bio-Hybrid Sandwich Composites: Charpy Impact Performance of Polyester/Glass Systems Reinforced with Musa paradisiaca Fibres”. Journal of Composites Science.",
+      "added_by": "expert-review"
+     },
+     {
+      "evidence_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7197911",
+      "publishing_year": 2026,
+      "url_description": "“Sustainable Extraction and Characterization of Cellulose from Plantain (Musa paradisiaca) Pseudo-stem Collected in Ekpoma, Edo State, Nigeria”. Preprint (SSRN), en revisión.",
+      "added_by": "expert-review"
+     }
+    ]
+   },
+   "scalability": {
+    "required_equipment": [
+     "Aún no se han investigado los equipos necesarios para el escalamiento."
+    ],
+    "required_supplies": [
+     "Aún no se han investigado los insumos necesarios para el escalamiento."
+    ],
+    "required_skills": [
+     "habilidades manuales y fuerza"
+    ],
+    "min_value": null,
+    "min_unit": null,
+    "max_value": null,
+    "max_unit": null,
+    "logistical_scalability": "no",
+    "logistical_scalability_challenges": "conseguir acceso a máquinas para la extracción de las fibras",
+    "economical_scalability": "idk",
+    "economical_scalability_challenges": "Aún no se han investigado los retos económicos del escalamiento.",
+    "technical_scalability": "no",
+    "technical_scalability_challenges": "Todavía no se ha estudiado el escalamiento.",
+    "geographical_location": null,
+    "annual_availability": 4095,
+    "climate": "Bioma del bosque tropical/subtropical"
+   },
+   "sustainability": {
+    "contributes_species_preservation": "Sí: el proyecto convierte un subproducto de la industria bananera en un producto de alto valor agregado, una geomanta (un geotextil que se usa como material de refuerzo de suelos), y promueve la bioeconomía circular en las comunidades cercanas a la planta de procesamiento. Según la contribución original, la geomanta favorece además el crecimiento de plantas en laderas.",
+    "contributes_circular_economy": "Sí, al transformar los residuos vegetales de las plantaciones de banano.",
+    "closes_productive_cycle_gap": true,
+    "replaces_materials_fossil_origin": true,
+    "reduces_greenhouse_effect_gasses": true,
+    "sustainable_development_goals": [
+     "Industria, Innovación e Infraestructuras",
+     "Producción y consumo responsables",
+     "Trabajo Decente y Crecimiento Económico."
+    ]
+   },
+   "market": {
+    "production_estimated_value": null,
+    "production_estimated_unit": null,
+    "economical_estimated_value": null,
+    "economical_estimated_unit": null,
+    "market_analysis": null,
+    "structure_costs_analysis": null,
+    "referent_region_businesses": null,
+    "donors_financing_institutions": null,
+    "production_estimated_currency": null,
+    "economical_estimated_currency": null
+   },
+   "regulations": {
+    "indigenous_people_logistics": "Las comunidades locales forman parte de la cadena al transformar directamente los residuos de las plantaciones cercanas a sus comunidades",
+    "permissions_access_resource": "En Ecuador no se requieren permisos para acceder a los residuos de la industria bananera.",
+    "regulations": "Aún no se ha establecido una normativa para el uso de los residuos de la industria bananera.",
+    "certifications": "desconocidas",
+    "quality_risks_standards": null,
+    "waste_management": null
+   },
+   "metadata": {
+    "picture": "https://transformar.bio/static/img/transformations/8.jpg"
+   }
+  },
+  "provenance": {
+   "status": "expert-edited",
+   "portal_status": "CHANGES_REQUESTED",
+   "contribution": "human",
+   "contributor_role": "contributor",
+   "original_language": "en",
+   "reviewed_at": "2026-10-20",
+   "reviewer_role": "expert",
+   "curation_rounds": 1,
+   "curated_at": null,
+   "validated_at": "2026-11-18",
+   "edited_fields": [
+    {
+     "field": "basic_information.brief_biomass_description",
+     "kind": "expert"
+    },
+    {
+     "field": "basic_information.current_uses_or_transformations",
+     "kind": "expert"
+    },
+    {
+     "field": "transformation_process.developed_technologies",
+     "kind": "editorial"
+    },
+    {
+     "field": "scalability.technical_scalability_challenges",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.economical_scalability_challenges",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.required_supplies",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.required_equipment",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.min_value",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.max_value",
+     "kind": "expert"
+    },
+    {
+     "field": "sustainability.contributes_species_preservation",
+     "kind": "expert"
+    },
+    {
+     "field": "market.production_estimated_value",
+     "kind": "expert"
+    },
+    {
+     "field": "regulations.regulations",
+     "kind": "expert"
+    },
+    {
+     "field": "regulations.permissions_access_resource",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.economical_scalability",
+     "kind": "expert"
+    },
+    {
+     "field": "transformation_process.evidences",
+     "kind": "expert"
+    },
+    {
+     "field": "basic_information.organic_material_name",
+     "kind": "expert"
+    },
+    {
+     "field": "transformation_process.brief_description",
+     "kind": "expert"
+    }
+   ],
+   "translation": "automatic",
+   "translated_by": "archive",
+   "review_notes": {
+    "scalability": "Aún no se han investigado los retos económicos, los insumos ni los equipos necesarios para el escalamiento, ni la producción mínima y máxima.",
+    "market": "Aún no se ha calculado el valor de producción de una geomanta.",
+    "regulations": "Aún no se ha establecido una normativa para el uso de los residuos de la industria bananera."
+   }
+  }
+ },
+ {
+  "id_transformation": 228,
+  "language": "pt",
+  "portal": {
+   "id_transformation": 228,
+   "id_language": 3,
+   "status": "CHANGES_REQUESTED",
+   "created_at": "2026-06-24T09:31:38.906-05:00",
+   "original_language": false,
+   "basic_information": {
+    "producing_species_name": "Musa x paradisiaca",
+    "common_names": [
+     "Banana"
+    ],
+    "biomass_class": "R",
+    "organic_material_name": "fibra do pseudocaule de bananeira",
+    "brief_biomass_description": "Pseudocaule de bananeira, um subproduto pós-colheita da indústria bananeira.",
+    "current_uses_or_transformations": [
+     "ração animal",
+     "composto",
+     "fibra para papel, têxteis e embalagens biodegradáveis",
+     "substrato para produtos de base microbiana",
+     "ingrediente culinário"
+    ],
+    "current_negative_impact": "atrai pragas",
+    "source_type": "Resíduos agrícolas",
+    "source_class": "Fibras têxteis vegetais; fios de papel e tecidos de fio de papel",
+    "source_sub_class": "Caules",
+    "trl_eu": "TLR6: Tecnologia demonstrada em ambiente relevante",
+    "location": {
+     "name": "Equador",
+     "short_name": "EC"
+    }
+   },
+   "transformation_process": {
+    "developed_technologies": [
+     "Limpeza e extração das fibras do pseudocaule de bananeira",
+     "Tratamento com uma solução de NaOH a 15 % para remover a lignina",
+     "Tratamento com quitosana para melhorar a resistência mecânica",
+     "Secagem, fiação em cordas e tecelagem de mantas geotêxteis"
+    ],
+    "products_or_services": [
+     "geomanta"
+    ],
+    "industrial_applications": [
+     "manta para controle de erosão"
+    ],
+    "associated_pollutants": [
+     "desconhecidos"
+    ],
+    "patents_associated": "idk",
+    "licenses_emitted": "idk",
+    "free_access": "yes",
+    "brief_description": "Limpeza e extração das fibras do pseudocaule de bananeira; tratamento com uma solução de NaOH a 15 % para remover a lignina; tratamento com quitosana para melhorar a resistência mecânica; secagem, fiação em cordas e tecelagem de mantas geotêxteis.",
+    "evidences": [
+     {
+      "evidence_url": "https://doi.org/10.21776/ub.rekayasasipil.2025.019.01.5",
+      "publishing_year": 2025,
+      "url_description": "“Banana Stem Fiber Potential as an Alternative Natural Geosynthetic Material for Soil Reinforcement and Protection”. Rekayasa Sipil, 19(1), 32–38.",
+      "added_by": "expert-review"
+     },
+     {
+      "evidence_url": "https://doi.org/10.3390/jcs10020059",
+      "publishing_year": 2026,
+      "url_description": "“Designing Bio-Hybrid Sandwich Composites: Charpy Impact Performance of Polyester/Glass Systems Reinforced with Musa paradisiaca Fibres”. Journal of Composites Science.",
+      "added_by": "expert-review"
+     },
+     {
+      "evidence_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7197911",
+      "publishing_year": 2026,
+      "url_description": "“Sustainable Extraction and Characterization of Cellulose from Plantain (Musa paradisiaca) Pseudo-stem Collected in Ekpoma, Edo State, Nigeria”. Preprint (SSRN), em revisão.",
+      "added_by": "expert-review"
+     }
+    ]
+   },
+   "scalability": {
+    "required_equipment": [
+     "Os equipamentos necessários para o escalonamento ainda não foram investigados."
+    ],
+    "required_supplies": [
+     "Os insumos necessários para o escalonamento ainda não foram investigados."
+    ],
+    "required_skills": [
+     "habilidades manuais e força"
+    ],
+    "min_value": null,
+    "min_unit": null,
+    "max_value": null,
+    "max_unit": null,
+    "logistical_scalability": "no",
+    "logistical_scalability_challenges": "obter acesso a máquinas para a extração das fibras",
+    "economical_scalability": "idk",
+    "economical_scalability_challenges": "Os desafios econômicos do escalonamento ainda não foram investigados.",
+    "technical_scalability": "no",
+    "technical_scalability_challenges": "O escalonamento ainda não foi estudado.",
+    "geographical_location": null,
+    "annual_availability": 4095,
+    "climate": "Bioma da floresta tropical/subtropical"
+   },
+   "sustainability": {
+    "contributes_species_preservation": "Sim: o projeto converte um subproduto da indústria bananeira num produto de alto valor agregado, uma geomanta (um geotêxtil usado como material de reforço de solos), promovendo a bioeconomia circular nas comunidades próximas à unidade de processamento. Segundo a contribuição original, a geomanta também favorece o crescimento de plantas em encostas.",
+    "contributes_circular_economy": "Sim, ao transformar os resíduos vegetais das plantações de banana.",
+    "closes_productive_cycle_gap": true,
+    "replaces_materials_fossil_origin": true,
+    "reduces_greenhouse_effect_gasses": true,
+    "sustainable_development_goals": [
+     "Indústria, Inovação e Infraestruturas",
+     "Produção e consumo sustentáveis",
+     "Trabalho digno e crescimento económico"
+    ]
+   },
+   "market": {
+    "production_estimated_value": null,
+    "production_estimated_unit": null,
+    "economical_estimated_value": null,
+    "economical_estimated_unit": null,
+    "market_analysis": null,
+    "structure_costs_analysis": null,
+    "referent_region_businesses": null,
+    "donors_financing_institutions": null,
+    "production_estimated_currency": null,
+    "economical_estimated_currency": null
+   },
+   "regulations": {
+    "indigenous_people_logistics": "As comunidades locais fazem parte da cadeia ao transformar diretamente os resíduos das plantações próximas às suas comunidades",
+    "permissions_access_resource": "No Equador não são necessárias licenças para acessar os resíduos da indústria da banana.",
+    "regulations": "Ainda não foi estabelecida uma regulamentação para o uso dos resíduos da indústria da banana.",
+    "certifications": "desconhecidas",
+    "quality_risks_standards": null,
+    "waste_management": null
+   },
+   "metadata": {
+    "picture": "https://transformar.bio/static/img/transformations/8.jpg"
+   }
+  },
+  "provenance": {
+   "status": "expert-edited",
+   "portal_status": "CHANGES_REQUESTED",
+   "contribution": "human",
+   "contributor_role": "contributor",
+   "original_language": "en",
+   "reviewed_at": "2026-10-20",
+   "reviewer_role": "expert",
+   "curation_rounds": 1,
+   "curated_at": null,
+   "validated_at": "2026-11-18",
+   "edited_fields": [
+    {
+     "field": "basic_information.brief_biomass_description",
+     "kind": "expert"
+    },
+    {
+     "field": "basic_information.current_uses_or_transformations",
+     "kind": "expert"
+    },
+    {
+     "field": "transformation_process.developed_technologies",
+     "kind": "editorial"
+    },
+    {
+     "field": "scalability.technical_scalability_challenges",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.economical_scalability_challenges",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.required_supplies",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.required_equipment",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.min_value",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.max_value",
+     "kind": "expert"
+    },
+    {
+     "field": "sustainability.contributes_species_preservation",
+     "kind": "expert"
+    },
+    {
+     "field": "market.production_estimated_value",
+     "kind": "expert"
+    },
+    {
+     "field": "regulations.regulations",
+     "kind": "expert"
+    },
+    {
+     "field": "regulations.permissions_access_resource",
+     "kind": "expert"
+    },
+    {
+     "field": "scalability.economical_scalability",
+     "kind": "expert"
+    },
+    {
+     "field": "transformation_process.evidences",
+     "kind": "expert"
+    },
+    {
+     "field": "basic_information.organic_material_name",
+     "kind": "expert"
+    },
+    {
+     "field": "transformation_process.brief_description",
+     "kind": "expert"
+    }
+   ],
+   "translation": "automatic",
+   "translated_by": "archive",
+   "review_notes": {
+    "scalability": "Ainda não foram investigados os desafios econômicos, os insumos nem os equipamentos necessários para o escalonamento, nem a produção mínima e máxima.",
+    "market": "Ainda não foi calculado o valor de produção de uma geomanta.",
+    "regulations": "Ainda não foi estabelecida uma regulamentação para o uso dos resíduos da indústria da banana."
+   }
+  }
+ }
+]

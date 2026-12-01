@@ -1,0 +1,167 @@
+[
+  {
+    "en": {
+      "name": "Polar"
+    },
+    "es": {
+      "name": "Polar"
+    },
+    "pt": {
+      "name": "Polar"
+    }
+  },
+  {
+    "en": {
+      "name": "Boreal Forest biome"
+    },
+    "es": {
+      "name": "Bioma del bosque boreal"
+    },
+    "pt": {
+      "name": "Bioma florestal boreal"
+    }
+  },
+  {
+    "en": {
+      "name": "Temperate Broadleaf Forest biome"
+    },
+    "es": {
+      "name": "Bioma del bosque templado de hoja ancha"
+    },
+    "pt": {
+      "name": "Bioma florestal de folha larga temperada"
+    }
+  },
+  {
+    "en": {
+      "name": "Temperate Coniferous forest biome"
+    },
+    "es": {
+      "name": "Bioma del bosque templado de coníferas"
+    },
+    "pt": {
+      "name": "Bioma florestal conífero temperado"
+    }
+  },
+  {
+    "en": {
+      "name": "Tropical/Subtropical Forest biome"
+    },
+    "es": {
+      "name": "Bioma del bosque tropical/subtropical"
+    },
+    "pt": {
+      "name": "Bioma da floresta tropical/subtropical"
+    }
+  },
+  {
+    "en": {
+      "name": "Grassland biome"
+    },
+    "es": {
+      "name": "Bioma de pastizales"
+    },
+    "pt": {
+      "name": "Bioma das pradarias"
+    }
+  },
+  {
+    "en": {
+      "name": "Shrub biome"
+    },
+    "es": {
+      "name": "Bioma de arbustos"
+    },
+    "pt": {
+      "name": "Bioma Shrubland"
+    }
+  },
+  {
+    "en": {
+      "name": "Cropland biome"
+    },
+    "es": {
+      "name": "Bioma de tierras de cultivo"
+    },
+    "pt": {
+      "name": "Bioma Cropland"
+    }
+  },
+  {
+    "en": {
+      "name": "Natural wetland biome"
+    },
+    "es": {
+      "name": "Bioma de humedales naturales"
+    },
+    "pt": {
+      "name": "Bioma natural do pântano"
+    }
+  },
+  {
+    "en": {
+      "name": "Tundra biome"
+    },
+    "es": {
+      "name": "Bioma de tundra"
+    },
+    "pt": {
+      "name": "Bioma Tundra"
+    }
+  },
+  {
+    "en": {
+      "name": "Savanna biome"
+    },
+    "es": {
+      "name": "Bioma de sabana"
+    },
+    "pt": {
+      "name": "Bioma Savana"
+    }
+  },
+  {
+    "en": {
+      "name": "Desert biome"
+    },
+    "es": {
+      "name": "Bioma del desierto"
+    },
+    "pt": {
+      "name": "Bioma do deserto"
+    }
+  },
+  {
+    "en": {
+      "name": "Glacier biome"
+    },
+    "es": {
+      "name": "Bioma del glaciar"
+    },
+    "pt": {
+      "name": "Bioma Glaciar"
+    }
+  },
+  {
+    "en": {
+      "name": "Bare soil biome"
+    },
+    "es": {
+      "name": "Bioma del suelo desnudo"
+    },
+    "pt": {
+      "name": "Bioma do solo descoberto"
+    }
+  },
+  {
+    "en": {
+      "name": "Unknown"
+    },
+    "es": {
+      "name": "Desconocido"
+    },
+    "pt": {
+      "name": "Desconhecido"
+    }
+  }
+]

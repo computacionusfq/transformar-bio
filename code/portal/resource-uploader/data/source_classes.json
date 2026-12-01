@@ -1,0 +1,420 @@
+[
+  {
+    "en": {
+      "class": "Animal or vegetable fats and oils and their cleavage products; prepared animal fats; animal or vegetable waxes"
+    },
+    "es": {
+      "class": "Grasas y aceites animales o vegetales y sus productos de desdoblamiento; grasas animales preparadas; ceras animales o vegetales"
+    },
+    "pt": {
+      "class": "Gorduras e óleos animais ou vegetais e seus produtos de clivagem; gorduras e óleos animais preparados e seus produtos de clivagem; ceras animais ou vegetais"
+    }
+  },
+  {
+    "en": {
+      "class": "Animal originated products; not elsewhere specified or included"
+    },
+    "es": {
+      "class": "Productos de origen animal; no especificados ni incluidos en otra parte"
+    },
+    "pt": {
+      "class": "Produtos de origem animal; não especificados nem incluídos noutros locais; vivos"
+    }
+  },
+  {
+    "en": {
+      "class": "Animals; live"
+    },
+    "es": {
+      "class": "Animales; En Vivo"
+    },
+    "pt": {
+      "class": "Animais; Viva"
+    }
+  },
+  {
+    "en": {
+      "class": "Articles of leather; saddlery and harness; travel goods, handbags and similar containers; articles of animal gut (other than silk-worm gut)"
+    },
+    "es": {
+      "class": "Artículos de cuero; talabartería y arneses; artículos de viaje, bolsos de mano y recipientes similares; artículos de tripa animal (excepto tripa de gusano de seda)"
+    },
+    "pt": {
+      "class": "Artigos de couro; selaria e arreios; artigos de viagem, bolsas e contentores semelhantes; artigos de tripa de animais (excepto tripa de bicho-da-seda)"
+    }
+  },
+  {
+    "en": {
+      "class": "Beverages, spirits and vinegar"
+    },
+    "es": {
+      "class": "Bebidas, licores y vinagre"
+    },
+    "pt": {
+      "class": "Bebidas, bebidas espirituosas e vinagre"
+    }
+  },
+  {
+    "en": {
+      "class": "Cereals"
+    },
+    "es": {
+      "class": "Cereales"
+    },
+    "pt": {
+      "class": "Cereais"
+    }
+  },
+  {
+    "en": {
+      "class": "Cocoa and cocoa preparations"
+    },
+    "es": {
+      "class": "Cacao y preparados de cacao"
+    },
+    "pt": {
+      "class": "Cacau e preparações de cacau"
+    }
+  },
+  {
+    "en": {
+      "class": "Coffee, tea, mate and spices"
+    },
+    "es": {
+      "class": "Café, té, mate y especias"
+    },
+    "pt": {
+      "class": "Café, chá, mate e especiarias"
+    }
+  },
+  {
+    "en": {
+      "class": "Cork and articles of cork"
+    },
+    "es": {
+      "class": "Corcho y manufacturas de corcho"
+    },
+    "pt": {
+      "class": "Cortiça e artigos de cortiça"
+    }
+  },
+  {
+    "en": {
+      "class": "Cotton"
+    },
+    "es": {
+      "class": "Algodón"
+    },
+    "pt": {
+      "class": "Algodão"
+    }
+  },
+  {
+    "en": {
+      "class": "Dairy produce; birds' eggs; natural honey; edible products of animal origin, not elsewhere specified or included"
+    },
+    "es": {
+      "class": "Producción diaria; huevos de aves; miel natural; productos comestibles de origen animal, no expresados ni comprendidos en otra parte"
+    },
+    "pt": {
+      "class": "Produção diária; ovos de aves; mel natural; produtos comestíveis de origem animal, não especificados nem incluídos noutros locais"
+    }
+  },
+  {
+    "en": {
+      "class": "Fish and crustaceans, molluscs and other aquatic invertebrates"
+    },
+    "es": {
+      "class": "Pescados y crustáceos, moluscos y otros invertebrados acuáticos"
+    },
+    "pt": {
+      "class": "Peixes e crustáceos, moluscos e outros invertebrados aquáticos"
+    }
+  },
+  {
+    "en": {
+      "class": "Food industries, residues and wastes thereof; prepared animal fodder"
+    },
+    "es": {
+      "class": "Industrias alimentarias, residuos y desperdicios de las mismas; forraje preparado para animales"
+    },
+    "pt": {
+      "class": "Peixes, crustáceos, moluscos e outros invertebrados aquáticos comestíveis; peixes, crustáceos, moluscos e outros invertebrados aquáticos comestíveis"
+    }
+  },
+  {
+    "en": {
+      "class": "Fruit and nuts, edible; peel of citrus fruit or melons"
+    },
+    "es": {
+      "class": "Frutas y nueces comestibles; cáscara de cítricos o melones"
+    },
+    "pt": {
+      "class": "Fruta comestível e frutos secos; casca de citrinos ou melões"
+    }
+  },
+  {
+    "en": {
+      "class": "Furskins and artificial fur; manufactures thereof"
+    },
+    "es": {
+      "class": "Peletería y pieles artificiales; fabrica de los mismos"
+    },
+    "pt": {
+      "class": "Peles com pêlo e peles artificiais; fabrico das mesmas"
+    }
+  },
+  {
+    "en": {
+      "class": "Lac; gums, resins and other vegetable saps and extracts"
+    },
+    "es": {
+      "class": "Laca; gomas, resinas y demás jugos y extractos vegetales"
+    },
+    "pt": {
+      "class": "Lac; gomas, resinas e outros sucos e extractos vegetais"
+    }
+  },
+  {
+    "en": {
+      "class": "Manufactures of straw, esparto or other plaiting materials; basketware and wickerwork"
+    },
+    "es": {
+      "class": "Manufacturas de paja, esparto u otras materias trenzables; cestería y cestería"
+    },
+    "pt": {
+      "class": "Fabricantes de palha, de esparto ou de outros materiais para entrançar; cestaria e cestaria"
+    }
+  },
+  {
+    "en": {
+      "class": "Meat and edible meat offal"
+    },
+    "es": {
+      "class": "Carne y despojos comestibles"
+    },
+    "pt": {
+      "class": "Carne e miudezas comestíveis"
+    }
+  },
+  {
+    "en": {
+      "class": "Meat, fish or crustaceans, molluscs or other aquatic invertebrates; preparations thereof"
+    },
+    "es": {
+      "class": "Carne, pescado o crustáceos, moluscos u otros invertebrados acuáticos; preparaciones de los mismos"
+    },
+    "pt": {
+      "class": "Carnes, peixes ou crustáceos, moluscos ou outros invertebrados aquáticos; suas preparações"
+    }
+  },
+  {
+    "en": {
+      "class": "Miscellaneous edible preparations"
+    },
+    "es": {
+      "class": "Preparaciones comestibles misceláneas"
+    },
+    "pt": {
+      "class": "Preparações comestíveis diversas"
+    }
+  },
+  {
+    "en": {
+      "class": "Natural, cultured pearls; precious, semi-precious stones; precious metals, metals clad with precious metal, and articles thereof; imitation jewellery; coin"
+    },
+    "es": {
+      "class": "Perlas cultivadas naturales; piedras preciosas, semipreciosas; metales preciosos, metales chapados de metales preciosos y sus manufacturas; Joyería de imitación; moneda"
+    },
+    "pt": {
+      "class": "Pérolas naturais de cultura; pedras preciosas ou semipreciosas; metais preciosos, metais revestidos de metais preciosos, e suas obras; bijutaria; moeda"
+    }
+  },
+  {
+    "en": {
+      "class": "Oil seeds and oleaginous fruits; miscellaneous grains, seeds and fruit, industrial or medicinal plants; straw and fodder"
+    },
+    "es": {
+      "class": "Semillas y frutos oleaginosos; cereales, semillas y frutos varios, plantas industriales o medicinales; paja y forraje"
+    },
+    "pt": {
+      "class": "Sementes e frutos oleaginosos; cereais, grãos, sementes e frutos diversos; plantas industriais ou medicinais; palhas e forragens"
+    }
+  },
+  {
+    "en": {
+      "class": "Paper and paperboard; articles of paper pulp, of paper or paperboard"
+    },
+    "es": {
+      "class": "Papel y cartón; manufacturas de pasta de celulosa, de papel o cartón"
+    },
+    "pt": {
+      "class": "Papel e cartão; artigos de pasta de papel, de papel ou de cartão"
+    }
+  },
+  {
+    "en": {
+      "class": "Preparations of cereals, flour, starch or milk; pastrycooks' products"
+    },
+    "es": {
+      "class": "Preparaciones de cereales, harina, almidón o leche; productos de pasteleros"
+    },
+    "pt": {
+      "class": "Preparações de cereais, farinha, farinha, amido ou leite; produtos de padaria"
+    }
+  },
+  {
+    "en": {
+      "class": "Preparations of vegetables, fruit, nuts or other parts of plants"
+    },
+    "es": {
+      "class": "Preparaciones de hortalizas, frutas, nueces u otras partes de plantas"
+    },
+    "pt": {
+      "class": "Preparações de legumes, fruta, frutos secos ou outras partes de plantas"
+    }
+  },
+  {
+    "en": {
+      "class": "Printed books, newspapers, pictures and other products of the printing industry; manuscripts, typescripts and plans"
+    },
+    "es": {
+      "class": "Libros impresos, periódicos, fotografías y otros productos de la industria gráfica; manuscritos, mecanografiados y planos"
+    },
+    "pt": {
+      "class": "Livros impressos, jornais, imagens, fotografias e outros produtos da indústria gráfica; manuscritos, dactilografias e plantas"
+    }
+  },
+  {
+    "en": {
+      "class": "Products of the milling industry; malt, starches, inulin, wheat gluten"
+    },
+    "es": {
+      "class": "Productos de la industria molinera; malta, almidones, inulina, gluten de trigo"
+    },
+    "pt": {
+      "class": "Produtos da indústria de moagem; malte, amidos, inulina, glúten de trigo, polpa de madeira ou outras matérias fibrosas"
+    }
+  },
+  {
+    "en": {
+      "class": "Pulp of wood or other fibrous cellulosic material; waste and scrap of paper or paperboard"
+    },
+    "es": {
+      "class": "Pasta de madera o de otra materia fibrosa celulósica; desperdicios y desechos de papel o cartón"
+    },
+    "pt": {
+      "class": "Pasta de madeira ou de outro material fibroso celulósico; desperdícios e aparas de papel ou cartão"
+    }
+  },
+  {
+    "en": {
+      "class": "Raw hides and skins (other than furskins) and leather"
+    },
+    "es": {
+      "class": "Cueros y pieles en bruto (excepto peletería) y cuero"
+    },
+    "pt": {
+      "class": "Peles e couros brutos (excepto peles com pêlo) e couro"
+    }
+  },
+  {
+    "en": {
+      "class": "Silk"
+    },
+    "es": {
+      "class": "Seda"
+    },
+    "pt": {
+      "class": "Seda"
+    }
+  },
+  {
+    "en": {
+      "class": "Sugars and sugar confectionery"
+    },
+    "es": {
+      "class": "Azúcares y confitería"
+    },
+    "pt": {
+      "class": "Açúcares e confeitaria"
+    }
+  },
+  {
+    "en": {
+      "class": "Tobacco and manufactured tobacco substitutes"
+    },
+    "es": {
+      "class": "Tabaco y sucedáneos del tabaco elaborados"
+    },
+    "pt": {
+      "class": "Tabaco e sucedâneos de tabaco manufacturado"
+    }
+  },
+  {
+    "en": {
+      "class": "Trees and other plants, live; bulbs, roots and the like; cut flowers and ornamental foliage"
+    },
+    "es": {
+      "class": "Árboles y otras plantas, vivos; bulbos, raíces y similares; flores cortadas y follaje ornamental"
+    },
+    "pt": {
+      "class": "Árvores vivas e outras plantas; bolbos, raízes e afins; flores cortadas e folhagem ornamental"
+    }
+  },
+  {
+    "en": {
+      "class": "Vegetable plaiting materials; vegetable products not elsewhere specified or included"
+    },
+    "es": {
+      "class": "Materias trenzables vegetales; productos vegetales no expresados ni comprendidos en otra parte"
+    },
+    "pt": {
+      "class": "Materiais para entrançar vegetais; produtos vegetais não especificados ou incluídos noutra parte"
+    }
+  },
+  {
+    "en": {
+      "class": "Vegetable textile fibres; paper yarn and woven fabrics of paper yarn"
+    },
+    "es": {
+      "class": "Fibras textiles vegetales; hilados de papel y tejidos de hilados de papel"
+    },
+    "pt": {
+      "class": "Fibras têxteis vegetais; fios de papel e tecidos de fio de papel"
+    }
+  },
+  {
+    "en": {
+      "class": "Vegetables and certain roots and tubers; edible"
+    },
+    "es": {
+      "class": "Hortalizas y ciertas raíces y tubérculos; comestible"
+    },
+    "pt": {
+      "class": "Legumes e certas raízes e tubérculos; legumes comestíveis"
+    }
+  },
+  {
+    "en": {
+      "class": "Wood and articles of wood; wood charcoal"
+    },
+    "es": {
+      "class": "Madera y manufacturas de madera; carbón de leña"
+    },
+    "pt": {
+      "class": "Madeira e artigos de madeira; carvão de madeira"
+    }
+  },
+  {
+    "en": {
+      "class": "Wool, fine or coarse animal hair; horsehair yarn and woven fabric"
+    },
+    "es": {
+      "class": "Lana, pelo fino u ordinario; hilados y tejidos de crin de caballo"
+    },
+    "pt": {
+      "class": "Lã, pêlos de animais finos ou grosseiros; fios de crina e tecidos de crina de cavalo"
+    }
+  }
+]

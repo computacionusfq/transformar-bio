@@ -1,0 +1,15 @@
+version: '3.9'
+name: transformar-backend-dev
+
+services:
+  db:
+    image: postgres:14
+    restart: on-failure
+    volumes:
+      - ./data:/var/lib/postgresql/data
+    ports:
+      - '5432:5432'
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+

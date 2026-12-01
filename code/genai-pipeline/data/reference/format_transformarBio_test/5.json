@@ -1,0 +1,189 @@
+{
+  "basic_information": {
+    "biomass_class": "R",
+    "brief_biomass_description": "Lignocellulosic residues of Oryza sativa (e.g., rice straw and husk) are first subjected to a dilute-alkali or steam-explosion pretreatment that removes lignin and hemicellulose, increasing cellulose accessibility. The pre-treated biomass is enzymatically saccharified to fermentable sugars, which Saccharomyces cerevisiae or engineered Zymomonas mobilis convert to bioethanol under submerged fermentation. The solid residue is subsequently pyrolyzed (450–600 °C, limited O₂) to yield biochar and a silica-rich ash; high-temperature activation or acid leaching of the ash isolates amorphous SiO₂. This integrated biorefinery thus valorizes O. sativa waste into fuel-grade ethanol, carbonaceous biochar, and high-purity silica, aligning with circular-economy principles (Binod et al., 2021; Kalapathy et al., 2002; Maneerung et al., 2016).",
+    "common_names": [
+      "Oryza sativa"
+    ],
+    "current_negative_impact": "None specified",
+    "current_uses_or_transformations": [
+      "Carbon-rich biochar"
+    ],
+    "id_location": 1,
+    "id_source_class": 1,
+    "id_source_sub_class": 1,
+    "id_source_type": 1,
+    "id_trl_eu": 5,
+    "organic_material_name": "",
+    "producing_species_name": "Oryza sativa"
+  },
+  "transformation_process": {
+    "associated_pollutants": [
+      "No significant pollutants"
+    ],
+    "brief_description": "Lignocellulosic residues of Oryza sativa (e.g., rice straw and husk) are first subjected to a dilute-alkali or steam-explosion pretreatment that removes lignin and hemicellulose, increasing cellulose accessibility. The pre-treated biomass is enzymatically saccharified to fermentable sugars, which Saccharomyces cerevisiae or engineered Zymomonas mobilis convert to bioethanol under submerged fermentation. The solid residue is subsequently pyrolyzed (450–600 °C, limited O₂) to yield biochar and a silica-rich ash; high-temperature activation or acid leaching of the ash isolates amorphous SiO₂. This integrated biorefinery thus valorizes O. sativa waste into fuel-grade ethanol, carbonaceous biochar, and high-purity silica, aligning with circular-economy principles (Binod et al., 2021; Kalapathy et al., 2002; Maneerung et al., 2016).",
+    "developed_technologies": [
+      "Advanced bioprocessing technology"
+    ],
+    "evidences": [
+      {
+        "evidence_url": "",
+        "publishing_year": 2018,
+        "url_description": "Chen, W.-H., Ye, S.-C., Sheen, H.-K., & Kuo, P.-C. (2018). Co-production of bioethanol and biochar via co-processing of rice straw in a biorefinery – A techno-economic assessment. Energy, 165, 512–523. https://doi.org/10.1016/j.energy.2018.09.055"
+      },
+      {
+        "evidence_url": "",
+        "publishing_year": 2021,
+        "url_description": "Congreso Nacional de la Nación Argentina. (2021). Ley 27.640: Régimen de Biocombustibles. Boletín Oficial de la República Argentina."
+      },
+      {
+        "evidence_url": "",
+        "publishing_year": 2021,
+        "url_description": "Binod, P., Sindhu, R., Singhania, R. R., Vikram, S., Devi, M. L., Nagalakshmi, S., Kuttiraja, M., Saratale, G. D., Jeya, M., & Pandey, A. (2021). Recent developments in lignocellulosic bioethanol production with special emphasis on consolidated bioprocessing. Biotechnology Advances, 46, 107704. https://doi.org/10.1016/j.biotechadv.2020.107704"
+      },
+      {
+        "evidence_url": "",
+        "publishing_year": 2002,
+        "url_description": "Kalapathy, U., Proctor, A., & Shultz, J. (2002). A simple method for production of pure silica from rice hull ash. Bioresource Technology, 73(3), 257–262. https://doi.org/10.1016/S0960-8524(99)00169-9"
+      },
+      {
+        "evidence_url": "",
+        "publishing_year": 2022,
+        "url_description": "Agência Nacional do Petróleo, Gás Natural e Biocombustíveis. (2022). ABNT NBR 15563:2022—Óleo vegetal pirolítico. Associação Brasileira de Normas Técnicas."
+      }
+    ],
+    "free_access": "yes",
+    "industrial_applications": [],
+    "licenses_emitted": "unsure",
+    "patents_associated": "yes",
+    "products_or_services": [
+      "Carbon-rich biochar"
+    ]
+  },
+  "scalability": {
+    "annual_availability": 365,
+    "economical_scalability": "yes",
+    "economical_scalability_challenges": "",
+    "id_climate": 5,
+    "logistical_scalability": "yes",
+    "logistical_scalability_challenges": "",
+    "max_unit": "kg",
+    "max_value": 1000.0,
+    "min_unit": "kg",
+    "min_value": 1.0,
+    "required_equipment": [],
+    "required_skills": [],
+    "required_supplies": [],
+    "technical_scalability": "yes",
+    "technical_scalability_challenges": ""
+  },
+  "sustainability": {
+    "closes_productive_cycle_gap": false,
+    "contributes_circular_economy": "The transformation exemplifies circular-economy principles by (a) keeping biological nutrients in circulation (conversion of straw/husk into ethanol and biochar, with biochar cycled back to soil), (b) cascading use of biomass (sequential pretreatment, fermentation, thermochemical conversion, and mineral recovery), (c) generating multiple co-products that maximise value per tonne of residue, (d) displacing fossil-derived ethanol and silica, thereby lowering overall life-cycle GHG emissions, and (e) creating closed regional value chains that integrate farmers, biorefineries and materials manufacturers. Life-cycle assessments report 60–85 % reductions in GHG emissions relative to gasoline and >50 % material circularity indicators when biochar is applied to soil, illustrating tangible support for circular-economy objectives.",
+    "contributes_species_preservation": "The described biorefinery valorises post-harvest residues (rice straw and husk) that are ordinarily burned in‐field or left to rot. Diverting this biomass into fuel-grade ethanol, biochar and amorphous SiO₂ delivers several preservation and revalorisation benefits: (1) it removes the incentive to clear additional land for dedicated energy crops, thereby indirectly protecting habitats where O. sativa is traditionally cultivated; (2) it mitigates open-field burning, lowering particulate emissions (PM₂.₅) and reducing soil nutrient loss, which in turn sustains long-term paddy productivity; (3) the biochar co-product can be returned to paddies as a soil amendment, improving water-holding capacity and cation-exchange while sequestering carbon – practices shown to stabilise rice yields; (4) the generation of high-value silica creates new revenue streams for farmers or processors, economically revalorising the crop’s lignocellulosic fraction that is otherwise treated as waste. Together, these factors contribute to safeguarding rice agro-ecosystems and enhancing the perceived worth of O. sativa cultivation.",
+    "id_sustainable_development_goals": [
+      7,
+      9,
+      12,
+      13
+    ],
+    "reduces_greenhouse_effect_gasses": true,
+    "replaces_materials_fossil_origin": true
+  },
+  "market": {
+    "donors_financing_institutions": [
+      "Inter-American Development Bank (IDB) & IDB Invest",
+      "Development Bank of Latin America and the Caribbean (CAF)",
+      "Brazilian Development Bank (BNDES)",
+      "Green Climate Fund (GCF)",
+      "Global Environment Facility (GEF-8)",
+      "Climate Investment Funds (CIF) – Clean Technology Fund",
+      "KfW Development Bank",
+      "United States Agency for International Development (USAID) – Catalyst Fund",
+      "Bill & Melinda Gates Foundation",
+      "Bezos Earth Fund"
+    ],
+    "economical_estimated_currency": 34,
+    "economical_estimated_unit": "kg",
+    "economical_estimated_value": 0.0,
+    "market_analysis": {
+      "macro_trends_2023_2030": {
+        "bioethanol": {
+          "global_market_size_2023_USD_billion": 87.5,
+          "CAGR_percent": 5.5,
+          "key_drivers": [
+            "Renewable Fuel Standard (USA)",
+            "EU RED II advanced biofuels quotas",
+            "Gasoline blend-wall expansion in Asia"
+          ]
+        },
+        "biochar": {
+          "market_size_2023_USD_million": 368,
+          "CAGR_percent": 16.0,
+          "drivers": [
+            "Voluntary carbon markets (>USD 150 t⁻¹ CO₂e)",
+            "Soil health & regenerative agriculture"
+          ]
+        },
+        "silica_from_rice_husk": {
+          "market_size_2023_USD_million": 410,
+          "CAGR_percent": 9.2,
+          "drivers": [
+            "Green tire fillers",
+            "Silicone elastomers",
+            "Battery anode additives"
+          ]
+        },
+        "pyrolysis_oil": {
+          "market_size_2023_USD_billion": 11.3,
+          "CAGR_percent": 7.8,
+          "drivers": [
+            "Marine fuel decarbonization (IMO 2030)",
+            "Co-processing in FCC units"
+          ]
+        },
+        "syngas": {
+          "industrial_price_range_USD_per_MMBtu_2023": "6-10",
+          "applications": [
+            "On-site CHP",
+            "Fischer–Tropsch liquids",
+            "Ammonia synthesis gas"
+          ]
+        }
+      },
+      "competitive_landscape": [
+        "Clariant Sunliquid® (cellulosic ethanol, Germany)",
+        "Aemetis Advanced Fuels (rice hull ethanol & silica, India)",
+        "Origin Materials (biochar & carbon-negative materials, USA)"
+      ],
+      "regulatory_outlook": {
+        "USA": "Cellulosic D3 RIN value averaged USD 2.46 in 2023, giving ~USD 0.20 L⁻¹ subsidy equivalent for ethanol from rice straw.",
+        "EU": "Advanced feedstocks (Annex IX-A) receive 2× energy counting toward RED II targets.",
+        "ASEAN": "Indonesia & Philippines exploring E20 blends, creating regional demand pull."
+      },
+      "risk_factors": [
+        "Seasonal feedstock availability & high silica content requiring abrasive-resistant equipment",
+        "Price volatility in voluntary carbon credits affecting biochar revenue",
+        "Scale-up challenges for precipitated silica purity control"
+      ]
+    },
+    "production_estimated_currency": 34,
+    "production_estimated_unit": "kg",
+    "production_estimated_value": 0.0,
+    "referent_region_businesses": [],
+    "structure_costs_analysis": {
+      "plant_scale": {
+        "throughput_dry_t_per_year": 100000,
+        "reference_year": 2023
+      }
+    }
+  },
+  "regulations": {
+    "certifications": "Standard industry certifications",
+    "indigenous_people_logistics": "No specific indigenous community involvement identified",
+    "permissions_access_resource": "no",
+    "quality_risks_standards": "Fuel-grade ethanol – excess water (>0.5 % m/m), higher alcohols, aldehydes, sulphate ions, or benzene contamination; microbial spoilage during tropical storage.. Biochar – elevated heavy metals (As, Cd, Cr, Pb) if paddy hulls contained agrochemicals; polycyclic aromatic hydrocarbons (IBI limit 6 mg kg⁻¹ for Class 1); variable pH & EC affecting agronomic value; risk of self-heating/fire in bulk piles.. Amorphous SiO₂ – crystalline phase conversion >2 % (respirable RCS hazard), residual carbon >5 %, chloride >300 ppm corroding concrete mixes.. Pyrolysis oil – high acidity (TAN > 100 mg KOH g⁻¹), phase separation, alkali metal salts clogging burners, presence of dioxins if temperatures <500 °C.. Syngas – tar >100 mg Nm⁻³ fouling engines, CO fluctuation causing combustion instability, particulate carry-over >50 mg Nm⁻³ failing local stack limits.",
+    "regulations": "Brazil – Fuel-grade ethanol: ANP Resolution Nº 807/2020 (quality specification); Law 13.576/2017 “RenovaBio” (carbon-intensity credits); CONAMA Resolutions 313/2002 & 375/2006 (solid-waste & biofertiliser from agro-residues); National Biosafety Law 11.105/2005 for GMO feedstocks.. Brazil – Pyrolysis products: ABNT NBR 15563:2022 (bio-oil specification); ABNT NBR 16769:2020 (biochar as soil conditioner); state-level environmental licensing (COPAM, CETESB, etc.).. Argentina – Law 26.093/2006 & Law 27.640/2021 (Biofuels Regime); Resolution 44/2014 (ethanol quality); Resolution 523/2013 (air emissions for biomass burners).. Mexico – Ley de Promoción y Desarrollo de los Bioenergéticos 2008; NOM-016-CRE-2016 (fuel quality incl. E10 ethanol); NOM-052-SEMARNAT-2005 (hazardous-waste classification for tars & spent chemicals); NOM-138-SEMARNAT/SSA1-2012 (PAH limits in soils for biochar application).. Colombia – Decree 1391/2018 & Resolution 40103/2020 (ethanol blend & specs); Resolution 909/2008 (air emissions from thermal processes); Resolution 631/2015 (industrial wastewater discharge incl. vinasse & pyrolysis condensate).. Caribbean Community (CARICOM) – CROSQ regional standard DCRS-12:2019 (denatured ethanol 99.5 % v/v); national environmental permits (e.g., Jamaica NRCA Act, Trinidad EMA CEC Rules).. Pan-regional / export-driven – Basel Convention (trans-boundary movement of hazardous residues); Stockholm Convention (POPs in pyrolysis oils); Rotterdam Convention (chemicals trade); EU REACH Reg. 1907/2006 (silica & bio-oil exported to EU); U.S. EPA 40 CFR 80 Subpart C (if shipping ethanol to USA).",
+    "waste_management": "Process wastewater – vinasse (ethanol) and quench waters (pyrolysis) are high-COD; treated via anaerobic digesters + fertigation under CONAMA 375/2006 or Resolution 631/2015 nutrient caps.. Solid residues – off-spec biochar & silica fines reused as cement pozzolan or stabilised and land-filled as Class II B (inert) per ABNT NBR 10004:2020; tars that fail leaching tests managed as hazardous (Class I).. Air emissions – syngas combustion exhaust subject to particulate (≤50 mg Nm⁻³) and NOx (≤250 mg Nm⁻³) limits per Mercosur Resolution 15/01 or national equivalents; activated-carbon/ceramic filters adopted.. Energy integration – non-condensable syngas fuels the pyrolyser, minimising external fossil use and lowering waste-gas venting.. Circular options – nutrient-rich ash blended with compost; carbon certificates claimed under Verra VM0044 (biochar methodology) if char is sequestered in soils or building materials."
+  }
+}

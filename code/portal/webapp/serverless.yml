@@ -1,0 +1,136 @@
+frameworkVersion: '3'
+
+app: ${env:APP_STACK_NAME}
+service: ${env:SERVICE_NAME}
+
+configValidationMode: error
+useDotenv: true
+
+plugins:
+  - serverless-deployment-bucket
+  - serverless-plugin-scripts
+  - serverless-s3-deploy
+
+package:
+  patterns:
+    - 'build/'
+  excludeDevDependencies: true
+  individually: ${strToBool(${env:SERVERLESS_PACKAGE_INDIVIDUALLY})}
+
+custom:
+  scripts:
+    hooks:
+      package:initialize: npm run build
+      deploy:finalize: sls s3deploy --stage ${sls:stage}
+
+  distBucket:
+    us-east-1:
+      Fn::Join:
+        - ""
+        - - https://s3.amazonaws.com/
+          - Ref: FrontendBucket
+      default:
+        Fn::Join:
+          - ""
+          - - https://s3-
+            - !Ref AWS::Region
+            - .amazonaws.com/
+            - Ref: FrontendBucket
+  assets:
+    auto: false
+    verbose: true
+    targets:
+      - bucket:
+          Ref: FrontendBucket
+        acl: public-read
+        empty: true
+        files:
+          - source: build/
+            headers:
+              CacheControl: max-age=3600 # 1 hour
+            globs:
+              - "**/*"
+
+provider:
+  name: aws
+  runtime: nodejs14.x
+  region: ${opt:region, env:AWS_STACK_REGION}
+  stackName: ${param:RESOLVED_SERVICE_NAME}-stack
+  memorySize: 256
+  timeout: 29
+  logRetentionInDays: 60
+  deploymentPrefix: serverless
+  versionFunctions: true
+  deploymentBucket:
+    name: ${param:RESOLVED_SERVICE_NAME}-sls-deploys
+    serverSideEncryption: AES256
+    blockPublicAccess: true
+
+  logs:
+    frameworkLambda: true
+  iam:
+    role:
+      statements:
+        - Effect: Allow
+          Action:
+            - xray:PutTraceSegments
+            - xray:PutTelemetryRecords
+          Resource: "*"
+
+  tags:
+    App: ${self:app}
+    Service: ${self:service}
+    Stage: ${sls:stage}
+
+  environment:
+    AWS_STACK_REGION: ${self:provider.region}
+    AWS_ACCOUNT_ID: ${aws:accountId, env:AWS_ACCOUNT_ID}
+    DEVELOPMENT_STAGE: ${sls:stage, env:DEVELOPMENT_STAGE}
+    REACT_APP_API_URL: ${env:REACT_APP_API_URL}
+    REACT_APP_AUTH_CLIENT_ID: ${env:REACT_APP_AUTH_CLIENT_ID}
+    REACT_APP_AUTH_POOL_ID: ${env:REACT_APP_AUTH_POOL_ID}
+    REACT_APP_AUTH_REGION: ${env:REACT_APP_AUTH_REGION}
+
+resources:
+  Description: AWS CloudFormation template to generate the ${param:RESOLVED_SERVICE_NAME} serverless stack
+  Resources:
+    FrontendBucket:
+      Type: AWS::S3::Bucket
+      Properties:
+        BucketName: ${env:BUCKET_NAME}
+        WebsiteConfiguration:
+          IndexDocument: index.html
+          RoutingRules:
+            - RoutingRuleCondition:
+                HttpErrorCodeReturnedEquals: '403'
+              RedirectRule:
+                ReplaceKeyPrefixWith: '#/'
+            - RoutingRuleCondition:
+                HttpErrorCodeReturnedEquals: '404'
+              RedirectRule:
+                ReplaceKeyPrefixWith: '#/'
+        CorsConfiguration:
+          CorsRules:
+            - AllowedOrigins: ['*']
+              AllowedMethods: [GET]
+
+    FrontendBucketPolicy:
+      Type: AWS::S3::BucketPolicy
+      Properties:
+        Bucket: !Ref FrontendBucket
+        PolicyDocument:
+          Statement:
+            - Action:
+                - "s3:GetObject"
+              Effect: "Allow"
+              Resource:
+                Fn::Join:
+                  - ""
+                  - - "arn:aws:s3:::"
+                    - Ref: FrontendBucket
+                    - "/*"
+              Principal: "*"
+
+params:
+  default:
+    RESOLVED_SERVICE_NAME: ${self:service}-${sls:stage}

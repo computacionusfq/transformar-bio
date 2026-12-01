@@ -1,0 +1,20 @@
+/*******************************
+    User Variable Overrides
+*******************************/
+/* Checkbox */
+@checkboxActiveBackground: @blue;
+@checkboxActiveBorderColor: @blue;
+@checkboxActiveCheckColor: #fff;
+
+@checkboxActiveFocusBackground: @blue;
+@checkboxActiveFocusBorderColor: @blue;
+@checkboxActiveFocusCheckColor: #fff;
+
+
+/* Radio */
+@radioActiveBackground: #fff;
+@radioActiveBorderColor: @blue;
+@radioActiveBulletColor: @blue;
+@radioActiveFocusBackground: #fff;
+@radioActiveFocusBorderColor: @blue;
+@radioActiveFocusBulletColor: @blue;

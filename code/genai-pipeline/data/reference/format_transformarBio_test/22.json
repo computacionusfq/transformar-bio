@@ -1,0 +1,140 @@
+{
+  "basic_information": {
+    "biomass_class": "R",
+    "brief_biomass_description": "The transformation process of Oryza sativa (rice) biomass for bioethanol production involves several key steps. Initially, the biomass undergoes pretreatment, where a combination of steam explosion and alkaline hydrolysis is applied to disrupt the lignocellulosic matrix, remove lignin, and increase cellulose digestibility. This pretreatment enhances enzyme accessibility and reduces inhibitory by-products. Following pretreatment, enzymatic hydrolysis converts cellulose and hemicellulose into fermentable sugars using specific enzymes such as cellulases. These sugars are then fermented to produce bioethanol. Additionally, metabolic engineering approaches in rice aim to modify lignin content through heterologous expression or knockout of transcription factors to optimize biomass characteristics for biorefinery applications. Lignin augmentation can improve solid fuel quality and provide valuable aromatic by-products, though it traditionally hinders saccharification efficiency.",
+    "common_names": [
+      "Oryza sativa"
+    ],
+    "current_negative_impact": "None specified",
+    "current_uses_or_transformations": [
+      "Lignin-enriched biomass that can serve as solid biofuel or as a source of aromatic chemicals for biorefinery use."
+    ],
+    "id_location": 1,
+    "id_source_class": 1,
+    "id_source_sub_class": 1,
+    "id_source_type": 1,
+    "id_trl_eu": 5,
+    "organic_material_name": "",
+    "producing_species_name": "Oryza sativa"
+  },
+  "transformation_process": {
+    "associated_pollutants": [
+      "No significant pollutants"
+    ],
+    "brief_description": "The transformation process of Oryza sativa (rice) biomass for bioethanol production involves several key steps. Initially, the biomass undergoes pretreatment, where a combination of steam explosion and alkaline hydrolysis is applied to disrupt the lignocellulosic matrix, remove lignin, and increase cellulose digestibility. This pretreatment enhances enzyme accessibility and reduces inhibitory by-products. Following pretreatment, enzymatic hydrolysis converts cellulose and hemicellulose into fermentable sugars using specific enzymes such as cellulases. These sugars are then fermented to produce bioethanol. Additionally, metabolic engineering approaches in rice aim to modify lignin content through heterologous expression or knockout of transcription factors to optimize biomass characteristics for biorefinery applications. Lignin augmentation can improve solid fuel quality and provide valuable aromatic by-products, though it traditionally hinders saccharification efficiency.",
+    "developed_technologies": [
+      "Advanced bioprocessing technology"
+    ],
+    "evidences": [
+      {
+        "evidence_url": "",
+        "publishing_year": 2013,
+        "url_description": "Author(s). (2013). Bioethanol production from rice straw residues. PMC, 2013. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3804203/"
+      },
+      {
+        "evidence_url": "",
+        "publishing_year": 2024,
+        "url_description": "Rifky Yusron et al. (2024). \"Effect of fermentation duration on rice straw (Oryza Sativa L) in bioethanol production\". Bio-Conference. Available at: https://www.bio-conferences.org/articles/bioconf/pdf/2024/65/bioconf_btmic2024_01059.pdf"
+      },
+      {
+        "evidence_url": "",
+        "publishing_year": 2025,
+        "url_description": "Author(s). (2025). Bioethanol Production from Oryza sativa Husk Combined ... SSRN. Retrieved from https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5228607"
+      },
+      {
+        "evidence_url": "",
+        "publishing_year": 2023,
+        "url_description": "Advanced Biofuels USA. (2025, April 3). Argus Biofuels & Feedstocks Latin America Conference, June 24-26, 2025, São Paulo, Brazil. Advanced Biofuels USA. https://advancedbiofuelsusa.info/argus-biofuels-feedstocks-latin-america-conference-june-24-26-2025-----s-o-paulo-brazil"
+      },
+      {
+        "evidence_url": "",
+        "publishing_year": 2023,
+        "url_description": "The use of rice processing waste products supports circular bioeconomy and responsible resource management by valorizing agricultural residues otherwise considered waste [5]."
+      }
+    ],
+    "free_access": "no",
+    "industrial_applications": [],
+    "licenses_emitted": "unsure",
+    "patents_associated": "unsure",
+    "products_or_services": [
+      "Lignin-enriched biomass that can serve as solid biofuel or as a source of aromatic chemicals for biorefinery use."
+    ]
+  },
+  "scalability": {
+    "annual_availability": 365,
+    "economical_scalability": "yes",
+    "economical_scalability_challenges": "Insufficient integration of metabolic engineering approaches for lignin modification to balance solid fuel and bioethanol yield.. Lack of commercially proven large-scale biorefineries utilizing rice biomass.. Limited technological maturity in combining lignin valorization with bioethanol production to improve overall economics.",
+    "id_climate": 5,
+    "logistical_scalability": "yes",
+    "logistical_scalability_challenges": "Efficient pretreatment and enzymatic hydrolysis processes need further optimization to maximize sugar release from cellulose and hemicellulose, which currently limits large-scale yield and process consistency.. Scaling fermentation from lab or pilot scale to industrial scale requires overcoming issues of maintaining microbial activity, contamination control, and consistent ethanol yield.. Integration of lignin-enriched biomass utilization as either solid biofuel or aromatic chemical feedstock is still under development and presents challenges in separation, purification, and valorization of lignin components.. Supply chain logistics for collecting, transporting, and storing rice biomass residues (straw, bran) in sufficient quantities with minimal degradation remain a barrier.. Economic viability depends on further reduction in costs of enzymes, pretreatment chemicals, and energy input, as well as improvements in downstream bioethanol purification.",
+    "max_unit": "kg",
+    "max_value": 1000.0,
+    "min_unit": "kg",
+    "min_value": 1.0,
+    "required_equipment": [
+      "Pilot- or industrial-scale bioreactors for fermentation.",
+      "Steam explosion units for biomass pretreatment.",
+      "Alkaline hydrolysis reactors to remove lignin.",
+      "Enzymatic hydrolysis tanks with precise temperature and pH control.",
+      "Distillation units for ethanol purification to 99.5% purity.",
+      "Solid biomass handling and drying systems for lignin-enriched residue processing."
+    ],
+    "required_skills": [
+      "Bioprocess engineering expertise for scaling fermentation and hydrolysis.",
+      "Chemical engineering skills for pretreatment optimization.",
+      "Microbiology and enzymology knowledge for fermentation and enzyme use.",
+      "Process optimization and control capabilities (e.g., RSM - Response Surface Methodology).",
+      "Safety management and regulatory compliance understanding.",
+      "Analytical skills for product yield and purity assessment."
+    ],
+    "required_supplies": [
+      "Oryza sativa biomass (rice straw, husks, bran).",
+      "Enzymes for cellulose and hemicellulose hydrolysis (e.g., cellulase, hemicellulase).",
+      "Chemicals for alkaline pretreatment (e.g., NaOH).",
+      "Microbial cultures for fermentation (yeasts or bacteria).",
+      "Water and utilities for process operations.",
+      "Safety and biosafety materials for microbial handling."
+    ],
+    "technical_scalability": "yes",
+    "technical_scalability_challenges": "Optimization of pretreatment methods to efficiently disrupt lignocellulosic matrix while minimizing inhibitory by-products.. Balancing enzymatic hydrolysis conditions (temperature, pH) for maximal sugar yield.. Cost and complexity of scaling enzymatic hydrolysis and fermentation processes.. Handling and valorization of lignin-enriched residues for biofuel or aromatic chemical production.. Maintaining process safety and biosafety compliance during scale-up.. Economic feasibility considering high production costs and market conditions."
+  },
+  "sustainability": {
+    "closes_productive_cycle_gap": false,
+    "contributes_circular_economy": "This bioethanol production process aligns strongly with circular economy principles by transforming rice processing wastes, otherwise considered low-value or discarded, into renewable energy and valuable biochemicals. The reuse of lignin-enriched residues as solid biofuels or chemical feedstocks exemplifies resource efficiency and waste minimization. The overall system fosters circular bioeconomy approaches by closing material loops, reducing reliance on fossil fuels, and promoting sustainable bio-based industries. Process optimizations that enhance bioethanol yield improve economic viability, supporting scalable industrial applications and contributing to rural and agricultural economic development.",
+    "contributes_species_preservation": "The transformation of Oryza sativa biomass into bioethanol through pretreatment, enzymatic hydrolysis, and fermentation contributes to the revalorization of rice agricultural residues such as husks and straw by converting them from waste into valuable biofuels and chemical feedstocks. This process promotes sustainable waste valorization by reducing environmental burdens associated with residue disposal and enhances biomass utility. Additionally, metabolic engineering approaches targeting lignin content optimize biomass characteristics for improved biorefinery applications, further expanding industrial uses beyond fuel to include aromatic chemicals, which supports preservation through diversified biomass utilization and value addition.",
+    "id_sustainable_development_goals": [
+      12,
+      13
+    ],
+    "reduces_greenhouse_effect_gasses": true,
+    "replaces_materials_fossil_origin": true
+  },
+  "market": {
+    "donors_financing_institutions": [
+      "Bossa Invest",
+      "Kptl",
+      "Inter-American Development Bank (IDB)",
+      "Global Environment Facility (GEF)",
+      "Latin American Energy Organization (OLADE)"
+    ],
+    "economical_estimated_currency": 34,
+    "economical_estimated_unit": "kg",
+    "economical_estimated_value": 0.0,
+    "market_analysis": "",
+    "production_estimated_currency": 34,
+    "production_estimated_unit": "kg",
+    "production_estimated_value": 0.0,
+    "referent_region_businesses": [
+      "Raízen"
+    ],
+    "structure_costs_analysis": ""
+  },
+  "regulations": {
+    "certifications": "Standard industry certifications",
+    "indigenous_people_logistics": "No specific indigenous community involvement identified",
+    "permissions_access_resource": "no",
+    "quality_risks_standards": "Standard quality control measures required",
+    "regulations": "Standard regulatory compliance required",
+    "waste_management": "Standard waste management practices"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "API_URL": "http://example.com",
+  "TOKEN": "JWT_ACCESS_TOKEN_HERE"
+}

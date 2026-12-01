@@ -1,0 +1,10 @@
+.vertical-step-container {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+
+  // active item title
+  .ui.steps .step.active .title {
+    font-weight: 700;
+  }
+}

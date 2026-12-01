@@ -1,0 +1,8 @@
+/*******************************
+    User Variable Overrides
+*******************************/
+
+@selectionFocusBorderColor: #38cf92;
+@selectionVisibleBorderColor: #38cf92;
+@selectionHoverBorderColor: #38cf92;
+@selectionActiveHoverBorderColor: #38cf92;

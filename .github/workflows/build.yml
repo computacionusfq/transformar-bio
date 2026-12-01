@@ -1,0 +1,30 @@
+# Análisis estático con SonarQube (quality gate «Sonar way»), según la plantilla de
+# EL-BID. SONAR_TOKEN y SONAR_HOST_URL los configura el equipo de Código para el
+# Desarrollo al dar de alta el repositorio; mientras no existan, el análisis se omite.
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build and analyze
+    runs-on: ubuntu-latest
+    env:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+      SONAR_HOST_URL: ${{ secrets.SONAR_HOST_URL }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0  # Shallow clones should be disabled for a better relevancy of analysis
+      - uses: SonarSource/sonarqube-scan-action@v6
+        if: env.SONAR_TOKEN != ''
+      - name: SonarQube not configured
+        if: env.SONAR_TOKEN == ''
+        run: echo "::notice::SONAR_TOKEN is not set; analysis skipped until EL-BID onboards the repository."

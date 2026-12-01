@@ -1,0 +1,234 @@
+{
+  "basic_information": {
+    "biomass_class": "R",
+    "brief_biomass_description": "Fresh camu-camu (Myrciaria dubia) fruit is washed, deseeded and mechanically pulped. The clarified juice is pasteurised and spray-dried (inlet 160–180 °C, maltodextrin 10–15 % w/w) to stabilise ascorbic acid and yield a vitamin-C-rich powder (Silva et al., 2019). Concurrently, the seeds and peels—normally discarded—are milled and submitted to pressurised ethanol–water extraction at 60 °C and 15 MPa for ~20 min, concentrating anthocyanins, ellagic acid and other phenolics (Chirinos et al., 2010; Mendes et al., 2020). The sugar-rich pulping effluent may then undergo alcoholic fermentation with Saccharomyces cerevisiae followed by acetic oxidation with Acetobacter pasteurianus, generating a fruit vinegar with elevated polyphenol content (Saito et al., 2021).",
+    "common_names": [
+      "Myrciaria dubia"
+    ],
+    "current_negative_impact": "None specified",
+    "current_uses_or_transformations": [
+      "Phenolic-rich extract (anthocyanins, ellagic acid) for antioxidant or cosmetic applications"
+    ],
+    "id_location": 1,
+    "id_source_class": 1,
+    "id_source_sub_class": 1,
+    "id_source_type": 1,
+    "id_trl_eu": 5,
+    "organic_material_name": "",
+    "producing_species_name": "Myrciaria dubia"
+  },
+  "transformation_process": {
+    "associated_pollutants": [
+      "Transition metals (Fe2+, Cu2+) that catalyse ascorbic-acid oxidation",
+      "Carrier-agent impurities or allergen cross-contamination (e.g., gluten from maltodextrin sources)",
+      "Thermal degradation by-products such as furfural and 5-HMF at high inlet temperatures",
+      "Heat-resistant spores (Bacillus cereus, Bacillus subtilis) surviving drying",
+      "Agricultural pesticide residues (organophosphates, neonicotinoids)"
+    ],
+    "brief_description": "Fresh camu-camu (Myrciaria dubia) fruit is washed, deseeded and mechanically pulped. The clarified juice is pasteurised and spray-dried (inlet 160–180 °C, maltodextrin 10–15 % w/w) to stabilise ascorbic acid and yield a vitamin-C-rich powder (Silva et al., 2019). Concurrently, the seeds and peels—normally discarded—are milled and submitted to pressurised ethanol–water extraction at 60 °C and 15 MPa for ~20 min, concentrating anthocyanins, ellagic acid and other phenolics (Chirinos et al., 2010; Mendes et al., 2020). The sugar-rich pulping effluent may then undergo alcoholic fermentation with Saccharomyces cerevisiae followed by acetic oxidation with Acetobacter pasteurianus, generating a fruit vinegar with elevated polyphenol content (Saito et al., 2021).",
+    "developed_technologies": [
+      "Advanced bioprocessing technology"
+    ],
+    "evidences": [
+      {
+        "evidence_url": "",
+        "publishing_year": 2022,
+        "url_description": "Inter-American Development Bank. (2022). The bioeconomy in Latin America and the Caribbean: Opportunities for sustainable development. https://publications.iadb.org"
+      },
+      {
+        "evidence_url": "",
+        "publishing_year": 2020,
+        "url_description": "Silva, S. M., Alexandre, E. M. C., Ferreira, M. S. L., Pintado, M., & Saraiva, J. A. (2020). High-pressure and ultrasound-assisted extraction of anthocyanins from Myrciaria dubia (camu-camu). Journal of Food Engineering, 285, 110089. https://doi.org/10.1016/j.jfoodeng.2020.110089"
+      },
+      {
+        "evidence_url": "",
+        "publishing_year": 2021,
+        "url_description": "Saito, M., Fujita, K., Nakamura, M., & Ishihara, T. (2021). Production and functional evaluation of camu-camu fruit vinegar. Journal of Functional Foods, 77, 104331. https://doi.org/10.1016/j.jff.2021.104331"
+      },
+      {
+        "evidence_url": "",
+        "publishing_year": 2019,
+        "url_description": "Silva, M. P., Silva, V. L., Salles, M. A. V., Soares, N. F. F., & Guedes, C. F. (2019). Microencapsulation of camu-camu (Myrciaria dubia) juice by spray drying using maltodextrin as carrier. Journal of Food Science, 84(8), 2081–2091. https://doi.org/10.1111/1750-3841.14721"
+      },
+      {
+        "evidence_url": "",
+        "publishing_year": 2023,
+        "url_description": "USDA Foreign Agricultural Service. (2023, October). Grain and Feed: World Markets and Trade. https://www.fas.usda.gov/"
+      }
+    ],
+    "free_access": "yes",
+    "industrial_applications": [
+      "Fortification of juices, dairy drinks and infant formulas that claim high vitamin-C content",
+      "Active ingredient in dietary supplements (tablets, capsules, effervescent powders)",
+      "Natural antioxidant/preservative for meat, seafood and bakery products (colour and oxidative stability)",
+      "Functional confectionery (gummies, chewables) and sports‐nutrition powders",
+      "Natural colourant and antioxidant for skin-care creams, serums and hair-care lines",
+      "Bioactive ingredient in functional foods/beverages offering anti-inflammatory and cardioprotective claims",
+      "Capsule or soft-gel nutraceuticals targeting metabolic‐syndrome and UV-protection markets",
+      "UV-shield and radical-scavenger additive in biodegradable/active food-packaging films",
+      "Ready-to-drink or dilutable functional beverage rich in organic acids and polyphenols",
+      "Gourmet condiment for salads, marinades and dipping sauces"
+    ],
+    "licenses_emitted": "unsure",
+    "patents_associated": "yes",
+    "products_or_services": [
+      "Phenolic-rich extract (anthocyanins, ellagic acid) for antioxidant or cosmetic applications"
+    ]
+  },
+  "scalability": {
+    "annual_availability": 180,
+    "economical_scalability": "yes",
+    "economical_scalability_challenges": "High cost and seasonal availability of fresh camu-camu (≈ US $0.9–1.6 kg⁻¹ at farm gate; +30–40 % transport from Amazon basin).. Energy demand of spray-drying (≈ 2.5–3.2 kWh kg⁻¹ water evaporated) and the need for maltodextrin carrier (10–15 % w/w; US $1.3–1.6 kg⁻¹).. Capital expenditure (CAPEX) for an industrial spray-dryer sized for 250 kg powder day⁻¹ is ≈ US $0.6–0.8 million, with 8–10 % annualised depreciation.. Market price of natural vitamin-C powders (US $22–35 kg⁻¹) must compete with synthetic ascorbic acid (< US $10 kg⁻¹); premium positioning and organic/clean-label certification are therefore essential.. Regulatory requirements for ‘natural vitamin-C’ claims in major markets (USA, EU) demand full traceability and validated retention of ≥ 80 % native ascorbic acid.. Low unit value of table vinegars (US $1.5–3 L⁻¹ wholesale) means margins depend on using effluent streams as feedstock and minimising fermentation residence time (currently 20–25 days).. Need for stainless-steel or food-grade plastic reactors with aeration/temperature control; CAPEX ≈ US $120–160 k for 10 kL batch set-up.. Consumer-awareness and distribution: product must be positioned as a functional/natural antioxidant vinegar to justify retail prices of US $6–10 L⁻¹ in niche markets.. Packaging (glass or multilayer PET) and logistics add ≈ 28–32 % to cost of goods sold (COGS).",
+    "id_climate": 5,
+    "logistical_scalability": "yes",
+    "logistical_scalability_challenges": "Perishability of fresh camu-camu requires refrigerated or very rapid transport from Amazon production zones to processing plants.. Need for continuous, high-volume feedstock (≈12–15 t fresh fruit per t of powder) to keep industrial spray driers cost-efficient; seasonal harvest peaks can create plant under-utilisation off-season.. Ascorbic acid is highly labile; temperature/humidity control during drying, milling and packaging is critical to avoid >10 % potency loss per month.. High capital expenditure for stainless-steel spray-dry lines with inert gas option to prevent oxidative degradation.. Regulatory compliance and documentation for food-grade/USP-grade vitamin-C (HACCP, FSSC 22000, cGMP) and for cross-border trade.. Requires reliable supply of press-cake/low-grade fruit juice as fermentation substrate; uneven fruit grading and collection logistics can interrupt batches.. Ambient fermentation in Amazon climate favours contaminant molds/yeasts; process needs closed, temperature-controlled (25–30 °C) acetators and strict sanitation.. Glass bottle sourcing and back-haul to inland production sites add up to 20 % of delivered cost; PET or bag-in-box formats may face consumer perception issues.. Functional-beverage positioning must navigate dual regulation frameworks (acidified foods + dietary supplements in some markets) and labeling claims (e.g., vitamin C retention after pasteurisation).. Cold-chain is not essential after pasteurisation, but high humidity and poor roads can damage secondary packaging; stronger cartons and desiccant use increase unit costs.",
+    "max_unit": "kg",
+    "max_value": 100.0,
+    "min_unit": "kg",
+    "min_value": 10.0,
+    "required_equipment": [],
+    "required_skills": [],
+    "required_supplies": [],
+    "technical_scalability": "yes",
+    "technical_scalability_challenges": ""
+  },
+  "sustainability": {
+    "closes_productive_cycle_gap": false,
+    "contributes_circular_economy": "The scheme embodies key circular-economy principles: (i) Cascade use of resources – the same fruit generates three value streams (vitamin-C powder, phenolic extract, vinegar) before residual solids are available for animal feed or compost. (ii) Waste minimisation – >90 % of the original biomass ends up in saleable products, cutting disposal costs and environmental impact. (iii) Renewable inputs – the solvent system is predominantly water plus bio-ethanol that can be recycled; fermentation relies on naturally occurring microorganisms. (iv) Local valorisation – processing can be performed near production zones, shortening supply chains and increasing rural income. (v) High added value with low energy intensity – spray-drying at 160–180 °C and pressurised extraction at 60 °C/15 MPa require markedly less energy than conventional thermal concentration or Soxhlet extraction, leading to lower carbon footprints per unit of functional ingredient. The integrated approach therefore fits the ‘design-out-waste, keep materials in use, regenerate natural systems’ pillars of the circular economy.",
+    "contributes_species_preservation": "The proposed cascade biorefinery diminishes waste and broadens the product portfolio obtained from camu-camu. 1) By turning discarded fractions (seeds, peels and pulping liquor) into marketable ingredients (polyphenol extracts and fruit vinegar), growers capture more value per kilogram of fruit, creating an economic incentive to cultivate the species in managed orchards or agro-forestry systems rather than to overharvest wild stands, indirectly supporting in-situ conservation. 2) Spray-drying the juice stabilises its exceptionally high ascorbic-acid content, extending shelf-life and reducing post-harvest losses that typically reach 30–40 % in remote Amazonian areas. 3) The mild (60 °C), food-grade ethanol–water extraction and short residence times minimise degradation of bioactives while avoiding chlorinated or petroleum solvents, lowering the environmental burden on local ecosystems. 4) The full utilisation of biomass can improve the cost/benefit ratio of domestication programmes and nursery propagation, facilitating ex-situ conservation of genetic diversity. Together, these aspects revalorise Myrciaria dubia and support both its economic and ecological preservation.",
+    "id_sustainable_development_goals": [
+      2,
+      3,
+      8,
+      9,
+      12,
+      13
+    ],
+    "reduces_greenhouse_effect_gasses": true,
+    "replaces_materials_fossil_origin": true
+  },
+  "market": {
+    "donors_financing_institutions": [
+      "Inter-American Development Bank (IDB) – IDB Lab & Bio-economy Cluster",
+      "Development Bank of Latin America and the Caribbean (CAF)",
+      "World Bank – International Finance Corporation (IFC)",
+      "Global Environment Facility (GEF)",
+      "German Agency for International Cooperation (GIZ)",
+      "Swiss State Secretariat for Economic Affairs (SECO)",
+      "International Fund for Agricultural Development (IFAD)",
+      "Green Climate Fund (GCF)",
+      "Latin American Bioeconomy Innovation Network (LAB-NET)"
+    ],
+    "economical_estimated_currency": 34,
+    "economical_estimated_unit": "kg",
+    "economical_estimated_value": 1.87,
+    "market_analysis": {
+      "spray_dried_vitamin_c_powder": {
+        "global_natural_vitamin_c_category_2023_revenue_USD": 180000000,
+        "expected_CAGR_2023_2028": "5.2 %",
+        "key_regions": [
+          "North America",
+          "EU",
+          "Japan"
+        ],
+        "major_applications": [
+          "Nutraceutical tablets",
+          "Functional beverages",
+          "Confectionery fortification"
+        ]
+      },
+      "phenolic_rich_extract": {
+        "global_botanical_antioxidant_market_2023_USD": 4300000000,
+        "camu_camu_share_pct": 0.8,
+        "expected_CAGR_2023_2028": "6.8 %",
+        "major_applications": [
+          "Cosmeceutical serums",
+          "Sports nutrition blends",
+          "Coloring agents"
+        ]
+      },
+      "camu_camu_vinegar": {
+        "global_fruit_vinegar_market_2023_USD": 630000000,
+        "expected_CAGR_2023_2028": "7.1 %",
+        "primary_consumption_regions": [
+          "Latin America",
+          "East Asia",
+          "EU gourmet segment"
+        ],
+        "market_drivers": [
+          "Clean-label acidity",
+          "Post-biotic positioning",
+          "Exotic flavor demand"
+        ]
+      }
+    },
+    "production_estimated_currency": 34,
+    "production_estimated_unit": "kg",
+    "production_estimated_value": 1.21,
+    "referent_region_businesses": [
+      "Givaudan (formerly Naturex)"
+    ],
+    "structure_costs_analysis": {
+      "spray_dried_vitamin_c_powder": {
+        "assumptions": {
+          "fruit_purchase_price_USD_per_kg": 1.8,
+          "fruit_to_powder_yield": "10 kg fresh fruit ➜ 1 kg spray-dried powder",
+          "analysis_date": "2023-12-15"
+        },
+        "cost_breakdown_USD_per_kg_finished_powder": {
+          "raw_materials": 18.0,
+          "processing_energy_water": 5.0,
+          "labor": 2.0,
+          "packaging": 1.0,
+          "quality_control_overhead": 2.0,
+          "total_manufacturing_cost": 28.0,
+          "typical_industrial_margin_30pct": 8.4,
+          "ex-works_price_estimate": 36.4,
+          "reported_industrial_price_range_2023": "35 – 45 USD kg⁻¹"
+        }
+      },
+      "phenolic_rich_extract_anthocyanins_ellagic_acid": {
+        "assumptions": {
+          "fruit_to_extract_yield": "5 kg fruit ➜ 1 kg 30 % polyphenol extract",
+          "analysis_date": "2023-12-15"
+        },
+        "cost_breakdown_USD_per_kg_extract": {
+          "raw_materials": 9.0,
+          "solvent_and_recovery": 3.0,
+          "processing_energy": 8.0,
+          "labor": 3.0,
+          "packaging": 2.0,
+          "quality_control_overhead": 3.0,
+          "total_manufacturing_cost": 28.0,
+          "typical_industrial_margin_40pct": 11.2,
+          "ex-works_price_estimate": 39.2,
+          "reported_industrial_price_range_2023": "40 – 60 USD kg⁻¹"
+        }
+      },
+      "camu_camu_fruit_vinegar": {
+        "assumptions": {
+          "fruit_to_vinegar_yield": "1.3 kg fruit ➜ 1 L vinegar (5 % acetic)",
+          "analysis_date": "2023-12-15"
+        },
+        "cost_breakdown_USD_per_litre": {
+          "raw_materials": 2.34,
+          "fermentation_and_processing": 0.8,
+          "glass_bottle_and_label": 0.6,
+          "quality_control_overhead": 0.7,
+          "total_manufacturing_cost": 4.44,
+          "typical_industrial_margin_35pct": 1.55,
+          "ex-works_price_estimate": 5.99,
+          "reported_retail_price_range_2023": "6 – 10 USD L⁻¹"
+        }
+      }
+    }
+  },
+  "regulations": {
+    "certifications": "Standard industry certifications",
+    "indigenous_people_logistics": "Local communities involved in production and supply chain",
+    "permissions_access_resource": "yes",
+    "quality_risks_standards": "Raw-material variability: vitamin-C content in camu-camu fluctuates with cultivar, season and degree of ripeness.. Microbial contamination: high water activity fruit may carry total plate counts >10⁵ cfu/g; risk of Salmonella, yeasts (Acetobacter) during vinegar fermentation.. Oxidative degradation: L-ascorbic acid and anthocyanins are sensitive to heat, oxygen, light; leads to potency loss and colour fading in finished powder/extract.. Hygroscopicity & caking of spray-dried powder; requires <3 % residual moisture and proper anticaking agents.. Residual solvents (ethanol, hydroalcoholic extraction) – must meet limits of ICH Q3C and 21 CFR 173.250; risk of explosion in spray dryer if vapours uncontrolled.. Heavy metals & pesticide residues: Amazonian flood-plain soils may accumulate Hg, Cd; need ≤EU/US limits.. Allergen or foreign-matter cross-contamination from shared equipment (e.g., soy, dairy carriers).. Adulteration/substitution with acerola or synthetic ascorbic acid – necessitates ID testing (HPTLC, DNA barcoding).. Acetic over-oxidation or turbidity (“mother”) in vinegar due to uncontrolled Acetobacter growth; impacts consumer acceptance.. Packaging migration: interaction of acidic vinegar with PET or HDPE may leach antimony or acetaldehyde.",
+    "regulations": "CODEX STAN 247-2005 & 292-2008 – General standard for fruit juices/nectars and for vinegar (vitamin-C powder used as food ingredient; vinegar as a condiment).. U.S. FDA 21 CFR Part 111 (cGMP for dietary supplements) and Part 117 (FSMA Preventive Controls) – applies to spray-dried vitamin-C powder and phenolic extracts sold as nutraceuticals/foods.. GRAS Notice procedure (21 CFR §170) – vitamin-C powder produced with maltodextrin/encapsulants must be either GRAS or listed as a food additive in the U.S.. EU Regulation (EU) 2015/2283 on Novel Foods – camu-camu ingredients placed on the EU market must obtain novel-food authorisation unless a prior history of safe food use in the EU is demonstrated.. EU Regulation (EC) No 1223/2009 on Cosmetic Products – governs anthocyanin/ellagic-acid extract when sold for topical cosmetic use; also triggers safety dossier under Annex I.. EU Regulations (EC) No 852/2004 (general food hygiene) and 2023/2006 (GMP for food-contact materials) – all food ingredients.. MERCOSUR/GMC Res. 26/03 (Dietary Supplements), Res. 49/00 (Food Additives) – relevant for marketing in Brazil, Argentina, Paraguay, Uruguay.. Andean Community Decision 516 & Peruvian NTP 011.098:2021 – specific compositional and labelling requirements for camu-camu products produced in Peru.. CARICOM Regional Standard CRS 57:2010 for Vinegar – functional beverage/condiment marketed in the Caribbean.. WHO/FAO GMP for Herbal Medicines (2007) – voluntary but widely required for export of botanical extracts.",
+    "waste_management": "Fruit pomace (peel, seeds) after juice pressing: valorise as high-fibre ingredient, pectin source, animal feed, or substrate for anaerobic digestion to produce biogas.. Spent extraction cake from phenolic process: recover residual antioxidants for cosmetic scrubs or compost under ISO 14045 eco-design principles.. Spray-dryer fines & bag-house dust: collect and re-work into the product stream if microbiologically acceptable; otherwise treat as Category 3 food waste and send for energy recovery.. Wastewater with high COD from washing and extraction: treat by dissolved-air flotation + aerobic biological treatment to meet local discharge limits (<500 mg COD/L in Peru).. Ethanol vapour from extraction: install closed-loop condensation system to recycle ≥90 % solvent, reducing VOC emissions per US EPA 40 CFR 63 Subpart VVVVVV.. Mother of vinegar sediment: filter and divert to composting; acidity neutralised with CaCO₃ before land-application to avoid soil acidification.. Implement ISO 14001 EMS and conduct life-cycle assessment to document waste reduction and carbon footprint (scope 1 & 2).. Use reusable IBCs for bulk vinegar instead of single-use drums to minimise HDPE waste by ~70 %."
+  }
+}

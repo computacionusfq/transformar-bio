@@ -1,0 +1,62 @@
+{
+  "include": ["src/**/*", "documentation/**/*"],
+  "exclude": [
+    ".serverless",
+    ".webpack",
+    "build",
+    "node_modules",
+    "src/**/*.spec.*",
+    "documentation/**/*.spec.*"
+  ],
+
+  "ts-node": {
+    "files": true,
+    "require": ["tsconfig-paths/register"],
+    "compilerOptions": {
+      "module": "commonjs"
+    }
+  },
+
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@common/*": ["src/common/*"],
+      "@db/*": ["src/db/*"],
+      "@models/*": ["src/db/models/*"],
+      "@schemas/*": ["src/db/schemas/*"],
+      "@services/*": ["src/db/services/*"],
+      "@functions/*": ["src/functions/*"],
+      "@handlers/*": ["src/handlers/*"]
+    },
+
+    "target": "es6",
+    "module": "es6",
+    "allowJs": false,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "outDir": "build",
+    "resolveJsonModule": true,
+
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "strictFunctionTypes": true,
+    "strictPropertyInitialization": true,
+    "noImplicitThis": true,
+    "alwaysStrict": true,
+
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitOverride": true,
+
+    "moduleResolution": "node",
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true
+  }
+}

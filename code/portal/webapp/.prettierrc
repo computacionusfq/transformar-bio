@@ -1,0 +1,21 @@
+{
+  "singleQuote": true,
+  "trailingComma": "none",
+  "overrides": [
+    {
+      "files": "**/i18n/strings/*.js",
+      "options": {
+        "printWidth": 1024
+      }
+    },
+    {
+      "files": [
+        "**/components/transformation/transformationView/sections/*.jsx",
+        "**/components/forms/transformationForm/views/*.jsx"
+      ],
+      "options": {
+        "printWidth": 128
+      }
+    }
+  ]
+}

@@ -1,0 +1,1786 @@
+frameworkVersion: '3'
+
+app: ${env:APP_STACK_NAME}
+service: ${env:SERVICE_NAME}
+
+configValidationMode: error
+useDotenv: true
+
+plugins:
+  - serverless-deployment-bucket
+  - serverless-iam-roles-per-function
+  - serverless-plugin-scripts
+  - serverless-webpack
+  - serverless-offline
+
+package:
+  patterns:
+    - 'src/**/!(*.spec).ts'
+  excludeDevDependencies: true
+  individually: ${strToBool(${env:SERVERLESS_PACKAGE_INDIVIDUALLY})}
+
+custom:
+  resolvedPgHost: !GetAtt Database.Endpoint.Address
+  pgHostByStage:
+    prod: ${self:custom.resolvedPgHost, env:PG_HOST}
+    testing: ${self:custom.resolvedPgHost, env:PG_HOST}
+
+  dbSize:
+    prod: '20'
+    testing: '20'
+    local: '20'
+
+  serverless-offline:
+    httpPort: ${env:SERVERLESS_OFFLINE_PORT}
+    printOutput: true
+
+  offline:
+    customAuthenticationProvider: ./src/local/localAuthProvider
+
+  webpack:
+    webpackConfig: ./config.webpack.js
+    includeModules:
+      forceExclude:
+        - aws-sdk
+
+  scripts:
+    hooks:
+      deploy:finalize: sls invoke -f firstTimeSetup --stage ${sls:stage}
+
+provider:
+  name: aws
+  runtime: nodejs14.x
+  region: ${opt:region, env:AWS_STACK_REGION}
+  stackName: ${param:RESOLVED_SERVICE_NAME}-stack
+  memorySize: 256
+  timeout: 29
+  logRetentionInDays: 60
+  deploymentPrefix: serverless
+  versionFunctions: true
+  deploymentBucket:
+    name: ${param:RESOLVED_SERVICE_NAME}-sls-deploys
+    serverSideEncryption: AES256
+    blockPublicAccess: true
+
+  httpApi:
+    cors: true
+    name: ${param:RESOLVED_SERVICE_NAME}-ApiGatewayV2HttpApi
+    authorizers:
+      cognitoAuthorizer:
+        identitySource: $request.header.Authorization
+        audience:
+          - Ref: CognitoUserPoolClient
+        issuerUrl:
+          Fn::Join:
+            - ''
+            - - 'https://cognito-idp.'
+              - !Ref AWS::Region
+              - '.amazonaws.com/'
+              - Ref: CognitoUserPool
+
+      optionalAuthorizer:
+        type: request
+        payloadVersion: '2.0'
+        functionName: optionalAuthorizer
+        resultTtlInSeconds: 0
+        identitySource:
+          - $request.header.Authorization
+
+  logs:
+    frameworkLambda: true
+  iam:
+    role:
+      statements:
+        - Effect: Allow
+          Action:
+            - xray:PutTraceSegments
+            - xray:PutTelemetryRecords
+          Resource: "*"
+
+  tags:
+    App: ${self:app}
+    Service: ${self:service}
+    Stage: ${sls:stage}
+
+  environment:
+    AWS_STACK_REGION: ${self:provider.region}
+    AWS_ACCOUNT_ID: ${aws:accountId, env:AWS_ACCOUNT_ID}
+    DEVELOPMENT_STAGE: ${sls:stage, env:DEVELOPMENT_STAGE}
+    APP_STACK_NAME: ${env:APP_STACK_NAME}
+    PG_USER: ${env:PG_USER}
+    PG_HOST: ${self:custom.pgHostByStage.${sls:stage}, env:PG_HOST}
+    PG_DB: ${env:PG_DB}
+    PG_PASSWORD: ${env:PG_PASSWORD}
+    PG_PORT: ${env:PG_PORT}
+    WEBSITE_URL: ${env:WEBSITE_URL}
+    AWS_TRANSLATE_ACCESS_KEY_ID: ${env:AWS_TRANSLATE_ACCESS_KEY_ID}
+    AWS_TRANSLATE_SECRET_ACCESS_KEY: ${env:AWS_TRANSLATE_SECRET_ACCESS_KEY}
+    AWS_SES_ACCESS_KEY_ID: ${env:AWS_SES_ACCESS_KEY_ID}
+    AWS_SES_SECRET_ACCESS_KEY: ${env:AWS_SES_SECRET_ACCESS_KEY}
+    COGNITO_CLIENT_ID: ${env:COGNITO_CLIENT_ID}
+    COGNITO_POOL_ID: ${env:COGNITO_POOL_ID}
+
+resources:
+  Description: AWS CloudFormation template to generate the ${param:RESOLVED_SERVICE_NAME} serverless stack
+  Resources:
+    Vpc:
+      Type: AWS::EC2::VPC
+      Properties:
+        CidrBlock: 10.0.0.0/16
+        InstanceTenancy: default
+        EnableDnsSupport: true
+        EnableDnsHostnames: true
+
+    InternetGateway:
+      Type: AWS::EC2::InternetGateway
+
+    VPCGatewayAttachment:
+      Type: AWS::EC2::VPCGatewayAttachment
+      Properties:
+        InternetGatewayId: !Ref InternetGateway
+        VpcId: !Ref Vpc
+
+    RouteTable:
+      Type: AWS::EC2::RouteTable
+      Properties:
+        VpcId: !Ref Vpc
+
+    PublicRoute:
+      Type: AWS::EC2::Route
+      Properties:
+        GatewayId: !Ref InternetGateway
+        RouteTableId: !Ref RouteTable
+        DestinationCidrBlock: 0.0.0.0/0
+
+    PublicSubnetPublicRouteTableAssociation:
+      Type: AWS::EC2::SubnetRouteTableAssociation
+      Properties:
+        RouteTableId: !Ref RouteTable
+        SubnetId: !Ref PublicSubnet
+
+    PrivateSubnet1PublicRouteTableAssociation:
+      Type: AWS::EC2::SubnetRouteTableAssociation
+      Properties:
+        RouteTableId: !Ref RouteTable
+        SubnetId: !Ref PrivateSubnet1
+
+    PrivateSubnet2PublicRouteTableAssociation:
+      Type: AWS::EC2::SubnetRouteTableAssociation
+      Properties:
+        RouteTableId: !Ref RouteTable
+        SubnetId: !Ref PrivateSubnet2
+
+    PublicSubnet:
+      Type: AWS::EC2::Subnet
+      Properties:
+        CidrBlock: 10.0.0.0/18
+        VpcId: !Ref Vpc
+
+    PrivateSubnet1:
+      Type: AWS::EC2::Subnet
+      Properties:
+        AvailabilityZone: us-east-1a
+        CidrBlock: 10.0.64.0/18
+        VpcId: !Ref Vpc
+
+    PrivateSubnet2:
+      Type: AWS::EC2::Subnet
+      Properties:
+        AvailabilityZone: us-east-1b
+        CidrBlock: 10.0.128.0/18
+        VpcId: !Ref Vpc
+
+    Database:
+      Type: AWS::RDS::DBInstance
+      Properties:
+        DBName: ${env:PG_DB}
+        AllocatedStorage: ${self:custom.dbSize.${sls:stage}}
+        DBInstanceClass: db.t3.micro
+        Engine: postgres
+        EngineVersion: "14.2"
+        MasterUsername: ${env:PG_USER}
+        MasterUserPassword: ${env:PG_PASSWORD}
+        Port: ${env:PG_PORT}
+        DBSubnetGroupName: !Ref DBSubnetGroup
+        VPCSecurityGroups:
+          - !Ref DatabaseVpcSecurityGroup
+
+    DBSubnetGroup:
+      Type: AWS::RDS::DBSubnetGroup
+      Properties:
+        DBSubnetGroupName: ${param:RESOLVED_SERVICE_NAME}-PrivateDbSubnet
+        DBSubnetGroupDescription: PrivateDbSubnet
+        SubnetIds:
+          - !Ref PublicSubnet
+          - !Ref PrivateSubnet1
+          - !Ref PrivateSubnet2
+
+    DatabaseVpcSecurityGroup:
+      Type: AWS::EC2::SecurityGroup
+      Properties:
+        GroupName: ${param:RESOLVED_SERVICE_NAME}-DBSecurityGroup
+        GroupDescription: Allow local access
+        SecurityGroupIngress:
+          - CidrIp: 10.0.0.0/16
+            IpProtocol: tcp
+            FromPort: ${env:PG_PORT}
+            ToPort: ${env:PG_PORT}
+          - CidrIp: 0.0.0.0/0
+            IpProtocol: tcp
+            FromPort: ${env:PG_PORT}
+            ToPort: ${env:PG_PORT}
+        VpcId: !Ref Vpc
+
+    CognitoUserPool:
+      Type: AWS::Cognito::UserPool
+      Properties:
+        AccountRecoverySetting:
+          RecoveryMechanisms:
+            - Name: verified_email
+              Priority: 1
+        Policies:
+          PasswordPolicy:
+            MinimumLength: 8
+            RequireLowercase: true
+            RequireNumbers: false
+            RequireSymbols: true
+            RequireUppercase: true
+        AutoVerifiedAttributes:
+          - email
+        UsernameAttributes:
+          - email
+        UsernameConfiguration:
+          CaseSensitive: false
+        UserPoolName: ${param:RESOLVED_SERVICE_NAME}-user-pool
+        VerificationMessageTemplate:
+          DefaultEmailOption: CONFIRM_WITH_LINK
+        EmailConfiguration:
+          EmailSendingAccount: DEVELOPER
+          From: no-reply@transformar.bio
+          SourceArn: ${env:ARN_SES_IDENTITY}
+        Schema:
+          - AttributeDataType: String
+            Name: preferred_username
+            Required: true
+            Mutable: true
+            DeveloperOnlyAttribute: false
+            StringAttributeConstraints:
+              MinLength: '3'
+              MaxLength: '20'
+          - AttributeDataType: String
+            Name: email
+            Required: true
+            Mutable: false
+            DeveloperOnlyAttribute: false
+          - AttributeDataType: String
+            Name: given_name
+            Required: true
+            Mutable: true
+            DeveloperOnlyAttribute: false
+          - AttributeDataType: String
+            Name: family_name
+            Required: true
+            Mutable: true
+            DeveloperOnlyAttribute: false
+          - AttributeDataType: String
+            Name: picture
+            Required: true
+            Mutable: true
+            DeveloperOnlyAttribute: false
+          - AttributeDataType: String
+            Name: locale
+            Required: true
+            Mutable: true
+            DeveloperOnlyAttribute: false
+
+    CognitoUserPoolClient:
+      Type: AWS::Cognito::UserPoolClient
+      Properties:
+        AllowedOAuthFlowsUserPoolClient: true
+        AllowedOAuthScopes:
+          - email
+          - openid
+        AllowedOAuthFlows:
+          - code
+        ClientName: ${param:RESOLVED_SERVICE_NAME}-user-pool-client
+        CallbackURLs:
+          - ${env:OAUTH_REDIRECT_URI}
+        DefaultRedirectURI: ${env:OAUTH_REDIRECT_URI}
+        UserPoolId: !Ref CognitoUserPool
+        ExplicitAuthFlows:
+          - ALLOW_USER_PASSWORD_AUTH
+          - ALLOW_REFRESH_TOKEN_AUTH
+          - ALLOW_USER_SRP_AUTH
+        GenerateSecret: false
+        SupportedIdentityProviders:
+          - COGNITO
+
+    CognitoUserPoolDomain:
+      Type: AWS::Cognito::UserPoolDomain
+      Properties:
+        Domain: ${param:RESOLVED_SERVICE_NAME}-pool-domain
+        UserPoolId: !Ref CognitoUserPool
+
+params:
+  default:
+    RESOLVED_SERVICE_NAME: ${self:service}-${sls:stage}
+
+functions:
+  optionalAuthorizer:
+    handler: src/handlers/_auth/optionalAuthorizer.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-optionalAuthorizer
+    description: Lambda authorizer that allows unauthenticated requests.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-optionalAuthorizer
+    iamRoleStatementsInherit: true
+
+  firstTimeSetup:
+    handler: src/handlers/firstTimeSetup.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-firstTimeSetup
+    description: Lambda function triggered by Stack changes/deployments
+    timeout: 180
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-firstTimeSetup
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+
+  manGetOngoingCuration:
+    handler: src/functions/_manuallyInvoked/curations/getOngoingCuration.lambda
+    name: ${env:APP_STACK_NAME}-${env:DEVELOPMENT_STAGE}-manGetOngoingCuration
+    description: Manually invoked lambda for getting an ongoing curation.
+    iamRoleStatementsName: ${env:APP_STACK_NAME}-${env:DEVELOPMENT_STAGE}-manGetOngoingCuration
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+
+  manPublishTransformationAwCur:
+    handler: src/functions/_manuallyInvoked/transformations/publishTransformationAwaitingCuration.lambda
+    name: ${env:APP_STACK_NAME}-${env:DEVELOPMENT_STAGE}-manPublishTransformationAwCur
+    description: Manually invoked lambda for publishing a transformation awaiting curation.
+    iamRoleStatementsName: ${env:APP_STACK_NAME}-${env:DEVELOPMENT_STAGE}-manPublishTransformationAwCur
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+
+  manGetNotifCurators:
+    handler: src/functions/_manuallyInvoked/users/getNotifiableCuratorsWithTransformationCount.lambda
+    name: ${env:APP_STACK_NAME}-${env:DEVELOPMENT_STAGE}-manGetNotifCurators
+    description: Manually invoked lambda for getting a notifiable curator emails and transformation count.
+    iamRoleStatementsName: ${env:APP_STACK_NAME}-${env:DEVELOPMENT_STAGE}-manGetNotifCurators
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+
+  cronWeeklyNotifyCurators:
+    handler: src/handlers/_cron/users/weeklyNotifyCurators.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-cronWeeklyNotifyCurators
+    description: Notify curators of awaiting curation transformations weekly.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-cronWeeklyNotifyCurators
+    iamRoleStatementsInherit: true
+    events:
+      - schedule: cron(0 15 ? * TUE *)
+
+  cronDailyCleanExpOngCur:
+    handler: src/handlers/_cron/curations/dailyCleanExpiredOngoingCurations.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-cronDailyCleanExpOngCur
+    description: Check for and delete expired ongoing curations daily.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-cronDailyCleanExpOngCur
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - schedule: cron(0 9 ? * * *)
+
+  authPreSignUp:
+    handler: src/handlers/_cognito/preSignUp.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-authPreSignUp
+    description: Validate user data before creating it.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-authPreSignUp
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - cognitoUserPool:
+          pool: ${param:RESOLVED_SERVICE_NAME}-user-pool
+          trigger: PreSignUp
+          existing: true
+
+  authPostConfirmation:
+    handler: src/handlers/_cognito/postConfirmation.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-authPostConfirmation
+    description: Create a user on RDS when signing up through Cognito.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-authPostConfirmation
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - cognitoUserPool:
+          pool: ${param:RESOLVED_SERVICE_NAME}-user-pool
+          trigger: PostConfirmation
+          existing: true
+
+  authCustomMessage:
+    handler: src/handlers/_cognito/customMessage.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-authCustomMessage
+    description: Send custom Cognito emails.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-authCustomMessage
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - cognitoUserPool:
+          pool: ${param:RESOLVED_SERVICE_NAME}-user-pool
+          trigger: CustomMessage
+          existing: true
+
+  listUsers:
+    handler: src/handlers/users/listUsers.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-listUsers
+    description: List all users.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-listUsers
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /users
+          method: GET
+
+  getCurrentUser:
+    handler: src/handlers/users/getCurrentUser.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-getCurrentUser
+    description: Get the current user.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-getCurrentUser
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /users/me
+          method: GET
+          authorizer:
+            name: cognitoAuthorizer
+
+  findUserByUsername:
+    handler: src/handlers/users/findUserByUsername.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-findUserByUsername
+    description: Get a user by its username.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-findUserByUsername
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /users/{username}
+          method: GET
+
+  findFullUserByUsername:
+    handler: src/handlers/users/findFullUserByUsername.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-findFullUserByUsername
+    description: Get a full user by its username.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-findFullUserByUsername
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /users/{username}/full
+          method: GET
+          authorizer:
+            name: optionalAuthorizer
+
+  updateCurrentUser:
+    handler: src/handlers/users/updateCurrentUser.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-updateCurrentUser
+    description: Update the current user.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-updateCurrentUser
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /users/me
+          method: PATCH
+          authorizer:
+            name: cognitoAuthorizer
+
+  updateUser:
+    handler: src/handlers/admin/users/updateUser.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-updateUser
+    description: Update another user. Requires ADMINISTRATOR role.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-updateUser
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /admin/users/{username}
+          method: PATCH
+          authorizer:
+            name: cognitoAuthorizer
+
+  listPubTransByUser:
+    handler: src/handlers/users/transformations/listPublishedTransformationsByUser.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-listPubTransByUser
+    description: List all published transformations authored by a user by their username.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-listPubTransByUser
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /users/{username}/transformations/published
+          method: GET
+          authorizer:
+            name: optionalAuthorizer
+
+  listPubCurTransByUser:
+    handler: src/handlers/users/curations/listPublishedCuratedTransformationsByUser.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-listPubCurTransByUser
+    description: List all published transformations curated by a user by their username.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-listPubCurTransByUser
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /users/{username}/curations/published
+          method: GET
+          authorizer:
+            name: optionalAuthorizer
+
+  listAllResources:
+    handler: src/handlers/resources/listAllResources.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-listAllResources
+    description: List all resources.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-listAllResources
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources
+          method: GET
+          authorizer:
+            name: cognitoAuthorizer
+
+  listLanguages:
+    handler: src/handlers/resources/languages/listLanguages.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-listLanguages
+    description: List all language resources.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-listLanguages
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/languages
+          method: GET
+          authorizer:
+            name: cognitoAuthorizer
+
+  findLanguageByShortName:
+    handler: src/handlers/resources/languages/findLanguageByShortName.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-findLanguageByShortName
+    description: Get a language by its short name.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-findLanguageByShortName
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/languages/{shortName}
+          method: GET
+          authorizer:
+            name: cognitoAuthorizer
+
+  listClimates:
+    handler: src/handlers/resources/climates/listClimates.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-listClimates
+    description: List all climate resources.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-listClimates
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/climates
+          method: GET
+          authorizer:
+            name: cognitoAuthorizer
+
+  createClimate:
+    handler: src/handlers/resources/climates/createClimate.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-createClimate
+    description: Create a new climate.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-createClimate
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/climates
+          method: POST
+          authorizer:
+            name: cognitoAuthorizer
+
+  updateClimateById:
+    handler: src/handlers/resources/climates/updateClimateById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-updateClimateById
+    description: Update a climate by its ID.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-updateClimateById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/climates/{id}
+          method: PATCH
+          authorizer:
+            name: cognitoAuthorizer
+
+  deleteClimateById:
+    handler: src/handlers/resources/climates/deleteClimateById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-deleteClimateById
+    description: Delete a climate by its ID.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-deleteClimateById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/climates/{id}
+          method: DELETE
+          authorizer:
+            name: cognitoAuthorizer
+
+  listCurrencies:
+    handler: src/handlers/resources/currencies/listCurrencies.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-listCurrencies
+    description: List all currency resources.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-listCurrencies
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/currencies
+          method: GET
+          authorizer:
+            name: cognitoAuthorizer
+
+  createCurrency:
+    handler: src/handlers/resources/currencies/createCurrency.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-createCurrency
+    description: Create a new currency.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-createCurrency
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/currencies
+          method: POST
+          authorizer:
+            name: cognitoAuthorizer
+
+  updateCurrencyById:
+    handler: src/handlers/resources/currencies/updateCurrencyById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-updateCurrencyById
+    description: Update a currency by its ID.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-updateCurrencyById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/currencies/{id}
+          method: PATCH
+          authorizer:
+            name: cognitoAuthorizer
+
+  deleteCurrencyById:
+    handler: src/handlers/resources/currencies/deleteCurrencyById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-deleteCurrencyById
+    description: Delete a currency by its ID.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-deleteCurrencyById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/currencies/{id}
+          method: DELETE
+          authorizer:
+            name: cognitoAuthorizer
+
+  listLocations:
+    handler: src/handlers/resources/locations/listLocations.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-listLocations
+    description: List all location resources.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-listLocations
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/locations
+          method: GET
+          authorizer:
+            name: cognitoAuthorizer
+
+  createLocation:
+    handler: src/handlers/resources/locations/createLocation.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-createLocation
+    description: Create a new location.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-createLocation
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/locations
+          method: POST
+          authorizer:
+            name: cognitoAuthorizer
+
+  updateLocationById:
+    handler: src/handlers/resources/locations/updateLocationById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-updateLocationById
+    description: Update a location by its ID.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-updateLocationById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/locations/{id}
+          method: PATCH
+          authorizer:
+            name: cognitoAuthorizer
+
+  deleteLocationById:
+    handler: src/handlers/resources/locations/deleteLocationById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-deleteLocationById
+    description: Delete a location by its ID.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-deleteLocationById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/locations/{id}
+          method: DELETE
+          authorizer:
+            name: cognitoAuthorizer
+
+  listSourceClasses:
+    handler: src/handlers/resources/source-classes/listSourceClasses.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-listSourceClasses
+    description: List all source class resources.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-listSourceClasses
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/source-classes
+          method: GET
+          authorizer:
+            name: cognitoAuthorizer
+
+  createSourceClass:
+    handler: src/handlers/resources/source-classes/createSourceClass.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-createSourceClass
+    description: Create a new source class.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-createSourceClass
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/source-classes
+          method: POST
+          authorizer:
+            name: cognitoAuthorizer
+
+  updateSourceClassById:
+    handler: src/handlers/resources/source-classes/updateSourceClassById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-updateSourceClassById
+    description: Update a source class by its ID.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-updateSourceClassById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/source-classes/{id}
+          method: PATCH
+          authorizer:
+            name: cognitoAuthorizer
+
+  deleteSourceClassById:
+    handler: src/handlers/resources/source-classes/deleteSourceClassById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-deleteSourceClassById
+    description: Delete a source class by its ID.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-deleteSourceClassById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/source-classes/{id}
+          method: DELETE
+          authorizer:
+            name: cognitoAuthorizer
+
+  listSourceSubClasses:
+    handler: src/handlers/resources/source-sub-classes/listSourceSubClasses.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-listSourceSubClasses
+    description: List all source sub class resources.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-listSourceSubClasses
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/source-sub-classes
+          method: GET
+          authorizer:
+            name: cognitoAuthorizer
+
+  createSourceSubClass:
+    handler: src/handlers/resources/source-sub-classes/createSourceSubClass.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-createSourceSubClass
+    description: Create a new source sub class.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-createSourceSubClass
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/source-sub-classes
+          method: POST
+          authorizer:
+            name: cognitoAuthorizer
+
+  updateSourceSubClassById:
+    handler: src/handlers/resources/source-sub-classes/updateSourceSubClassById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-updateSourceSubClassById
+    description: Update a source sub class by its ID.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-updateSourceSubClassById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/source-sub-classes/{id}
+          method: PATCH
+          authorizer:
+            name: cognitoAuthorizer
+
+  deleteSourceSubClassById:
+    handler: src/handlers/resources/source-sub-classes/deleteSourceSubClassById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-deleteSourceSubClassById
+    description: Delete a source sub class by its ID.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-deleteSourceSubClassById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/source-sub-classes/{id}
+          method: DELETE
+          authorizer:
+            name: cognitoAuthorizer
+
+  listSourceTypes:
+    handler: src/handlers/resources/source-types/listSourceTypes.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-listSourceTypes
+    description: List all source type resources.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-listSourceTypes
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/source-types
+          method: GET
+          authorizer:
+            name: cognitoAuthorizer
+
+  createSourceType:
+    handler: src/handlers/resources/source-types/createSourceType.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-createSourceType
+    description: Create a new source type.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-createSourceType
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/source-types
+          method: POST
+          authorizer:
+            name: cognitoAuthorizer
+
+  updateSourceTypeById:
+    handler: src/handlers/resources/source-types/updateSourceTypeById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-updateSourceTypeById
+    description: Update a source type by its ID.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-updateSourceTypeById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/source-types/{id}
+          method: PATCH
+          authorizer:
+            name: cognitoAuthorizer
+
+  deleteSourceTypeById:
+    handler: src/handlers/resources/source-types/deleteSourceTypeById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-deleteSourceTypeById
+    description: Delete a source type by its ID.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-deleteSourceTypeById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/source-types/{id}
+          method: DELETE
+          authorizer:
+            name: cognitoAuthorizer
+
+  listTRLEU:
+    handler: src/handlers/resources/trl-eu/listTRLEU.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-listTRLEU
+    description: List all TRL-EU resources.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-listTRLEU
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/trl-eu
+          method: GET
+          authorizer:
+            name: cognitoAuthorizer
+
+  createTRLEU:
+    handler: src/handlers/resources/trl-eu/createTRLEU.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-createTRLEU
+    description: Create a new TRL-EU.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-createTRLEU
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/trl-eu
+          method: POST
+          authorizer:
+            name: cognitoAuthorizer
+
+  updateTRLEUById:
+    handler: src/handlers/resources/trl-eu/updateTRLEUById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-updateTRLEUById
+    description: Update a TRL-EU by its ID.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-updateTRLEUById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/trl-eu/{id}
+          method: PATCH
+          authorizer:
+            name: cognitoAuthorizer
+
+  deleteTRLEUById:
+    handler: src/handlers/resources/trl-eu/deleteTRLEUById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-deleteTRLEUById
+    description: Delete a TRL-EU by its ID.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-deleteTRLEUById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/trl-eu/{id}
+          method: DELETE
+          authorizer:
+            name: cognitoAuthorizer
+
+  listSusDevGoals:
+    handler: src/handlers/resources/sustainable-development-goals/listSustainableDevelopmentGoal.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-listSusDevGoals
+    description: List all sustainable development goal resources.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-listSusDevGoals
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/sustainable-development-goals
+          method: GET
+          authorizer:
+            name: cognitoAuthorizer
+
+  createSusDevGoal:
+    handler: src/handlers/resources/sustainable-development-goals/createSustainableDevelopmentGoal.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-createSusDevGoal
+    description: Create a new sustainable development goal.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-createSusDevGoal
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/sustainable-development-goals
+          method: POST
+          authorizer:
+            name: cognitoAuthorizer
+
+  updateSusDevGoalById:
+    handler: src/handlers/resources/sustainable-development-goals/updateSustainableDevelopmentGoalById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-updateSusDevGoalById
+    description: Update a sustainable development goal by its ID.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-updateSusDevGoalById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/sustainable-development-goals/{id}
+          method: PATCH
+          authorizer:
+            name: cognitoAuthorizer
+
+  deleteSusDevGoalById:
+    handler: src/handlers/resources/sustainable-development-goals/deleteSustainableDevelopmentGoalById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-deleteSusDevGoalById
+    description: Delete a sustainable development goal by its ID.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-deleteSusDevGoalById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /resources/sustainable-development-goals/{id}
+          method: DELETE
+          authorizer:
+            name: cognitoAuthorizer
+
+  createTransformation:
+    handler: src/handlers/transformations/createTransformation.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-createTransformation
+    description: Create a new transformation for the requesting user.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-createTransformation
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /transformations
+          method: POST
+          authorizer:
+            name: cognitoAuthorizer
+
+  listUnpublishedTransformationsForUser:
+    handler: src/handlers/transformations/unpublished/listUnpublishedTransformationsForUser.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-listUnpubTransForUserById
+    description: List all unpublished transformations for user.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-listUnpubTransForUserById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /transformations/unpublished
+          method: GET
+          authorizer:
+            name: cognitoAuthorizer
+
+  findUnpublishedTransformationForUserById:
+    handler: src/handlers/transformations/unpublished/findUnpublishedTransformationForUserById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-findUnpubTransForUserById
+    description: Get an unpublished transformation for user by id.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-findUnpubTransForUserById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /transformations/unpublished/{id}
+          method: GET
+          authorizer:
+            name: cognitoAuthorizer
+
+  updateUnpublishedTransformationForUserById:
+    handler: src/handlers/transformations/unpublished/updateUnpublishedTransformationForUserById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-updateUnpubTransForUserById
+    description: Update an unpublished transformation for user by id.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-updateUnpubTransForUserById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /transformations/unpublished/{id}
+          method: PATCH
+          authorizer:
+            name: cognitoAuthorizer
+
+  updateUnpubTransMetadataForUserById:
+    handler: src/handlers/transformations/unpublished/metadata/updateUnpublishedTransformationMetadataForUserById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-updateUnpubTransMetadataForUserById
+    description: Update the metadata of an unpublished transformation for user by id.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-updateUnpubTransMetadataForUserById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /transformations/unpublished/{id}/metadata
+          method: PATCH
+          authorizer:
+            name: cognitoAuthorizer
+
+  deleteUnpublishedTransformationForUserById:
+    handler: src/handlers/transformations/unpublished/deleteUnpublishedTransformationForUserById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-deleteUnpubTransForUserById
+    description: Delete an unpublished transformation for user by id.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-deleteUnpubTransForUserById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /transformations/unpublished/{id}
+          method: DELETE
+          authorizer:
+            name: cognitoAuthorizer
+
+  requestCurationForTransformationForUserById:
+    handler: src/handlers/transformations/unpublished/requestCurationForTransformationForUserById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-reqCurTransForUserById
+    description: Request curation for an unpublished transformation for user by id.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-reqCurTransForUserById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /transformations/unpublished/{id}/request-curation
+          method: POST
+          authorizer:
+            name: cognitoAuthorizer
+
+  findCurationForTransformationById:
+    handler: src/handlers/transformations/unpublished/findCurationForTransformationById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-findCurationForTransformationById
+    description: Find a curation for a user's tranformation by its ID.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-findCurationForTransformationById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /transformations/unpublished/{id}/curations
+          method: GET
+          authorizer:
+            name: cognitoAuthorizer
+
+  listAwaitingCurationTransformations:
+    handler: src/handlers/transformations/awaitingCuration/listAwaitingCurationTransformations.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-listAwaitingCurationTrans
+    description: List all unpublished transformations in AWAITING_CURATION state.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-listAwaitingCurationTrans
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /transformations/awaiting-curation
+          method: GET
+          authorizer:
+            name: cognitoAuthorizer
+
+  findTransformationAwCurById:
+    handler: src/handlers/transformations/awaitingCuration/findTransformationAwaitingCurationById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-findTransformationAwCurById
+    description: Get a particular transformation in need of curation.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-findTransformationAwCurById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /transformations/awaiting-curation/{id}
+          method: GET
+          authorizer:
+            name: cognitoAuthorizer
+
+  findPubTransformationById:
+    handler: src/handlers/transformations/published/findPublishedTransformationById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-findPubTransformationById
+    description: Get a particular published transformation.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-findPubTransformationById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /transformations/published/{id}
+          method: GET
+          authorizer:
+            name: optionalAuthorizer
+
+  listPublishedTransformations:
+    handler: src/handlers/transformations/published/listPublishedTransformations.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-listPublishedTransformations
+    description: List published transformations.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-listPublishedTransformations
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /transformations/published
+          method: GET
+          authorizer:
+            name: optionalAuthorizer
+
+  searchPublishedTransformations:
+    handler: src/handlers/transformations/published/searchPublishedTransformations.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-searchPublishedTransformations
+    description: Search published transformations.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-searchPublishedTransformations
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /transformations/published/search
+          method: GET
+          authorizer:
+            name: optionalAuthorizer
+
+
+  likePublishedTransformationById:
+    handler: src/handlers/transformations/published/likePublishedTransformationById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-likePublishedTransformationById
+    description: Like a published transformation by its ID.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-likePublishedTransformationById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /transformations/published/{id}/like
+          method: POST
+          authorizer:
+            name: cognitoAuthorizer
+
+  unlikePublishedTransformationById:
+    handler: src/handlers/transformations/published/unlikePublishedTransformationById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-unlikePublishedTransformationById
+    description: Unlike a published transformation by its ID.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-unlikePublishedTransformationById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /transformations/published/{id}/like
+          method: DELETE
+          authorizer:
+            name: cognitoAuthorizer
+
+  createCurationForUser:
+    handler: src/handlers/curations/createCurationForUser.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-createCurationForUser
+    description: Create a curation for an unpublished transformation in AWAITING_CURATION state.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-createCurationForUser
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /curations
+          method: POST
+          authorizer:
+            name: cognitoAuthorizer
+
+  findCurationForUserById:
+    handler: src/handlers/curations/findCurationForUserById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-findCurationForUserById
+    description: Get a specific curation by its ID.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-findCurationForUserById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /curations/{id}
+          method: GET
+          authorizer:
+            name: cognitoAuthorizer
+
+  deleteOngoingCurForUserById:
+    handler: src/handlers/curations/ongoing/deleteOngoingCurationForUserById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-deleteOngoingCurForUserById
+    description: Delete a curation for an unpublished transformation in IN_CURATION state.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-deleteOngoingCurForUserById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /curations/ongoing/{id}
+          method: DELETE
+          authorizer:
+            name: cognitoAuthorizer
+
+  updateOngoingCurForUserById:
+    handler: src/handlers/curations/ongoing/updateOngoingCurationForUserById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-updateOngoingCurForUserById
+    description: Update an ongoing curation for an unpublished transformation in IN_CURATION state.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-updateOngoingCurForUserById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /curations/ongoing/{id}
+          method: PUT
+          authorizer:
+            name: cognitoAuthorizer
+
+  commitOngCurForUserById:
+    handler: src/handlers/curations/ongoing/commitOngoingCurationForUserById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-commitOngCurForUserById
+    description: Commit an ongoing curation for an unpublished transformation in IN_CURATION state.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-commitOngCurForUserById
+    iamRoleStatementsInherit: true
+    events:
+      - httpApi:
+          path: /curations/ongoing/{id}/commit
+          method: POST
+          authorizer:
+            name: cognitoAuthorizer
+
+  listOngoingCurForUser:
+    handler: src/handlers/curations/ongoing/listOngoingCurationsForUser.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-listOngoingCurForUser
+    description: List ongoing curations for the requesting user.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-listOngoingCurForUser
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /curations/ongoing
+          method: GET
+          authorizer:
+            name: cognitoAuthorizer
+
+  listCuratorApplications:
+    handler: src/handlers/admin/applications/curator/listCuratorApplications.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-listCuratorApplications
+    description: List all curator applications.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-listCuratorApplications
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /admin/applications/curator
+          method: GET
+          authorizer:
+            name: cognitoAuthorizer
+
+  createCuratorApplicationForUser:
+    handler: src/handlers/applications/curator/createCuratorApplicationForUser.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-createCuratorApplicationForUser
+    description: Create a new application to become a curator.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-createCuratorApplicationForUser
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /applications/curator
+          method: POST
+          authorizer:
+            name: cognitoAuthorizer
+
+  listCuratorApplicationsForUser:
+    handler: src/handlers/applications/curator/listCuratorApplicationsForUser.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-listCuratorApplicationsForUser
+    description: List all applications for the requesting user.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-listCuratorApplicationsForUser
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /applications/curator
+          method: GET
+          authorizer:
+            name: cognitoAuthorizer
+
+  getActiveCuratorApplicationForUser:
+    handler: src/handlers/applications/curator/getActiveCuratorApplicationForUser.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-getActiveCuratorApplicationForUser
+    description: Get the active curator application for the requesting user.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-getActiveCuratorApplicationForUser
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /applications/curator/active
+          method: GET
+          authorizer:
+            name: cognitoAuthorizer
+
+  findCuratorApplicationById:
+    handler: src/handlers/admin/applications/curator/findCuratorApplicationById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-findCuratorApplicationById
+    description: Get a particular curator application by its ID.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-findCuratorApplicationById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /admin/applications/curator/{id}
+          method: GET
+          authorizer:
+            name: cognitoAuthorizer
+
+  processCuratorApplicationById:
+    handler: src/handlers/admin/applications/curator/processCuratorApplicationById.handler
+    name: ${param:RESOLVED_SERVICE_NAME}-processCuratorApplicationById
+    description: Process a particular curator application by its ID.
+    iamRoleStatementsName: ${param:RESOLVED_SERVICE_NAME}-role-processCuratorApplicationById
+    iamRoleStatementsInherit: true
+    vpc:
+      securityGroupIds:
+        - !Ref DatabaseVpcSecurityGroup
+      subnetIds:
+        - !Ref PrivateSubnet1
+        - !Ref PrivateSubnet2
+    events:
+      - httpApi:
+          path: /admin/applications/curator/{id}/process
+          method: POST
+          authorizer:
+            name: cognitoAuthorizer

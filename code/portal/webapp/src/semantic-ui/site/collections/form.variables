@@ -1,0 +1,7 @@
+/*******************************
+    User Variable Overrides
+*******************************/
+
+@textAreaFocusBorderColor: #38cf92;
+@selectFocusBorderColor: #38cf92;
+@inputFocusBorderColor: #38cf92;

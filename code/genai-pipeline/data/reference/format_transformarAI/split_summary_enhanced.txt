@@ -1,0 +1,378 @@
+Enhanced Split Summary Log
+========================
+This file tracks all processing runs.
+
+Run Summary
+-----------
+Source file: ./output_custom_data/Responses_OpenAI_O3_20250729_224540.jsonl
+Split date: 2025-08-01 14:48:57
+Total entries processed: 15
+Biomass species found: 1
+Output files created: 8
+Detected source: OpenAI
+Output directory: ./conversion/format_transformarAI
+
+Section Analysis:
+------------------------------
+Present sections: 15
+  ✅ BasicInformation_Seccion1
+  ✅ MarketPotential_Seccion1
+  ✅ MarketPotential_Seccion3
+  ✅ OtherConsiderations_Seccion1
+  ✅ OtherConsiderations_Seccion2
+  ✅ Scalability_Seccion1
+  ✅ Scalability_Seccion2
+  ✅ Scalability_Seccion3
+  ✅ Scalability_Seccion4
+  ✅ Scalability_Seccion5
+  ✅ SustainableDevelopment_Seccion1
+  ✅ SustainableDevelopment_Seccion2
+  ✅ TransformationProcess_Seccion1
+  ✅ TransformationProcess_Seccion2
+  ✅ TransformationProcess_Seccion3
+
+Missing sections: 1
+  ❌ MarketPotential_Seccion2
+
+Error entries: 1
+  🚫 MarketPotential_Seccion2_Saccharum officinarum
+
+Detailed Error Information:
+==================================================
+
+Error Context: MarketPotential_Seccion2_Saccharum officinarum
+Line Number: 13
+Timestamp: 2025-07-29T22:57:48.147401
+Error Location: response_level
+Error Type: ValidationError
+Error Message: Parameter validation failed: No valid JSON found in response: {
+  "Saccharum officinarum": {
+    "structure_cost_analysis": {
+      "currency": "USD (2023–2024 real terms)",
+      "reference_plant_scale": "2.5 million m³ y⁻¹ 1G ethanol + 60 million L y⁻¹ 2G etha...
+
+Raw Entry (JSON):
+------------------------------
+{
+  "timestamp": "2025-07-29T22:57:48.147401",
+  "context": "MarketPotential_Seccion2_Saccharum officinarum",
+  "response": {
+    "error": true,
+    "error_type": "ValidationError",
+    "error_message": "Parameter validation failed: No valid JSON found in response: {\n  \"Saccharum officinarum\": {\n    \"structure_cost_analysis\": {\n      \"currency\": \"USD (2023–2024 real terms)\",\n      \"reference_plant_scale\": \"2.5 million m³ y⁻¹ 1G ethanol + 60 million L y⁻¹ 2G etha...",
+    "context": "JSON response processing"
+  }
+}
+------------------------------
+
+Biomass and Products:
+--------------------------------------------------
+
+Saccharum officinarum:
+  Format: OpenAI
+  1. Hydrous ethanol (1G) (key: Hydrous ethanol (1G))
+  2. Anhydrous ethanol (1G) (key: Anhydrous ethanol (1G))
+  3. Second-generation (cellulosic) ethanol (2G) (key: Second-generation (cellulosic) ethanol (2G))
+  4. Cogenerated steam and electricity (key: Cogenerated steam and electricity)
+  5. Food-grade CO₂ (key: Food-grade CO₂)
+  6. Lignin-rich solid fuel/boiler ash (key: Lignin-rich solid fuel / boiler ash)
+  7. Biogas from vinasse (key: Biogas from vinasse)
+  8. Vinasse-based biofertilizer (key: Vinasse-based biofertilizer)
+  Product keys in data: ['Hydrous ethanol (1G)', 'Anhydrous ethanol (1G)', 'Second-generation (cellulosic) ethanol (2G)', 'Cogenerated steam and electricity', 'Food-grade CO₂', 'Lignin-rich solid fuel / boiler ash', 'Biogas from vinasse', 'Vinasse-based biofertilizer']
+  Total sections per product: 14
+
+================================================================================
+NEW RUN
+================================================================================
+
+Run Summary
+-----------
+Source file: ./output_custom_data/Responses_OpenAI_O3_20250728_094917.jsonl
+Split date: 2025-08-01 14:49:02
+Total entries processed: 17
+Biomass species found: 1
+Output files created: 3
+Detected source: OpenAI
+Output directory: ./conversion/format_transformarAI
+
+Section Analysis:
+------------------------------
+Present sections: 16
+  ✅ BasicInformation_Seccion1
+  ✅ MarketPotential_Seccion1
+  ✅ MarketPotential_Seccion2
+  ✅ MarketPotential_Seccion3
+  ✅ OtherConsiderations_Seccion1
+  ✅ OtherConsiderations_Seccion2
+  ✅ Scalability_Seccion1
+  ✅ Scalability_Seccion2
+  ✅ Scalability_Seccion3
+  ✅ Scalability_Seccion4
+  ✅ Scalability_Seccion5
+  ✅ SustainableDevelopment_Seccion1
+  ✅ SustainableDevelopment_Seccion2
+  ✅ TransformationProcess_Seccion1
+  ✅ TransformationProcess_Seccion2
+  ✅ TransformationProcess_Seccion3
+
+Biomass and Products:
+--------------------------------------------------
+
+Myrciaria dubia:
+  Format: OpenAI
+  1. Spray-dried vitamin-C powder for food and nutraceutical use (key: description)
+  2. Phenolic-rich extract (anthocyanins, ellagic acid) for antioxidant or cosmetic applications (key: input_fresh_fruit)
+  3. Camu-camu fruit vinegar as a functional beverage/condiment (key: spray_dried_vitaminC_powder)
+  Product keys in data: ['description', 'input_fresh_fruit', 'spray_dried_vitaminC_powder', 'phenolic_rich_extract', 'camu_camu_vinegar']
+  Total sections per product: 15
+
+================================================================================
+NEW RUN
+================================================================================
+
+Run Summary
+-----------
+Source file: ./output_custom_data/Responses_OpenAI_O3_20250729_230914.jsonl
+Split date: 2025-08-01 14:49:06
+Total entries processed: 17
+Biomass species found: 1
+Output files created: 4
+Detected source: OpenAI
+Output directory: ./conversion/format_transformarAI
+
+Section Analysis:
+------------------------------
+Present sections: 15
+  ✅ BasicInformation_Seccion1
+  ✅ MarketPotential_Seccion1
+  ✅ MarketPotential_Seccion2
+  ✅ MarketPotential_Seccion3
+  ✅ OtherConsiderations_Seccion1
+  ✅ OtherConsiderations_Seccion2
+  ✅ Scalability_Seccion1
+  ✅ Scalability_Seccion2
+  ✅ Scalability_Seccion3
+  ✅ Scalability_Seccion5
+  ✅ SustainableDevelopment_Seccion1
+  ✅ SustainableDevelopment_Seccion2
+  ✅ TransformationProcess_Seccion1
+  ✅ TransformationProcess_Seccion2
+  ✅ TransformationProcess_Seccion3
+
+Missing sections: 1
+  ❌ Scalability_Seccion4
+
+Error entries: 1
+  🚫 Scalability_Seccion4_Oryza sativa
+
+Detailed Error Information:
+==================================================
+
+Error Context: Scalability_Seccion4_Oryza sativa
+Line Number: 8
+Timestamp: 2025-07-29T23:12:38.556008
+Error Location: response_level
+Error Type: ValidationError
+Error Message: Parameter validation failed: No valid JSON found in response: {
+  "Oryza sativa": {
+    "economic_scalability": "Not Yet",
+    "economic_challenges": {
+      "main_barriers": [
+        "High CAPEX for an integrated lignocellulosic-ethanol / fast-pyrolysis / sili...
+
+Raw Entry (JSON):
+------------------------------
+{
+  "timestamp": "2025-07-29T23:12:38.556008",
+  "context": "Scalability_Seccion4_Oryza sativa",
+  "response": {
+    "error": true,
+    "error_type": "ValidationError",
+    "error_message": "Parameter validation failed: No valid JSON found in response: {\n  \"Oryza sativa\": {\n    \"economic_scalability\": \"Not Yet\",\n    \"economic_challenges\": {\n      \"main_barriers\": [\n        \"High CAPEX for an integrated lignocellulosic-ethanol / fast-pyrolysis / sili...",
+    "context": "JSON response processing"
+  }
+}
+------------------------------
+
+Biomass and Products:
+--------------------------------------------------
+
+Oryza sativa:
+  Format: OpenAI
+  1. Fuel-grade bioethanol (key: feedstock)
+  2. Carbon-rich biochar (key: plant_scale)
+  3. Amorphous silica (SiO₂) (key: capital_expenditure_CAPEX_USD_2023)
+  4. Pyrolysis oil and non-condensable syngas (secondary coproducts) (key: operating_expenditure_OPEX_USD_per_year_2023)
+  Product keys in data: ['feedstock', 'plant_scale', 'capital_expenditure_CAPEX_USD_2023', 'operating_expenditure_OPEX_USD_per_year_2023', 'OPEX_breakdown_percent', 'product_yields_per_tonne_dry_feedstock', 'unit_production_cost_2023', 'assumed_market_selling_price_2023', 'annual_revenue_USD_2023', 'economic_indicators']
+  Total sections per product: 14
+
+================================================================================
+NEW RUN
+================================================================================
+
+Run Summary
+-----------
+Source file: ./output_custom_data/Responses_Perplexity_20250728_100154.jsonl
+Split date: 2025-08-01 14:49:10
+Total entries processed: 14
+Biomass species found: 1
+Output files created: 5
+Detected source: Perplexity
+Output directory: ./conversion/format_transformarAI
+
+Section Analysis:
+------------------------------
+Present sections: 15
+  ✅ BasicInformation_Seccion1
+  ✅ MarketPotential_Seccion1
+  ✅ MarketPotential_Seccion2
+  ✅ OtherConsiderations_Seccion1
+  ✅ OtherConsiderations_Seccion2
+  ✅ Scalability_Seccion1
+  ✅ Scalability_Seccion2
+  ✅ Scalability_Seccion3
+  ✅ Scalability_Seccion4
+  ✅ Scalability_Seccion5
+  ✅ SustainableDevelopment_Seccion1
+  ✅ SustainableDevelopment_Seccion2
+  ✅ TransformationProcess_Seccion1
+  ✅ TransformationProcess_Seccion2
+  ✅ TransformationProcess_Seccion3
+
+Missing sections: 1
+  ❌ MarketPotential_Seccion3
+
+Error entries: 1
+  🚫 MarketPotential_Seccion3_Myrciaria dubia
+
+Detailed Error Information:
+==================================================
+
+Error Context: MarketPotential_Seccion3_Myrciaria dubia
+Line Number: 14
+Timestamp: 2025-07-28T10:04:20.045618
+Error Location: response_level
+Error Type: ValidationError
+Error Message: Parameter validation failed: No valid JSON found in response: ```json
+{
+  "Myrciaria dubia": {
+    "best_company": {
+      "name": "Salud por Nuestra Tierra",
+      "description": "Partnering with SINCHI Institute, this company has developed a line of flavored w...
+
+Raw Entry (JSON):
+------------------------------
+{
+  "timestamp": "2025-07-28T10:04:20.045618",
+  "context": "MarketPotential_Seccion3_Myrciaria dubia",
+  "response": {
+    "error": true,
+    "error_type": "ValidationError",
+    "error_message": "Parameter validation failed: No valid JSON found in response: ```json\n{\n  \"Myrciaria dubia\": {\n    \"best_company\": {\n      \"name\": \"Salud por Nuestra Tierra\",\n      \"description\": \"Partnering with SINCHI Institute, this company has developed a line of flavored w...",
+    "context": "JSON response processing"
+  }
+}
+------------------------------
+
+Biomass and Products:
+--------------------------------------------------
+
+Myrciaria dubia:
+  Format: Perplexity
+  1. High-ascorbic acid (Vitamin C) fruit pulp (key: high_ascorbic_acid_fruit_pulp)
+  2. Anthocyanin-rich extracts (key: anthocyanin_rich_extracts)
+  3. Phenolic and flavonoid compounds (key: phenolic_and_flavonoid_compounds)
+  4. Dehydrated fruit powders (from freeze-drying or spray-drying) (key: dehydrated_fruit_powders)
+  5. Processed nectars with modified bioactive profiles (key: processed_nectars_with_modified_bioactive_profiles)
+  Product keys in data: ['high_ascorbic_acid_fruit_pulp', 'anthocyanin_rich_extracts', 'phenolic_and_flavonoid_compounds', 'dehydrated_fruit_powders', 'processed_nectars_with_modified_bioactive_profiles']
+  Total sections per product: 13
+
+================================================================================
+NEW RUN
+================================================================================
+
+Run Summary
+-----------
+Source file: ./output_custom_data/Responses_Perplexity_20250729_223523.jsonl
+Split date: 2025-08-01 14:49:14
+Total entries processed: 16
+Biomass species found: 1
+Output files created: 4
+Detected source: Perplexity
+Output directory: ./conversion/format_transformarAI
+
+Section Analysis:
+------------------------------
+Present sections: 16
+  ✅ BasicInformation_Seccion1
+  ✅ MarketPotential_Seccion1
+  ✅ MarketPotential_Seccion2
+  ✅ MarketPotential_Seccion3
+  ✅ OtherConsiderations_Seccion1
+  ✅ OtherConsiderations_Seccion2
+  ✅ Scalability_Seccion1
+  ✅ Scalability_Seccion2
+  ✅ Scalability_Seccion3
+  ✅ Scalability_Seccion4
+  ✅ Scalability_Seccion5
+  ✅ SustainableDevelopment_Seccion1
+  ✅ SustainableDevelopment_Seccion2
+  ✅ TransformationProcess_Seccion1
+  ✅ TransformationProcess_Seccion2
+  ✅ TransformationProcess_Seccion3
+
+Biomass and Products:
+--------------------------------------------------
+
+Saccharum officinarum:
+  Format: Perplexity
+  1. Bio-oil and biochar from pyrolysis (key: processing_costs)
+  2. Syngas (a mixture of CO, H2, CO2) generated during thermal decomposition (key: main_cost_drivers)
+  3. Functionalized biomass residues usable as eco-friendly flocculants (key: raw_material_prices)
+  4. Catalytic materials derived from biomass for pollutant oxidation applications (key: market_value_of_products)
+  Product keys in data: ['processing_costs', 'main_cost_drivers', 'raw_material_prices', 'market_value_of_products', 'barriers', 'potential_solutions']
+  Total sections per product: 15
+
+================================================================================
+NEW RUN
+================================================================================
+
+Run Summary
+-----------
+Source file: ./output_custom_data/Responses_Perplexity_20250729_232924.jsonl
+Split date: 2025-08-01 14:49:18
+Total entries processed: 17
+Biomass species found: 1
+Output files created: 2
+Detected source: Perplexity
+Output directory: ./conversion/format_transformarAI
+
+Section Analysis:
+------------------------------
+Present sections: 16
+  ✅ BasicInformation_Seccion1
+  ✅ MarketPotential_Seccion1
+  ✅ MarketPotential_Seccion2
+  ✅ MarketPotential_Seccion3
+  ✅ OtherConsiderations_Seccion1
+  ✅ OtherConsiderations_Seccion2
+  ✅ Scalability_Seccion1
+  ✅ Scalability_Seccion2
+  ✅ Scalability_Seccion3
+  ✅ Scalability_Seccion4
+  ✅ Scalability_Seccion5
+  ✅ SustainableDevelopment_Seccion1
+  ✅ SustainableDevelopment_Seccion2
+  ✅ TransformationProcess_Seccion1
+  ✅ TransformationProcess_Seccion2
+  ✅ TransformationProcess_Seccion3
+
+Biomass and Products:
+--------------------------------------------------
+
+Oryza sativa:
+  Format: Perplexity
+  1. Bioethanol produced by fermentation of enzymatically hydrolyzed sugars from cellulose and hemicellulose. (key: main_barriers)
+  2. Lignin-enriched biomass that can serve as solid biofuel or as a source of aromatic chemicals for biorefinery use. (key: gaps)
+  Product keys in data: ['main_barriers', 'gaps', 'potential_solutions']
+  Total sections per product: 15

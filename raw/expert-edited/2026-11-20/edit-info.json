@@ -1,0 +1,23 @@
+{
+  "edited_on": "2026-11-20",
+  "status": "expert-edited: NOT published in the portal",
+  "source": "transformar.bio — contributions returned to their authors with changes requested (CHANGES_REQUESTED) and not resubmitted before the curation cut-off of 2026-11-15",
+  "basis": "comments of the last expert curation round of each contribution (2026-10-20)",
+  "opportunities": 3,
+  "records": 9,
+  "by_language": {
+    "en": 3,
+    "es": 3,
+    "pt": 3
+  },
+  "edit_kinds": {
+    "expert": "applies a comment of the expert curator",
+    "editorial": "spelling, placeholders such as \"n/a\" or text the portal had split at commas; no change of content",
+    "privacy": "links to personal files or tracking parameters removed"
+  },
+  "validated_at": [
+    "2026-11-18"
+  ],
+  "validation_note": "validated_at = date on which the expert curator who made the review validated the edits (and answered the open questions). The contributors have not reviewed them.",
+  "translation_note": "'automatic' = machine translation made while preparing this archive (the portal only translated opportunities when publishing them); not reviewed by specialists."
+}

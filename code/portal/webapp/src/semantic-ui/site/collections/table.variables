@@ -1,0 +1,8 @@
+/*******************************
+    User Variable Overrides
+*******************************/
+
+@headerBackground: #F6F9F8;
+@headerColor: #21342c;
+@border: 1px solid #62CFA3;
+@borderRadius: 5px;

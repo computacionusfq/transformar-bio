@@ -1,0 +1,15 @@
+{
+  "exported_on": "2026-10-15",
+  "source": "transformar.bio — vista PublishedTransformation, status = PUBLISHED",
+  "opportunities": 19,
+  "records": 57,
+  "by_language": {
+    "en": 19,
+    "es": 19,
+    "pt": 19
+  },
+  "by_contribution": {
+    "human": 19
+  },
+  "translation_note": "Al publicar, el portal traducía automáticamente la oportunidad a los otros dos idiomas. 'automatic' = traducción automática sin revisión de especialistas."
+}

@@ -1,0 +1,1366 @@
+[
+  {
+    "en": {
+      "sub_class": "Algae"
+    },
+    "es": {
+      "sub_class": "Algas"
+    },
+    "pt": {
+      "sub_class": "Algas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Archae"
+    },
+    "es": {
+      "sub_class": "Archae"
+    },
+    "pt": {
+      "sub_class": "Arquebactéria"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Bacteria"
+    },
+    "es": {
+      "sub_class": "Bacterias"
+    },
+    "pt": {
+      "sub_class": "Bactérias"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Beef cattle"
+    },
+    "es": {
+      "sub_class": "Ganado vacuno"
+    },
+    "pt": {
+      "sub_class": "Gado"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Bees"
+    },
+    "es": {
+      "sub_class": "Abejas"
+    },
+    "pt": {
+      "sub_class": "Abelhas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Bryophyta"
+    },
+    "es": {
+      "sub_class": "Briófita"
+    },
+    "pt": {
+      "sub_class": "Bryophyte"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Camelids"
+    },
+    "es": {
+      "sub_class": "Camélidos"
+    },
+    "pt": {
+      "sub_class": "Camelídeos"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Corals reefs"
+    },
+    "es": {
+      "sub_class": "Arrecifes de coral"
+    },
+    "pt": {
+      "sub_class": "Recifes de coral"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Cotton seed"
+    },
+    "es": {
+      "sub_class": "Semilla de algodón"
+    },
+    "pt": {
+      "sub_class": "Semente de algodão"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Cotton straw"
+    },
+    "es": {
+      "sub_class": "Paja de algodón"
+    },
+    "pt": {
+      "sub_class": "Palha de algodão"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Crop weeds"
+    },
+    "es": {
+      "sub_class": "Malas hierbas"
+    },
+    "pt": {
+      "sub_class": "Ervas daninhas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Crustose lichens"
+    },
+    "es": {
+      "sub_class": "Líquenes incrustantes"
+    },
+    "pt": {
+      "sub_class": "Líquen incrustado"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Dairy cattle"
+    },
+    "es": {
+      "sub_class": "Vacas lecheras"
+    },
+    "pt": {
+      "sub_class": "Vacas leiteiras"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Eukayriotica algae"
+    },
+    "es": {
+      "sub_class": "Algas eukayrioticas"
+    },
+    "pt": {
+      "sub_class": "Algas eucariotas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Ferns"
+    },
+    "es": {
+      "sub_class": "Helechos"
+    },
+    "pt": {
+      "sub_class": "Samambaias"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Fishes"
+    },
+    "es": {
+      "sub_class": "Peces"
+    },
+    "pt": {
+      "sub_class": "Peixes"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Foliose lichens"
+    },
+    "es": {
+      "sub_class": "Líquenes foliáceos"
+    },
+    "pt": {
+      "sub_class": "Líquenes de foliose"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Forage crops"
+    },
+    "es": {
+      "sub_class": "Cultivos forrajeros"
+    },
+    "pt": {
+      "sub_class": "Culturas forrageiras"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Fruit"
+    },
+    "es": {
+      "sub_class": "Fruta"
+    },
+    "pt": {
+      "sub_class": "Fruta"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Fruticose lichens"
+    },
+    "es": {
+      "sub_class": "Líquenes fruticosos"
+    },
+    "pt": {
+      "sub_class": "Líquenes fruticose"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Fungi"
+    },
+    "es": {
+      "sub_class": "Hongos"
+    },
+    "pt": {
+      "sub_class": "Cogumelos"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Goats"
+    },
+    "es": {
+      "sub_class": "Cabras"
+    },
+    "pt": {
+      "sub_class": "Cabras"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Grains"
+    },
+    "es": {
+      "sub_class": "Granos"
+    },
+    "pt": {
+      "sub_class": "Grãos"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Grapes and wine"
+    },
+    "es": {
+      "sub_class": "Uvas y vino"
+    },
+    "pt": {
+      "sub_class": "Uvas e vinho"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Grasses"
+    },
+    "es": {
+      "sub_class": "Pastos"
+    },
+    "pt": {
+      "sub_class": "Gramíneas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Harvest residues-hardwood"
+    },
+    "es": {
+      "sub_class": "Residuos de cosecha-madera dura"
+    },
+    "pt": {
+      "sub_class": "Colheita de resíduos - madeira dura"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Harvest residues-softwood plantation"
+    },
+    "es": {
+      "sub_class": "Residuos de la cosecha-plantación de madera blanda"
+    },
+    "pt": {
+      "sub_class": "Resíduos da colheita - plantação de madeira macia"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Hazardous waste"
+    },
+    "es": {
+      "sub_class": "Residuos peligrosos"
+    },
+    "pt": {
+      "sub_class": "Resíduos perigosos"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Herbaceous woody crops"
+    },
+    "es": {
+      "sub_class": "Cultivos leñosos herbáceos"
+    },
+    "pt": {
+      "sub_class": "Culturas lenhosas herbáceas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Horses"
+    },
+    "es": {
+      "sub_class": "Caballos"
+    },
+    "pt": {
+      "sub_class": "Cavalos"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Horticulture crops"
+    },
+    "es": {
+      "sub_class": "Cultivos hortícolas"
+    },
+    "pt": {
+      "sub_class": "Culturas hortícolas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Humans"
+    },
+    "es": {
+      "sub_class": "Humanos"
+    },
+    "pt": {
+      "sub_class": "Humanos"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Husks"
+    },
+    "es": {
+      "sub_class": "Cáscaras"
+    },
+    "pt": {
+      "sub_class": "Cascas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Industrial organic wastes"
+    },
+    "es": {
+      "sub_class": "Residuos organicos industriales"
+    },
+    "pt": {
+      "sub_class": "Resíduos industriais orgânicos"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Inert waste"
+    },
+    "es": {
+      "sub_class": "Residuos inertes"
+    },
+    "pt": {
+      "sub_class": "Resíduos inertes"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Kelps"
+    },
+    "es": {
+      "sub_class": "Algas"
+    },
+    "pt": {
+      "sub_class": "Algas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Leaf"
+    },
+    "es": {
+      "sub_class": "Hoja"
+    },
+    "pt": {
+      "sub_class": "Folha"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Lichens"
+    },
+    "es": {
+      "sub_class": "Líquenes"
+    },
+    "pt": {
+      "sub_class": "Lichen"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Liquid waste"
+    },
+    "es": {
+      "sub_class": "Residuos líquidos"
+    },
+    "pt": {
+      "sub_class": "Resíduos líquidos"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Logging residues"
+    },
+    "es": {
+      "sub_class": "Residuos de tala"
+    },
+    "pt": {
+      "sub_class": "Resíduos de abate de árvores"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Manure poultry"
+    },
+    "es": {
+      "sub_class": "Estiércol de aves de corral"
+    },
+    "pt": {
+      "sub_class": "Estrume de aves"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Manure-feedlot cattle"
+    },
+    "es": {
+      "sub_class": "Ganado de engorda de estiércol"
+    },
+    "pt": {
+      "sub_class": "Gado de engorda de estrume"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Manure-pigs"
+    },
+    "es": {
+      "sub_class": "Estiércol-cerdos"
+    },
+    "pt": {
+      "sub_class": "Estrume - estrume de porco"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Marine algae"
+    },
+    "es": {
+      "sub_class": "Alga marina"
+    },
+    "pt": {
+      "sub_class": "Algas marinhas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Marine arthropods"
+    },
+    "es": {
+      "sub_class": "Artrópodos marinos"
+    },
+    "pt": {
+      "sub_class": "Artrópodes marinhos"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Marine ascidian"
+    },
+    "es": {
+      "sub_class": "Ascidia marina"
+    },
+    "pt": {
+      "sub_class": "Ascidiano marinho"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Marine bacteria"
+    },
+    "es": {
+      "sub_class": "Bacterias marinas"
+    },
+    "pt": {
+      "sub_class": "Bactérias marinhas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Marine diatoms"
+    },
+    "es": {
+      "sub_class": "Diatomeas marinas"
+    },
+    "pt": {
+      "sub_class": "Diatomáceas marinhas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Marine fungi"
+    },
+    "es": {
+      "sub_class": "Hongos marinos"
+    },
+    "pt": {
+      "sub_class": "Fungos marinhos"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Marine herbs"
+    },
+    "es": {
+      "sub_class": "Hierbas marinas"
+    },
+    "pt": {
+      "sub_class": "Ervas marinhas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Marine mammals"
+    },
+    "es": {
+      "sub_class": "Mamíferos marinos"
+    },
+    "pt": {
+      "sub_class": "Mamíferos marinhos"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Marine spoges"
+    },
+    "es": {
+      "sub_class": "Esponjas marinas"
+    },
+    "pt": {
+      "sub_class": "Esponjas marinhas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Meat processing"
+    },
+    "es": {
+      "sub_class": "Procesamiento de carne"
+    },
+    "pt": {
+      "sub_class": "Processamento de carne"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Mill wood wastes"
+    },
+    "es": {
+      "sub_class": "Residuos de madera de molino"
+    },
+    "pt": {
+      "sub_class": "Resíduos de madeira de moinho"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Miscnathus"
+    },
+    "es": {
+      "sub_class": "Miscanato"
+    },
+    "pt": {
+      "sub_class": "Miscanate"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Mites and spiders"
+    },
+    "es": {
+      "sub_class": "Ácaros y arañas"
+    },
+    "pt": {
+      "sub_class": "Ácaros e aranhas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Molasses"
+    },
+    "es": {
+      "sub_class": "Melaza"
+    },
+    "pt": {
+      "sub_class": "Melaço"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Mollusks"
+    },
+    "es": {
+      "sub_class": "Moluscos"
+    },
+    "pt": {
+      "sub_class": "Moluscos"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Mosses"
+    },
+    "es": {
+      "sub_class": "Musgos"
+    },
+    "pt": {
+      "sub_class": "Musgos"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Municipal sewage and sludge"
+    },
+    "es": {
+      "sub_class": "Aguas residuales municipales y lodos"
+    },
+    "pt": {
+      "sub_class": "Águas residuais municipais e lamas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Municipal solid waste"
+    },
+    "es": {
+      "sub_class": "Residuos sólidos urbanos"
+    },
+    "pt": {
+      "sub_class": "Resíduos sólidos urbanos"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Nematodes"
+    },
+    "es": {
+      "sub_class": "Nematodos"
+    },
+    "pt": {
+      "sub_class": "Nematódeos"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Nonhazardous waste"
+    },
+    "es": {
+      "sub_class": "Residuos no peligrosos"
+    },
+    "pt": {
+      "sub_class": "Resíduos não perigosos"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Nursery and cutflowers"
+    },
+    "es": {
+      "sub_class": "Vivero y flores cortadas"
+    },
+    "pt": {
+      "sub_class": "Viveiro e flores cortadas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Oil crops"
+    },
+    "es": {
+      "sub_class": "Cultivos oleaginosos"
+    },
+    "pt": {
+      "sub_class": "Culturas oleaginosas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Other"
+    },
+    "es": {
+      "sub_class": "Otros"
+    },
+    "pt": {
+      "sub_class": "Outros"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Pest animals"
+    },
+    "es": {
+      "sub_class": "Plagas de animales"
+    },
+    "pt": {
+      "sub_class": "Pragas animais"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Pest insects"
+    },
+    "es": {
+      "sub_class": "Insectos plaga"
+    },
+    "pt": {
+      "sub_class": "Pragas de insectos"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Pest plants"
+    },
+    "es": {
+      "sub_class": "Plagas de plantas"
+    },
+    "pt": {
+      "sub_class": "Pragas de plantas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Pests"
+    },
+    "es": {
+      "sub_class": "Plagas"
+    },
+    "pt": {
+      "sub_class": "Pragas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Phytoplankton"
+    },
+    "es": {
+      "sub_class": "Fitoplancton"
+    },
+    "pt": {
+      "sub_class": "Fitoplâncton"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Pigs"
+    },
+    "es": {
+      "sub_class": "Cerdos"
+    },
+    "pt": {
+      "sub_class": "Porcos"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Plankton"
+    },
+    "es": {
+      "sub_class": "Plancton"
+    },
+    "pt": {
+      "sub_class": "Plâncton"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Polytrichales"
+    },
+    "es": {
+      "sub_class": "Politricales"
+    },
+    "pt": {
+      "sub_class": "Polytrichales"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Poultry and birds"
+    },
+    "es": {
+      "sub_class": "Aves de corral y pájaros"
+    },
+    "pt": {
+      "sub_class": "Aves de capoeira e pássaros"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Prokaryotic algae"
+    },
+    "es": {
+      "sub_class": "Algas procarióticas"
+    },
+    "pt": {
+      "sub_class": "Algas procarióticas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Protists"
+    },
+    "es": {
+      "sub_class": "Protistas"
+    },
+    "pt": {
+      "sub_class": "Protistas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Pulplog- softwood plantation"
+    },
+    "es": {
+      "sub_class": "Pulplog- plantación de madera blanda"
+    },
+    "pt": {
+      "sub_class": "Pulplog - plantação de madeira macia"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Rays ands sharks"
+    },
+    "es": {
+      "sub_class": "Rayas y tiburones"
+    },
+    "pt": {
+      "sub_class": "Raios e tubarões"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Reed and rushes"
+    },
+    "es": {
+      "sub_class": "Caña y juncos"
+    },
+    "pt": {
+      "sub_class": "Canas e juncos"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Reed seaweeds"
+    },
+    "es": {
+      "sub_class": "Algas de caña"
+    },
+    "pt": {
+      "sub_class": "Algas de cana"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Rhizoid"
+    },
+    "es": {
+      "sub_class": "Rizoide"
+    },
+    "pt": {
+      "sub_class": "Rhizoid"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Roots"
+    },
+    "es": {
+      "sub_class": "Raíces"
+    },
+    "pt": {
+      "sub_class": "Raízes"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Sawdust"
+    },
+    "es": {
+      "sub_class": "Serrín"
+    },
+    "pt": {
+      "sub_class": "Serradura"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Sea turtles"
+    },
+    "es": {
+      "sub_class": "Tortugas marinas"
+    },
+    "pt": {
+      "sub_class": "Tartarugas marinhas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Seabirds"
+    },
+    "es": {
+      "sub_class": "Aves marinas"
+    },
+    "pt": {
+      "sub_class": "Aves marinhas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Seaweeds"
+    },
+    "es": {
+      "sub_class": "Algas marinas"
+    },
+    "pt": {
+      "sub_class": "Algas marinhas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Sheep"
+    },
+    "es": {
+      "sub_class": "Oveja"
+    },
+    "pt": {
+      "sub_class": "Ovelha"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Shells"
+    },
+    "es": {
+      "sub_class": "Conchas"
+    },
+    "pt": {
+      "sub_class": "Conchas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Short-rotation woody crops"
+    },
+    "es": {
+      "sub_class": "Cultivos leñosos de rotación corta"
+    },
+    "pt": {
+      "sub_class": "Culturas lenhosas de curta rotação"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Shrubs"
+    },
+    "es": {
+      "sub_class": "Arbustos"
+    },
+    "pt": {
+      "sub_class": "Arbustos"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Solid waste-food"
+    },
+    "es": {
+      "sub_class": "Residuos sólidos-alimentos"
+    },
+    "pt": {
+      "sub_class": "Resíduos sólidos-alimentares"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Solid waste-grease trap"
+    },
+    "es": {
+      "sub_class": "Trampa de residuos sólidos-grasa"
+    },
+    "pt": {
+      "sub_class": "Armadilha de resíduos sólidos e gorduras"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Solid waste-green"
+    },
+    "es": {
+      "sub_class": "Residuos sólidos-verde"
+    },
+    "pt": {
+      "sub_class": "Resíduos sólidos-verdes"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Solid waste-other"
+    },
+    "es": {
+      "sub_class": "Residuos sólidos-otros"
+    },
+    "pt": {
+      "sub_class": "Resíduos sólidos - outros"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Solid waste-paper"
+    },
+    "es": {
+      "sub_class": "Papel de desecho sólido"
+    },
+    "pt": {
+      "sub_class": "Papel para resíduos sólidos"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Solid waste-timber"
+    },
+    "es": {
+      "sub_class": "Residuos sólidos de madera"
+    },
+    "pt": {
+      "sub_class": "Resíduos sólidos - madeira"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Sorghum "
+    },
+    "es": {
+      "sub_class": "Sorgo"
+    },
+    "pt": {
+      "sub_class": "Sorgo"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Sorghum straw"
+    },
+    "es": {
+      "sub_class": "Paja de sorgo"
+    },
+    "pt": {
+      "sub_class": "Palha de sorgo"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Sponges"
+    },
+    "es": {
+      "sub_class": "Esponjas"
+    },
+    "pt": {
+      "sub_class": "Esponjas"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Spores"
+    },
+    "es": {
+      "sub_class": "Esporas"
+    },
+    "pt": {
+      "sub_class": "Esporos"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Stalks"
+    },
+    "es": {
+      "sub_class": "Tallos"
+    },
+    "pt": {
+      "sub_class": "Caules"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Starch crops"
+    },
+    "es": {
+      "sub_class": "Cultivos de almidón"
+    },
+    "pt": {
+      "sub_class": "Culturas de amido"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Sugar beets"
+    },
+    "es": {
+      "sub_class": "Remolacha azucarera"
+    },
+    "pt": {
+      "sub_class": "Beterraba sacarina"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Sugar cane"
+    },
+    "es": {
+      "sub_class": "Caña de azúcar"
+    },
+    "pt": {
+      "sub_class": "Cana-de-açúcar"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Sugar crops"
+    },
+    "es": {
+      "sub_class": "Cultivos de azúcar"
+    },
+    "pt": {
+      "sub_class": "Culturas açucareiras"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Sugarcane bagasse"
+    },
+    "es": {
+      "sub_class": "Bagazo de caña de azúcar"
+    },
+    "pt": {
+      "sub_class": "Bagaço de cana de açúcar"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Sugarcane trash"
+    },
+    "es": {
+      "sub_class": "Basura de caña de azúcar"
+    },
+    "pt": {
+      "sub_class": "Lixo da cana de açúcar"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Switchgrass"
+    },
+    "es": {
+      "sub_class": "Hierba de cambio"
+    },
+    "pt": {
+      "sub_class": "Mudar a relva"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Terrestrial arthropods"
+    },
+    "es": {
+      "sub_class": "Artrópodos terrestres"
+    },
+    "pt": {
+      "sub_class": "Artrópodes terrestres"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Tree"
+    },
+    "es": {
+      "sub_class": "Árbol"
+    },
+    "pt": {
+      "sub_class": "Árvore"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Urban organic wastes"
+    },
+    "es": {
+      "sub_class": "Residuos organicos urbanos"
+    },
+    "pt": {
+      "sub_class": "Resíduos orgânicos urbanos"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Urban wood wastes"
+    },
+    "es": {
+      "sub_class": "Residuos urbanos de madera"
+    },
+    "pt": {
+      "sub_class": "Resíduos urbanos de madeira"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Viruses and virus-like"
+    },
+    "es": {
+      "sub_class": "Virus y similares a virus"
+    },
+    "pt": {
+      "sub_class": "Vírus e semelhantes a vírus"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Water weed"
+    },
+    "es": {
+      "sub_class": "Hierba de agua"
+    },
+    "pt": {
+      "sub_class": "Capim-d'água"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Wheat straw"
+    },
+    "es": {
+      "sub_class": "Paja de trigo"
+    },
+    "pt": {
+      "sub_class": "Palha de trigo"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Wild birds"
+    },
+    "es": {
+      "sub_class": "Pájaros salvajes"
+    },
+    "pt": {
+      "sub_class": "Aves selvagens"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "wild mammals"
+    },
+    "es": {
+      "sub_class": "Mamíferos salvajes"
+    },
+    "pt": {
+      "sub_class": "Mamíferos selvagens"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Wood"
+    },
+    "es": {
+      "sub_class": "Madera"
+    },
+    "pt": {
+      "sub_class": "Madeira"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Wood processing residues-hardwood"
+    },
+    "es": {
+      "sub_class": "Residuos de procesamiento de madera-madera dura"
+    },
+    "pt": {
+      "sub_class": "Resíduos de processamento de madeira - madeira dura"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Wood processing residues-other"
+    },
+    "es": {
+      "sub_class": "Residuos de procesamiento de madera-otros"
+    },
+    "pt": {
+      "sub_class": "Resíduos de processamento de madeira - outros"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Wood processing residues-softwood plantation"
+    },
+    "es": {
+      "sub_class": "Residuos de procesamiento de madera-plantación de madera blanda"
+    },
+    "pt": {
+      "sub_class": "Resíduos de processamento de madeira - plantação de madeira macia"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Wood residues"
+    },
+    "es": {
+      "sub_class": "Residuos de madera"
+    },
+    "pt": {
+      "sub_class": "Resíduos de madeira"
+    }
+  },
+  {
+    "en": {
+      "sub_class": "Zooplankton"
+    },
+    "es": {
+      "sub_class": "Zooplancton"
+    },
+    "pt": {
+      "sub_class": "Zooplâncton"
+    }
+  }
+]

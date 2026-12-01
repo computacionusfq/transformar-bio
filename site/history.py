@@ -1,0 +1,150 @@
+"""Text of the history page, in English, Spanish and Portuguese.
+
+Kept apart from build.py so it can be edited without touching the generator.
+Strings may contain HTML (links) and these placeholders, filled in at build
+time from the repository data: {published}, {countries}, {accounts},
+{applications}, {ratings}, {blog}, {rg3439}, {rg4005}.
+
+Only public facts: no contracts, amounts or personal names (repository rules).
+"""
+
+RG3439 = 'https://www.iadb.org/en/project/RG-T3439'
+RG4005 = 'https://www.iadb.org/en/project/RG-T4005'
+
+HISTORY = {
+    'en': {
+        'nav': 'History',
+        'title': 'History of the project — Transformar.bio',
+        'desc': 'How Transformar.bio was born, how it worked and how it closed: an open catalogue of biomass transformation opportunities for Latin America and the Caribbean (IDB · USFQ, 2022–2026).',
+        'eyebrow': 'History of the project',
+        'h1': 'From an open repository to an open archive',
+        'lead': 'Transformar.bio was an attempt to bring scattered scientific knowledge about biomass to the people who could use it. This is how it was born, how it worked and what it leaves.',
+        'problem_h': 'The problem it set out to solve',
+        'problem': [
+            'Latin America and the Caribbean hold one of the largest reserves of biomass on the planet and a large share of its biodiversity. Research keeps finding ways to turn plants, residues, fungi and microorganisms into products of commercial, ecological and social value — but that knowledge is published in specialised journals and patents, and rarely reaches policymakers, entrepreneurs, producers or investors.',
+            'The IDB described it as a world of untapped opportunities, and proposed an answer inspired by open science and by user-generated platforms such as Wikipedia: an open repository of biomass transformation opportunities, written by the people who research biodiversity and curated by experts to guarantee its rigour (<a href="{blog}">IDB innovation blog, March 2023, archived copy</a>).',
+        ],
+        'timeline_h': 'Timeline',
+        'timeline': [
+            ('2019', 'An IDB technical cooperation on bioeconomy', 'The IDB approves <a href="{rg3439}">RG-T3439</a>, <em>Bioeconomy: Exploring the Potential of Emerging Biotechnologies for Driving Sustainable Economic Growth</em>, the regional technical cooperation from which the portal originates.'),
+            ('2022', 'Phase 1 · Building the portal', 'After a competitive selection process, Universidad San Francisco de Quito designs and builds transformar.bio: a multidisciplinary team from its Process Engineering Research Unit (UIIP, Chemical Engineering) and its ASPROMAL group (Applied Signal Processing and Machine Learning). The first opportunities are curated by subject-matter experts while the platform is being built.'),
+            ('28 March 2023', 'Official launch', 'The portal is presented publicly in English, Spanish and Portuguese. Anyone can register, publish an opportunity and have it curated by an expert; the IDB invites the scientific community to help build the repository.'),
+            ('2023 – 2025', 'An open, curated catalogue', 'Researchers, start-ups and institutions from the region and beyond contribute opportunities; each one is reviewed by a curator before publication and translated automatically into the other two languages. The community can rate opportunities as technically, economically, environmentally or socially viable.'),
+            ('2024 – 2026', 'Phase 2 · Generative AI', 'Within the IDB operation <a href="{rg4005}">RG-T4005</a>, <em>Science, Technology and Innovation to Protect the Biodiversity of the Amazon Basin</em>, USFQ tests whether large language models can identify new opportunities. A pipeline built on OpenAI and Perplexity models asks 18 chained questions per species across the six sections of an opportunity, converts the answers into the portal’s format and loads them as drafts under a dedicated account, so that they go through curation like any other contribution. Specialists evaluate the results with structured templates on test biomasses such as camu camu, rice and sugarcane.'),
+            ('18 March 2026', 'IDB–USFQ webinar', '<em>From biodiversity to bioeconomy with generative AI: results of an experiment with language models</em> presents the results of Phase 2 to 197 participants.'),
+            ('2026', 'Rethinking the portal', 'Workshops with the IDB discuss the future of the platform in the age of AI: simpler opportunity profiles, explicit labels for human and synthetic content, and whether to keep running a dynamic portal.'),
+            ('November 2026', 'Phase 3 · Closure and legacy', 'The IDB and USFQ decide to close the portal in an orderly way. The last pending contributions are curated; the catalogue, the documentation of both phases, an anonymized copy of the database and the surviving code move to an open repository in the IDB’s GitHub organization, and this static site replaces the dynamic platform.'),
+        ],
+        'how_h': 'How it worked',
+        'how': [
+            ('Contribute', 'A registered user described an opportunity in six sections: the biomass, the transformation process, its scalability, sustainability, market and regulatory context, with documentary evidence.'),
+            ('Curate', 'An expert reviewed each contribution section by section and either published it or asked for changes. Experienced users could apply to become curators.'),
+            ('Translate', 'Once published, the portal translated the opportunity automatically into the other two languages. Those translations were never reviewed by specialists.'),
+            ('Rate', 'Visitors could bookmark opportunities and rate them as technically, economically, environmentally or socially viable.'),
+        ],
+        'numbers_h': 'In numbers',
+        'numbers_lead': 'Counts from the portal database at the time of closure.',
+        'n_published': 'opportunities published after curation', 'n_countries': 'countries represented',
+        'n_accounts': 'registered accounts', 'n_applications': 'applications to become a curator', 'n_ratings': 'community ratings',
+        'per_year': 'Opportunities published per year',
+        'lessons_h': 'What it leaves',
+        'lessons': [
+            ('Curation is the value — and the cost', 'Expert review is what made the catalogue trustworthy, and also what limited its growth: {published} opportunities were published from {accounts} registered accounts. Building a community of contributors proved harder than building the platform.'),
+            ('AI proposes, experts decide', 'Language models produced plausible opportunities quickly, but keeping their answers consistent with a fixed structure, and keeping up with models that changed every few months, required as much work as the generation itself. Expert validation remained indispensable.'),
+            ('Platforms are fragile; open formats endure', 'A dynamic portal depends on servers, accounts and a domain that someone has to pay for and maintain. That is why the closure preserves everything in plain, open formats — Markdown, CSV, SQL — that can be read without the original platform.'),
+        ],
+        'credits_h': 'Who made it possible',
+        'credits': 'Transformar.bio was designed and sponsored by the <strong>Inter-American Development Bank</strong> and developed and operated by <strong>Universidad San Francisco de Quito</strong>. Above all, it was made by the researchers who contributed opportunities and the experts who curated them.',
+        'cta': 'Explore the catalogue',
+    },
+    'es': {
+        'nav': 'Historia',
+        'title': 'Historia del proyecto — Transformar.bio',
+        'desc': 'Cómo nació, cómo funcionó y cómo cerró Transformar.bio, el catálogo abierto de oportunidades de transformación de biomasa para América Latina y el Caribe (BID · USFQ, 2022–2026).',
+        'eyebrow': 'Historia del proyecto',
+        'h1': 'De un repositorio abierto a un archivo abierto',
+        'lead': 'Transformar.bio intentó acercar el conocimiento científico disperso sobre la biomasa a quienes podían aprovecharlo. Así nació, así funcionó y esto es lo que deja.',
+        'problem_h': 'El problema que quiso resolver',
+        'problem': [
+            'América Latina y el Caribe tienen una de las mayores reservas de biomasa del planeta y una gran parte de su biodiversidad. La investigación encuentra continuamente formas de convertir plantas, residuos, hongos y microorganismos en productos de valor comercial, ecológico y social; pero ese conocimiento se publica en revistas especializadas y patentes, y rara vez llega a quienes diseñan políticas, emprenden, producen o invierten.',
+            'El BID lo describió como un mundo de oportunidades no aprovechadas y propuso una respuesta inspirada en la ciencia abierta y en plataformas de contenido generado por usuarios como Wikipedia: un repositorio abierto de oportunidades de transformación de biomasa, escrito por quienes investigan la biodiversidad y curado por especialistas para asegurar su rigor (<a href="{blog}">blog de innovación del BID, marzo de 2023, copia archivada</a>).',
+        ],
+        'timeline_h': 'Cronología',
+        'timeline': [
+            ('2019', 'Una cooperación técnica del BID sobre bioeconomía', 'El BID aprueba <a href="{rg3439}">RG-T3439</a>, <em>Bioeconomía: explorando el potencial de las biotecnologías emergentes para impulsar un crecimiento económico sostenible</em>, la cooperación técnica regional de la que nace el portal.'),
+            ('2022', 'Fase 1 · Construcción del portal', 'Tras un proceso de selección competitivo, la Universidad San Francisco de Quito diseña y construye transformar.bio con un equipo multidisciplinar de su Unidad de Investigación en Ingeniería de Procesos (UIIP, Ingeniería Química) y de su grupo ASPROMAL (Applied Signal Processing and Machine Learning). Las primeras oportunidades las curan especialistas mientras se construye la plataforma.'),
+            ('28 de marzo de 2023', 'Presentación oficial', 'El portal se presenta públicamente en español, inglés y portugués. Cualquier persona puede registrarse, publicar una oportunidad y que un especialista la cure; el BID invita a la comunidad científica a construir el repositorio.'),
+            ('2023 – 2025', 'Un catálogo abierto y curado', 'Investigadores, emprendimientos e instituciones de la región y de fuera de ella contribuyen oportunidades; cada una pasa por una persona curadora antes de publicarse y se traduce automáticamente a los otros dos idiomas. La comunidad puede valorar las oportunidades como viables técnica, económica, ambiental o socialmente.'),
+            ('2024 – 2026', 'Fase 2 · IA generativa', 'En el marco de la operación del BID <a href="{rg4005}">RG-T4005</a>, <em>Ciencia, tecnología e innovación para proteger la biodiversidad de la cuenca amazónica</em>, la USFQ prueba si los modelos de lenguaje pueden identificar nuevas oportunidades. Un pipeline basado en modelos de OpenAI y Perplexity hace 18 preguntas encadenadas por especie sobre las seis secciones de una oportunidad, convierte las respuestas al formato del portal y las carga como borradores con una cuenta propia, para que pasen por la curación como cualquier otra contribución. Especialistas evalúan los resultados con plantillas estructuradas sobre biomasas de prueba como el camu camu, el arroz y la caña de azúcar.'),
+            ('18 de marzo de 2026', 'Webinario BID–USFQ', '<em>De la biodiversidad a la bioeconomía con IA generativa: resultados de un experimento con modelos de lenguaje</em> presenta los resultados de la Fase 2 a 197 participantes.'),
+            ('2026', 'Repensar el portal', 'En talleres con el BID se discute el futuro de la plataforma en la era de la IA: perfiles de oportunidad más simples, etiquetas explícitas para el contenido humano y sintético, y si tiene sentido seguir operando un portal dinámico.'),
+            ('Noviembre de 2026', 'Fase 3 · Cierre y legado', 'El BID y la USFQ deciden cerrar el portal de forma ordenada. Se curan las últimas contribuciones pendientes; el catálogo, la documentación de ambas fases, una copia anonimizada de la base de datos y el código que sobrevivió pasan a un repositorio abierto en la organización del BID en GitHub, y este sitio estático reemplaza a la plataforma dinámica.'),
+        ],
+        'how_h': 'Cómo funcionaba',
+        'how': [
+            ('Contribuir', 'Una persona registrada describía una oportunidad en seis secciones: la biomasa, el proceso de transformación, su escalabilidad, su sostenibilidad, su mercado y su marco regulatorio, con evidencia documental.'),
+            ('Curar', 'Un especialista revisaba cada contribución sección por sección y la publicaba o pedía cambios. Los usuarios con experiencia podían postular para ser curadores.'),
+            ('Traducir', 'Al publicarse, el portal traducía la oportunidad automáticamente a los otros dos idiomas. Esas traducciones nunca las revisaron especialistas.'),
+            ('Valorar', 'Los visitantes podían guardar oportunidades y valorarlas como viables técnica, económica, ambiental o socialmente.'),
+        ],
+        'numbers_h': 'En cifras',
+        'numbers_lead': 'Conteos de la base de datos del portal en el momento del cierre.',
+        'n_published': 'oportunidades publicadas tras su curación', 'n_countries': 'países representados',
+        'n_accounts': 'cuentas registradas', 'n_applications': 'postulaciones para ser curador', 'n_ratings': 'valoraciones de la comunidad',
+        'per_year': 'Oportunidades publicadas por año',
+        'lessons_h': 'Lo que deja',
+        'lessons': [
+            ('La curación es el valor, y también el costo', 'La revisión experta es lo que hizo confiable el catálogo, y también lo que limitó su crecimiento: se publicaron {published} oportunidades con {accounts} cuentas registradas. Construir una comunidad de contribuidores resultó más difícil que construir la plataforma.'),
+            ('La IA propone; los especialistas deciden', 'Los modelos de lenguaje produjeron oportunidades plausibles con rapidez, pero mantener sus respuestas coherentes con una estructura fija, y seguir el ritmo de modelos que cambiaban cada pocos meses, exigió tanto trabajo como la propia generación. La validación experta siguió siendo indispensable.'),
+            ('Las plataformas son frágiles; los formatos abiertos perduran', 'Un portal dinámico depende de servidores, cuentas y un dominio que alguien debe pagar y mantener. Por eso el cierre preserva todo en formatos abiertos y sencillos —Markdown, CSV, SQL— que se leen sin la plataforma original.'),
+        ],
+        'credits_h': 'Quiénes lo hicieron posible',
+        'credits': 'Transformar.bio fue diseñado y patrocinado por el <strong>Banco Interamericano de Desarrollo</strong> y desarrollado y operado por la <strong>Universidad San Francisco de Quito</strong>. Sobre todo, lo hicieron las personas investigadoras que contribuyeron oportunidades y los especialistas que las curaron.',
+        'cta': 'Explorar el catálogo',
+    },
+    'pt': {
+        'nav': 'História',
+        'title': 'História do projeto — Transformar.bio',
+        'desc': 'Como nasceu, como funcionou e como encerrou o Transformar.bio, o catálogo aberto de oportunidades de transformação de biomassa para a América Latina e o Caribe (BID · USFQ, 2022–2026).',
+        'eyebrow': 'História do projeto',
+        'h1': 'De um repositório aberto a um arquivo aberto',
+        'lead': 'O Transformar.bio procurou aproximar o conhecimento científico disperso sobre a biomassa de quem o podia aproveitar. Assim nasceu, assim funcionou e é isto que deixa.',
+        'problem_h': 'O problema que quis resolver',
+        'problem': [
+            'A América Latina e o Caribe têm uma das maiores reservas de biomassa do planeta e uma grande parte da sua biodiversidade. A investigação encontra continuamente formas de converter plantas, resíduos, fungos e microrganismos em produtos de valor comercial, ecológico e social; mas esse conhecimento é publicado em revistas especializadas e patentes, e raramente chega a quem desenha políticas, empreende, produz ou investe.',
+            'O BID descreveu-o como um mundo de oportunidades não aproveitadas e propôs uma resposta inspirada na ciência aberta e em plataformas de conteúdo gerado pelos utilizadores, como a Wikipédia: um repositório aberto de oportunidades de transformação de biomassa, escrito por quem investiga a biodiversidade e curado por especialistas para garantir o seu rigor (<a href="{blog}">blog de inovação do BID, março de 2023, cópia arquivada</a>).',
+        ],
+        'timeline_h': 'Cronologia',
+        'timeline': [
+            ('2019', 'Uma cooperação técnica do BID sobre bioeconomia', 'O BID aprova a <a href="{rg3439}">RG-T3439</a>, <em>Bioeconomia: explorar o potencial das biotecnologias emergentes para impulsionar um crescimento económico sustentável</em>, a cooperação técnica regional de onde nasce o portal.'),
+            ('2022', 'Fase 1 · Construção do portal', 'Após um processo de seleção competitivo, a Universidad San Francisco de Quito concebe e constrói o transformar.bio com uma equipa multidisciplinar da sua Unidade de Investigação em Engenharia de Processos (UIIP, Engenharia Química) e do seu grupo ASPROMAL (Applied Signal Processing and Machine Learning). As primeiras oportunidades são curadas por especialistas enquanto a plataforma é construída.'),
+            ('28 de março de 2023', 'Apresentação oficial', 'O portal é apresentado publicamente em português, espanhol e inglês. Qualquer pessoa pode registar-se, publicar uma oportunidade e tê-la curada por um especialista; o BID convida a comunidade científica a construir o repositório.'),
+            ('2023 – 2025', 'Um catálogo aberto e curado', 'Investigadores, startups e instituições da região e de fora dela contribuem com oportunidades; cada uma passa por um curador antes de ser publicada e é traduzida automaticamente para os outros dois idiomas. A comunidade pode avaliar as oportunidades como viáveis técnica, económica, ambiental ou socialmente.'),
+            ('2024 – 2026', 'Fase 2 · IA generativa', 'No âmbito da operação do BID <a href="{rg4005}">RG-T4005</a>, <em>Ciência, tecnologia e inovação para proteger a biodiversidade da bacia amazónica</em>, a USFQ testa se os modelos de linguagem conseguem identificar novas oportunidades. Um pipeline baseado em modelos da OpenAI e da Perplexity faz 18 perguntas encadeadas por espécie sobre as seis secções de uma oportunidade, converte as respostas para o formato do portal e carrega-as como rascunhos com uma conta própria, para que passem pela curadoria como qualquer outra contribuição. Especialistas avaliam os resultados com modelos estruturados em biomassas de teste como o camu-camu, o arroz e a cana-de-açúcar.'),
+            ('18 de março de 2026', 'Webinar BID–USFQ', '<em>Da biodiversidade à bioeconomia com IA generativa: resultados de uma experiência com modelos de linguagem</em> apresenta os resultados da Fase 2 a 197 participantes.'),
+            ('2026', 'Repensar o portal', 'Em workshops com o BID discute-se o futuro da plataforma na era da IA: perfis de oportunidade mais simples, etiquetas explícitas para conteúdo humano e sintético, e se faz sentido continuar a operar um portal dinâmico.'),
+            ('Novembro de 2026', 'Fase 3 · Encerramento e legado', 'O BID e a USFQ decidem encerrar o portal de forma ordenada. As últimas contribuições pendentes são curadas; o catálogo, a documentação das duas fases, uma cópia anonimizada da base de dados e o código que sobreviveu passam para um repositório aberto na organização do BID no GitHub, e este site estático substitui a plataforma dinâmica.'),
+        ],
+        'how_h': 'Como funcionava',
+        'how': [
+            ('Contribuir', 'Uma pessoa registada descrevia uma oportunidade em seis secções: a biomassa, o processo de transformação, a sua escalabilidade, sustentabilidade, mercado e quadro regulatório, com evidência documental.'),
+            ('Curar', 'Um especialista revia cada contribuição secção a secção e publicava-a ou pedia alterações. Utilizadores experientes podiam candidatar-se a curadores.'),
+            ('Traduzir', 'Ao ser publicada, o portal traduzia a oportunidade automaticamente para os outros dois idiomas. Essas traduções nunca foram revistas por especialistas.'),
+            ('Avaliar', 'Os visitantes podiam guardar oportunidades e avaliá-las como viáveis técnica, económica, ambiental ou socialmente.'),
+        ],
+        'numbers_h': 'Em números',
+        'numbers_lead': 'Contagens da base de dados do portal no momento do encerramento.',
+        'n_published': 'oportunidades publicadas após a curadoria', 'n_countries': 'países representados',
+        'n_accounts': 'contas registadas', 'n_applications': 'candidaturas a curador', 'n_ratings': 'avaliações da comunidade',
+        'per_year': 'Oportunidades publicadas por ano',
+        'lessons_h': 'O que deixa',
+        'lessons': [
+            ('A curadoria é o valor — e o custo', 'A revisão especializada é o que tornou o catálogo fiável, e também o que limitou o seu crescimento: foram publicadas {published} oportunidades a partir de {accounts} contas registadas. Construir uma comunidade de contribuidores revelou-se mais difícil do que construir a plataforma.'),
+            ('A IA propõe; os especialistas decidem', 'Os modelos de linguagem produziram oportunidades plausíveis rapidamente, mas manter as suas respostas coerentes com uma estrutura fixa, e acompanhar modelos que mudavam a cada poucos meses, exigiu tanto trabalho como a própria geração. A validação especializada continuou indispensável.'),
+            ('As plataformas são frágeis; os formatos abertos perduram', 'Um portal dinâmico depende de servidores, contas e um domínio que alguém tem de pagar e manter. Por isso o encerramento preserva tudo em formatos abertos e simples — Markdown, CSV, SQL — que se leem sem a plataforma original.'),
+        ],
+        'credits_h': 'Quem o tornou possível',
+        'credits': 'O Transformar.bio foi concebido e patrocinado pelo <strong>Banco Interamericano de Desenvolvimento</strong> e desenvolvido e operado pela <strong>Universidad San Francisco de Quito</strong>. Sobretudo, foi feito pelos investigadores que contribuíram com oportunidades e pelos especialistas que as curaram.',
+        'cta': 'Explorar o catálogo',
+    },
+}

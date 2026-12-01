@@ -1,0 +1,132 @@
+{
+  "basic_information": {
+    "biomass_class": "R",
+    "brief_biomass_description": "Cocoa pod husk residues from agro-industrial processing",
+    "common_names": [
+      "cocoa"
+    ],
+    "current_negative_impact": "Agri-industrial residues production without proper management or post-treatment",
+    "current_uses_or_transformations": [
+      "chocolate",
+      "cocoa powder",
+      "liquor"
+    ],
+    "id_location": 8,
+    "id_source_class": 7,
+    "id_source_sub_class": 33,
+    "id_source_type": 2,
+    "id_trl_eu": 2,
+    "organic_material_name": "Cocoa pod husks",
+    "producing_species_name": "Theobroma cacao L."
+  },
+  "market": {
+    "donors_financing_institutions": [
+      "BID",
+      "International Technical Assistance",
+      "bilateral organizations",
+      "Corporación Financiera Nacional"
+    ],
+    "economical_estimated_currency": 34,
+    "economical_estimated_unit": "kg",
+    "economical_estimated_value": 7.46,
+    "market_analysis": "The global microfibrillated cellulose fiber industry will expand significantly by 14.80% Compound Annual Growth Rate (CAGR) between 2023 and 2030. The demand for microfibrillated cellulose fiber is rising due to rising investment by key players. North America will continue to lead, whereas the European microfibrillated cellulose fiber market will experience the most substantial growth until 2030.\nSource: https://www.cognitivemarketresearch.com/microfibrillated-cellulose-fiber-market-report",
+    "production_estimated_currency": 34,
+    "production_estimated_unit": "kg",
+    "production_estimated_value": 3.44,
+    "referent_region_businesses": [
+      "Borregaard Chemicals Company",
+      "Norske Skog ASA",
+      "Valmet"
+    ],
+    "structure_costs_analysis": "Techno-Economic Considerations on Nanocellulose’s Future Progress: A Short Review\nhttps://www.mdpi.com/2227-9717/11/8/2312"
+  },
+  "regulations": {
+    "certifications": "Certifications such as Green Deal, Fairtarde and other international certifications are needed if the exportation of MFC is desired.",
+    "indigenous_people_logistics": "The local communities will play a very importat role in the production of MFC from cocoa pod husks, specially in the production and collection of these bioresidues. The production of MFC fro agri/wastes will need labour from local peple, creating new jobs and new income and incrementing their quality of life, access to education for their children and an overall better standard of living.",
+    "permissions_access_resource": "No, since it is a waste",
+    "quality_risks_standards": "The initial moisture content of the raw material is very important when working with organic matter. High mositure contents (> 80%) will require a drying process to avoid biodegradation (molding, fungi, etc). This can decrease the yield of the process and compromise the quality of the final product (MFC).",
+    "regulations": "The Ministry of Environment, Water and Ecological Trasition is working in the regulations of the sustainable use of bioresources",
+    "waste_management": "The process of MFC production may have liquid wastes (acid hydrolysis, alkalie hydrolisys, bleaching tretament, washing water, etc.), therefore, iti s important to have a save and clea management of these liquids."
+  },
+  "scalability": {
+    "annual_availability": 2079,
+    "economical_scalability": "no",
+    "economical_scalability_challenges": "- Expensive large equipment\n- Finding funds for the development of basic infrastructure\n- Finding skilled technicians in local communities",
+    "id_climate": 5,
+    "logistical_scalability": "no",
+    "logistical_scalability_challenges": "- Feedstocks collection and transportation mey be costly due to constrains in geographical locations of the raw material\n- It may require a lot of labour\n- The transportation and storage of MFC may be expensive",
+    "max_unit": "ton/yr",
+    "max_value": 2000,
+    "min_unit": "Kg/d",
+    "min_value": 5.8,
+    "required_equipment": [
+      "Extractor",
+      "autoclave",
+      "filtration unit",
+      "ultrasonicator",
+      "homogenizer",
+      "freszee-dryer",
+      "characterization equipment"
+    ],
+    "required_skills": [
+      "Technical (chemical/physical treatments)",
+      "practical skills (equip. handling&operation)",
+      "R&D skills (interdisciplinary)"
+    ],
+    "required_supplies": [
+      "distilled water",
+      "ethanol",
+      "oxalic acid",
+      "NaOH reagent",
+      "bleaching solution"
+    ],
+    "technical_scalability": "no",
+    "technical_scalability_challenges": ". Need of larger and more sophisticated equipment for a large process optimization\n. Funds for buying the equipment, for buildig the infrastructure\n. Global market demand for a sustainable material such as MFC from agri-industrial wastes"
+  },
+  "sustainability": {
+    "closes_productive_cycle_gap": true,
+    "contributes_circular_economy": "Yes, adding value to a bioresidue from cocoa/chocolate industry will contribute to the CE as it will increases the rentability of the industry. Additionally, this process will contribute to the reduction of wastes from the environment and will minimize their nagative impact.",
+    "contributes_species_preservation": "Yes, MFC production would contribute to the conservation and revalorization of the resource. The generation of a new value chain in cocoa/chocolate industry could also generate new income  to the industry as well as to the local people.",
+    "id_sustainable_development_goals": [
+      8,
+      9,
+      15,
+      12,
+      11
+    ],
+    "reduces_greenhouse_effect_gasses": true,
+    "replaces_materials_fossil_origin": true
+  },
+  "transformation_process": {
+    "associated_pollutants": [
+      "Traces of hemicelluloses and lignins"
+    ],
+    "brief_description": "Ground CPH was Soxhlet extracted (extractive-free), followed by oxalic acid hydrolysis, diluted alkaline hydrolysis, and bleaching pre-treatments to producing microfibrillated cellulose (MFC). A Response Surface Methodology was used to optimize the hydrolysis reaction (between 110 and 125 ◦C, 30–90 min at 5–10% (w/v) oxalic acid concentration).",
+    "developed_technologies": [
+      "Mild acid hydrolysis usig an organic acid",
+      "and steam explosion treatment"
+    ],
+    "evidences": [
+      {
+        "evidence_url": "https://www.cell.com/heliyon/fulltext/S2405-8440(23)04466-3?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS2405844023044663%3Fshowall%3Dtrue",
+        "publishing_year": 2023,
+        "url_description": "https://www.cell.com/heliyon/fulltext/S2405-8440(23)04466-3?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS2405844023044663%3Fshowall%3Dtrue"
+      }
+    ],
+    "free_access": "idk",
+    "industrial_applications": [
+      "Biomedical",
+      "bioplastics",
+      "packing and packaging",
+      "3D printing",
+      "flexible electronics",
+      "automotive parts and pieces",
+      "construction applications"
+    ],
+    "licenses_emitted": "no",
+    "patents_associated": "yes",
+    "products_or_services": [
+      "Microfibrillated cellulose"
+    ]
+  }
+}

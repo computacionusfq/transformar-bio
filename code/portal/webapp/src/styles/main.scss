@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap');
+@import 'variables.scss';
+@import 'mixins.scss';
+@import 'global.scss';
+
+@import '../components/common/navbar';
+@import '../components/common/footer';
+@import '../components/common/verticalSteps';
+@import '../components/common/progressBar';
+@import '../components/common/backButton';
+@import '../components/common/pageDelimiter';
+@import '../components/common/form/multiMonthPicker';
+@import '../components/common/form/yesNoFormField';
+@import '../components/common/form/arrayFormField';
+@import '../components/common/form/bubbleFormField';
+@import '../components/common/imageAssetPicker';
+@import '../components/common/pagination';
+@import '../components/common/pageWrapper';
+
+@import '../components/forms/loginForm';
+@import '../components/forms/signUpForm';
+@import '../components/forms/transformationForm';
+@import '../components/forms/userSettingsForm';
+@import '../components/forms/becomeCuratorForm';
+@import '../components/forms/curateTransformationForm';
+
+@import '../components/transformation/transformationLikes';
+@import '../components/transformation/transformationItem';
+
+@import '../components/user/userSideProfile';
+@import '../components/user/userNotFound';
+@import '../components/user/userProfileContributions';
+@import '../components/user/userCuratorApplication';
+@import '../components/admin/adminDashboardMenu';
+
+@import '../components/ui/cardContainer';
+@import '../components/ui/searchTransformationInput';
+
+@import '../pages/signUp';
+@import '../pages/notFound';
+@import '../pages/home';
+@import '../pages/myContributions';
+@import '../pages/becomeCurator';
+@import '../pages/userProfile';
+@import '../pages/userSettings';
+@import '../pages/awaitingCurations';
+@import '../pages/explore';
+@import '../pages/transformationPage';
+@import '../pages/comingSoon';
+@import '../pages/about';
+@import '../pages/adminCuratorRequests';
+@import '../pages/adminResourceManagement';
+@import '../pages/termsAndConditions';

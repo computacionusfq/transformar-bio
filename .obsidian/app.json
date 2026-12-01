@@ -1,0 +1,13 @@
+{
+  "useMarkdownLinks": true,
+  "newLinkFormat": "relative",
+  "alwaysUpdateLinks": true,
+  "showFrontmatter": true,
+  "userIgnoreFilters": [
+    "site/",
+    "code/portal/webapp/",
+    "raw/portal-export/",
+    "md/phase-1/img/",
+    "md/phase-2/img/"
+  ]
+}

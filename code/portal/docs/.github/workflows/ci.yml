@@ -1,0 +1,20 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+jobs:
+  backend_publish:
+    name: Build & Publish (Backend)
+    uses: ./.github/workflows/publish_site.yml
+    with:
+      subsite: backend
+
+  webapp_publish:
+    name: Build & Publish (Webapp)
+    uses: ./.github/workflows/publish_site.yml
+    needs: backend_publish
+    with:
+      subsite: webapp

@@ -1,0 +1,16 @@
+{
+  "search": "-path:code -path:data -path:raw",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "colorGroups": [
+    { "query": "path:wiki", "color": { "a": 1, "rgb": 3046706 } },
+    { "query": "path:opportunities", "color": { "a": 1, "rgb": 1402304 } },
+    { "query": "path:md", "color": { "a": 1, "rgb": 9807270 } }
+  ],
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1
+}

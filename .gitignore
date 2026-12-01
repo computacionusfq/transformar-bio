@@ -1,0 +1,36 @@
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Obsidian: se versiona la configuración, no el estado local
+.obsidian/workspace*.json
+.obsidian/cache
+
+# Secretos: nunca entran, ni en el historial
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+**/salida/
+**/aws-rescate/
+**/configuracion.json
+
+# Respaldo íntegro de la base de datos (privado al BID, se entrega aparte)
+data/private/
+*.dump.gpg
+*.sql.gpg
+
+# Archivos pesados: se enlazan, no se versionan
+*.mp4
+*.mov
+*.ai
+*.zip
+
+# Sitio de archivo: se genera en CI (site/build.py → site/_site/)
+site/_site/
+__pycache__/
+
+# Paquetes cifrados del respaldo íntegro: nunca en el repositorio
+*.7z
+*.tar.gpg

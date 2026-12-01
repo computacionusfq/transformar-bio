@@ -1,0 +1,3 @@
+# Finales de línea LF en todos los archivos de texto, en cualquier sistema operativo:
+# los workflows comparan archivos regenerados con los versionados.
+* text=auto eol=lf

@@ -1,0 +1,57 @@
+[
+  {
+    "en": {
+      "name": "TRL5: Technology validated in relevant environment"
+    },
+    "es": {
+      "name": "TLR5: Tecnología validada en el entorno relevante"
+    },
+    "pt": {
+      "name": "TLR5: Tecnologia validada em ambiente relevante"
+    }
+  },
+  {
+    "en": {
+      "name": "TLR6: Technology demonstrated in relevant environment"
+    },
+    "es": {
+      "name": "TLR6: Tecnología demostrada en el entorno relevante"
+    },
+    "pt": {
+      "name": "TLR6: Tecnologia demonstrada em ambiente relevante"
+    }
+  },
+  {
+    "en": {
+      "name": "TLR7: System model or prototype demonstration in operational environment"
+    },
+    "es": {
+      "name": "TLR7: Modelo de sistema o demostración de prototipo en el entorno operativo"
+    },
+    "pt": {
+      "name": "TLR7: Modelo de sistema ou demonstração de protótipo em ambiente operacional"
+    }
+  },
+  {
+    "en": {
+      "name": "TLR8: System/model produced and qualified"
+    },
+    "es": {
+      "name": "TLR8: Sistema/modelo producido y calificado"
+    },
+    "pt": {
+      "name": "TLR8: Sistema/modelo produzido e qualificado"
+    }
+  },
+  {
+    "en": {
+      "name": "TLR9: Actual system proven in operational environment"
+    },
+    "es": {
+      "name": "TLR9: Sistema real probado en entorno operativo"
+    },
+    "pt": {
+      "name": "TLR9: Sistema real comprovado em ambiente operacional"
+    }
+  }
+]

@@ -1,0 +1,466 @@
+{
+ "checked_at": "2026-11-20",
+ "snapshot": "2026-10-15",
+ "evidences": {
+  "http://nopr.niscpr.res.in/bitstream/123456789/2735/1/IJBT%207%281%29%2083-88.pdf": {
+   "status": 200,
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "http://repositorio.usfq.edu.ec/handle/23000/11104": {
+   "status": "URLError",
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://doi.org/10.1002/ardp.19913240103": {
+   "status": 403,
+   "doi": "10.1002/ardp.19913240103",
+   "doi_title": "Investigation of the Pigments of\n                    <i>Pycnoporus sanguineus</i>\n                    ‐ Pycnosanguin and New Phenoxazin‐3‐ones",
+   "doi_year": 1991,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://doi.org/10.1007/s00203-024-04213-y": {
+   "status": 200,
+   "doi": "10.1007/s00203-024-04213-y",
+   "doi_title": "Sawdust-based compost for production of Pycnoporus sanguineus basidiocarps",
+   "doi_year": 2024,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://doi.org/10.1007/s11356-026-38040-z": {
+   "status": 200,
+   "doi": "10.1007/s11356-026-38040-z",
+   "doi_title": "Exploring oxidative stress and epigenetic biomarkers in bees: insights into health effects of air pollution and diet – a pilot study",
+   "doi_year": 2026,
+   "wayback": null,
+   "wayback_timestamp": null,
+   "expert_edited_only": true
+  },
+  "https://doi.org/10.1007/s13399-021-01854-7": {
+   "status": 200,
+   "doi": "10.1007/s13399-021-01854-7",
+   "doi_title": "Valorization of secondary feedstocks from the agroindustry by selective catalytic oxidation to formic and acetic acid using the OxFA process",
+   "doi_year": 2021,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://doi.org/10.1016/j.biombioe.2021.106153": {
+   "status": 200,
+   "doi": "10.1016/j.biombioe.2021.106153",
+   "doi_title": "Conversion of residual biomass into valuable biofuels by co-hydrothermal carbonization for utilization in household pellet stoves",
+   "doi_year": 2021,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://doi.org/10.1016/j.indcrop.2021.114219": {
+   "status": 200,
+   "doi": "10.1016/j.indcrop.2021.114219",
+   "doi_title": "Conversion of residual oat husk and pine sawdust by co-hydrothermal carbonization towards biofuel production for pellet stoves",
+   "doi_year": 2021,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://doi.org/10.1038/s41598-021-90903-2": {
+   "status": 200,
+   "doi": "10.1038/s41598-021-90903-2",
+   "doi_title": "Seaweed cellulose scaffolds derived from green macroalgae for tissue engineering",
+   "doi_year": 2021,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://doi.org/10.1590/1983-21252022v35n201rc": {
+   "status": 200,
+   "doi": "10.1590/1983-21252022v35n201rc",
+   "doi_title": "SUBSTRATE WITH LIGNOCELLULOSIC RESIDUES FOR Pycnoporus sanguineus CULTIVATION",
+   "doi_year": 2022,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://doi.org/10.2174/012210299X471470260814141907": {
+   "status": 403,
+   "doi": "10.2174/012210299X471470260814141907",
+   "doi_title": "Evaluation of Phytochemical-based Formulations for the Management of\nProtozoal Infections",
+   "doi_year": 2026,
+   "wayback": null,
+   "wayback_timestamp": null,
+   "expert_edited_only": true
+  },
+  "https://doi.org/10.21776/ub.rekayasasipil.2025.019.01.5": {
+   "status": 403,
+   "doi": "10.21776/ub.rekayasasipil.2025.019.01.5",
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": null,
+   "wayback_timestamp": null,
+   "expert_edited_only": true
+  },
+  "https://doi.org/10.31015/jaefs.2026.3.16": {
+   "status": 200,
+   "doi": "10.31015/jaefs.2026.3.16",
+   "doi_title": "Efficacy of plant-based formulations containing Chrysanthemum cinerariifolium, Cinnamomum zeylanicum, Urtica dioica, Quassia amara and Brassica napus extracts against Spodoptera littoralis (Boisduval, 1833) (Lepidoptera: Noctuidae)",
+   "doi_year": 2026,
+   "wayback": null,
+   "wayback_timestamp": null,
+   "expert_edited_only": true
+  },
+  "https://doi.org/10.3390/agronomy16050577": {
+   "status": 403,
+   "doi": "10.3390/agronomy16050577",
+   "doi_title": "The Efficacy of Botanical Insecticides Sold in the EU Against Metopolophium dirhodum, and Their Safety for Aphid Predators Aphidoletes aphidimyza and Chrysoperla carnea",
+   "doi_year": 2026,
+   "wayback": null,
+   "wayback_timestamp": null,
+   "expert_edited_only": true
+  },
+  "https://doi.org/10.3390/agronomy16202002": {
+   "status": 403,
+   "doi": "10.3390/agronomy16202002",
+   "doi_title": "Biopesticide Active Substances from Botanical Origin Under the European Phytopharmaceutical Regulation: A Regulatory Outline",
+   "doi_year": 2026,
+   "wayback": null,
+   "wayback_timestamp": null,
+   "expert_edited_only": true
+  },
+  "https://doi.org/10.3390/jcs10020059": {
+   "status": 403,
+   "doi": "10.3390/jcs10020059",
+   "doi_title": "Designing Bio-Hybrid Sandwich Composites: Charpy Impact Performance of Polyester/Glass Systems Reinforced with Musa paradisiaca Fibres",
+   "doi_year": 2026,
+   "wayback": null,
+   "wayback_timestamp": null,
+   "expert_edited_only": true
+  },
+  "https://doi.org/10.4018/979-8-3373-5821-5.ch003": {
+   "status": 200,
+   "doi": "10.4018/979-8-3373-5821-5.ch003",
+   "doi_title": "Amazon Ethnomedicine and Malaria Control in Latin America, Field Based Plant Surveys and Partnership With Indigenous Communities",
+   "doi_year": 2025,
+   "wayback": null,
+   "wayback_timestamp": null,
+   "expert_edited_only": true
+  },
+  "https://doi.org/10.53346/wjbpr.2022.3.1.0039": {
+   "status": 200,
+   "doi": "10.53346/wjbpr.2022.3.1.0039",
+   "doi_title": "Mycochemical analysis, anti-inflammatory and cytotoxic activities of Pycnoporus sanguineus (L.) Murrill, a medicinal mushroom from Gabon",
+   "doi_year": 2022,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://go.gale.com/ps/i.do?id=GALE%7CA481650458&sid=googleScholar&v=2.1&it=r&linkaccess=abs&issn=09737510&p=AONE&sw=w": {
+   "status": 202,
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0192577": {
+   "status": 200,
+   "doi": "10.1371/journal.pone.0192577",
+   "doi_title": "Exploration of avocado by-products as natural sources of bioactive compounds",
+   "doi_year": 2018,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0304126": {
+   "status": 200,
+   "doi": "10.1371/journal.pone.0304126",
+   "doi_title": "Eco-alternative treatments for Vibrio parahaemolyticus and V. cholerae biofilms from shrimp industry through Eucalyptus (Eucalyptus globulus) and Guava (Psidium guajava) extracts: A road for an Ecuadorian sustainable economy",
+   "doi_year": 2024,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://jsre.jkuat.ac.ke/index.php/jsre/article/view/9": {
+   "status": "URLError",
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1750-3841.2011.02415.x": {
+   "status": 403,
+   "doi": "10.1111/j.1750-3841.2011.02415.x",
+   "doi_title": "A Colored Avocado Seed Extract as a Potential Natural Colorant",
+   "doi_year": 2011,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7197911": {
+   "status": 403,
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": null,
+   "wayback_timestamp": null,
+   "expert_edited_only": true
+  },
+  "https://patentscope.wipo.int/search/en/WO2024228153": {
+   "status": 200,
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": "http://web.archive.org/web/20251206142739/https://patentscope.wipo.int/search/en/WO2024228153",
+   "wayback_timestamp": "20251206142739",
+   "expert_edited_only": true
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5774910/": {
+   "status": 200,
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://repositorio.catie.ac.cr/handle/11554/3434": {
+   "status": 200,
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": "http://web.archive.org/web/20250612022743/https://repositorio.catie.ac.cr/handle/11554/3434",
+   "wayback_timestamp": "20250612022743",
+   "expert_edited_only": true
+  },
+  "https://repositorio.ucp.pt/handle/10400.14/25960": {
+   "status": 403,
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://repositorio.usfq.edu.ec/bitstream/23000/9614/1/131784.pdf": {
+   "status": 200,
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": "http://web.archive.org/web/20250923035650/https://repositorio.usfq.edu.ec/bitstream/23000/9614/1/131784.pdf",
+   "wayback_timestamp": "20250923035650"
+  },
+  "https://uknowledge.uky.edu/igc/24/2-2/19/": {
+   "status": 200,
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": "http://web.archive.org/web/20251205160010/https://uknowledge.uky.edu/igc/24/2-2/19/",
+   "wayback_timestamp": "20251205160010"
+  },
+  "https://www.academia.edu/download/38539690/Bio-ethanol_Production_from_Lignocellulosic_Banana.pdf": {
+   "status": 403,
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://www.academia.edu/download/51486590/composicion_quimica_d_la_semilla_de_aguacate.pdf": {
+   "status": 403,
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://www.academia.edu/download/58336280/Polyphenols-as-Colorants-AFTNSOJ-SE-2-101.pdf": {
+   "status": 403,
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://www.academia.edu/download/61758315/10.TRENDS_IN_BIOSCIENCES_7-1-JANUAURY-201420200112-87541-106p4q0.pdf#page=29": {
+   "status": 403,
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://www.ajol.info/index.php/ajb/article/view/59424": {
+   "status": 202,
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://www.cell.com/heliyon/fulltext/S2405-8440(23)04466-3?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS2405844023044663%3Fshowall%3Dtrue": {
+   "status": 403,
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://www.gob.pe/institucion/itp/noticias/909977-fabrican-bolsas-y-empaques-biodegradables-a-base-de-mucilago-de-yuca-y-pituca": {
+   "status": 200,
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": null,
+   "wayback_timestamp": null,
+   "expert_edited_only": true
+  },
+  "https://www.ingentaconnect.com/content/ben/cpd/2013/00000019/00000034/art00007": {
+   "status": 403,
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": "http://web.archive.org/web/20250918035730/https://www.ingentaconnect.com/content/ben/cpd/2013/00000019/00000034/art00007",
+   "wayback_timestamp": "20250918035730"
+  },
+  "https://www.researchgate.net/profile/Adebayo-Osesusi/publication/322676154_production_of_bioethanol_from_agrowaste_biomass_using_Saccharomyces_cerevisiae/links/5aaaaa3e45851517881b4197/production-of-bioethanol-from-agrowaste-biomass-using-Saccharomyces-cerevisiae.pdf": {
+   "status": 403,
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://www.researchgate.net/profile/Yashab-Kumar/publication/307175371_Bio-Ethanol_Production_from_Banana_peel_by_Simultaneous_Saccharification_and_Fermentation_Process_using_cocultures_Aspergillus_niger_and_Saccharomyces_cerevisiae/links/57dcf44b08ae5292a37c902b/Bio-Ethanol-Production-from-Banana-peel-by-Simultaneous-Saccharification-and-Fermentation-Process-using-cocultures-Aspergillus-niger-and-Saccharomyces-cerevisiae.pdf": {
+   "status": 403,
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://www.researchgate.net/publication/303573001_Isolation_of_proteins_from_sacha_inchi_Plukenetia_volubilis_L_in_presence_of_water_and_salt": {
+   "status": 403,
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://www.researchgate.net/publication/371709074_Isolation_and_Characterization_of_Protein_Fractions_for_Valorization_of_Sacha_Inchi_Oil_Press-Cake": {
+   "status": 403,
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://www.researchgate.net/publication/379510805_Alkaline_Extraction_of_Protein_from_Sacha_Inchi_Oil_Press-cake_Effect_of_pH_Temperature_and_Extraction_Time": {
+   "status": 403,
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://www.sciencedirect.com/science/article/abs/pii/S0268005X20317355": {
+   "status": 403,
+   "doi": "10.1016/j.foodhyd.2020.106318",
+   "doi_title": "Lupin protein: Isolation and techno-functional properties, a review",
+   "doi_year": 2021,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://www.sciencedirect.com/science/article/abs/pii/S0308814621007640": {
+   "status": 403,
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": "http://web.archive.org/web/20240427100358/https://www.sciencedirect.com/science/article/abs/pii/S0308814621007640",
+   "wayback_timestamp": "20240427100358"
+  },
+  "https://www.sciencedirect.com/science/article/pii/S0016236117313625": {
+   "status": 403,
+   "doi": "10.1016/j.fuel.2017.10.105",
+   "doi_title": "The potential of agricultural banana waste for bioethanol production",
+   "doi_year": 2018,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://www.sciencedirect.com/science/article/pii/S0956053X11000742": {
+   "status": 403,
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://www.sciencedirect.com/science/article/pii/S0956053X13004996": {
+   "status": 403,
+   "doi": "10.1016/j.wasman.2013.10.013",
+   "doi_title": "Pretreatment of banana agricultural waste for bio-ethanol production: Individual and interactive effects of acid and alkali pretreatments with autoclaving, microwave heating and ultrasonication",
+   "doi_year": 2014,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://www.sciencedirect.com/science/article/pii/S0960852417309641": {
+   "status": 403,
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://www.sciencedirect.com/science/article/pii/S096399690500092X": {
+   "status": 403,
+   "doi": "10.1016/j.foodres.2005.03.009",
+   "doi_title": "Euterpe oleracea juice as a functional pigment for yogurt",
+   "doi_year": 2005,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://www.sciencedirect.com/science/article/pii/S1350417725000112": {
+   "status": 403,
+   "doi": "10.1016/j.ultsonch.2025.107232",
+   "doi_title": "Protein extraction from lupin (Lupinus angustifolius L.) using combined ultrasound and microwave techniques: Impact on protein recovery, structure, and functional properties",
+   "doi_year": 2025,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://www.sciencedirect.com/science/article/pii/S2405882316300060": {
+   "status": 403,
+   "doi": "10.1016/j.psra.2016.06.002",
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://www.sciencedirect.com/science/article/pii/S2772502224001550": {
+   "status": 403,
+   "doi": "10.1016/j.afres.2024.100545",
+   "doi_title": "Conventional and ultrasound-assisted extractions of protein from sacha inchi (Plukenetia volubilis) and their impact on the physicochemical and structural characteristics",
+   "doi_year": 2024,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://www.tandfonline.com/doi/abs/10.1080/10408390500526514": {
+   "status": 403,
+   "doi": "10.1080/10408390500526514",
+   "doi_title": "Supercritical CO\n                    <sub>2</sub>\n                    Extraction of Oilseeds: Review of Kinetic and Equilibrium Models",
+   "doi_year": 2006,
+   "wayback": "http://web.archive.org/web/20230327230828/https://www.tandfonline.com/doi/abs/10.1080/10408390500526514",
+   "wayback_timestamp": "20230327230828"
+  },
+  "https://www.tandfonline.com/doi/full/10.1080/19397038.2020.1862350?tab=permissions&scroll=top": {
+   "status": 403,
+   "doi": "10.1080/19397038.2020.1862350",
+   "doi_title": "Lead (Pb\n                    <sup>2+</sup>\n                    ) adsorption by means of pristine and prewashed residual Moringa oleifera Lam. seed husk biomass for water treatment applications",
+   "doi_year": 2020,
+   "wayback": null,
+   "wayback_timestamp": null
+  },
+  "https://www.thaiscience.info/Journals/Article/SONG/10984782.pdf": {
+   "status": 200,
+   "doi": null,
+   "doi_title": null,
+   "doi_year": null,
+   "wayback": null,
+   "wayback_timestamp": null
+  }
+ }
+}

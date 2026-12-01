@@ -1,0 +1,133 @@
+{
+  "basic_information": {
+    "biomass_class": "R",
+    "brief_biomass_description": "The transformation process of Myrciaria dubia (camu camu) primarily involves the biosynthesis and accumulation of bioactive phytochemicals such as ascorbic acid (AsA), anthocyanins, phenolic compounds, and flavonoids. The fruit transcriptome analysis reveals metabolic pathways responsible for the synthesis of these compounds, which are influenced by genetic factors and environmental conditions such as maturity stage, harvest time, soil type, and temperature. Post-harvest processing includes drying techniques like freeze-drying and spray-drying to enhance shelf life and stabilize bioactive compounds. Thermal treatments such as thermosonication can affect the stability of anthocyanins and phenolics. These biochemical transformations underpin the fruit's antioxidant properties and potential health benefits.",
+    "common_names": [
+      "Myrciaria dubia"
+    ],
+    "current_negative_impact": "None specified",
+    "current_uses_or_transformations": [
+      "High-ascorbic acid (Vitamin C) fruit pulp"
+    ],
+    "id_location": 1,
+    "id_source_class": 1,
+    "id_source_sub_class": 1,
+    "id_source_type": 1,
+    "id_trl_eu": 5,
+    "organic_material_name": "",
+    "producing_species_name": "Myrciaria dubia"
+  },
+  "transformation_process": {
+    "associated_pollutants": [
+      "No significant pollutants"
+    ],
+    "brief_description": "The transformation process of Myrciaria dubia (camu camu) primarily involves the biosynthesis and accumulation of bioactive phytochemicals such as ascorbic acid (AsA), anthocyanins, phenolic compounds, and flavonoids. The fruit transcriptome analysis reveals metabolic pathways responsible for the synthesis of these compounds, which are influenced by genetic factors and environmental conditions such as maturity stage, harvest time, soil type, and temperature. Post-harvest processing includes drying techniques like freeze-drying and spray-drying to enhance shelf life and stabilize bioactive compounds. Thermal treatments such as thermosonication can affect the stability of anthocyanins and phenolics. These biochemical transformations underpin the fruit's antioxidant properties and potential health benefits.",
+    "developed_technologies": [
+      "Advanced bioprocessing technology"
+    ],
+    "evidences": [
+      {
+        "evidence_url": "",
+        "publishing_year": 2023,
+        "url_description": "da Silva, R. R., et al. (2023). \"Camu Camu (Myrciaria dubia (Kunth) McVaugh): An Amazonian superfruit with antioxidant and bioactive properties\". Scientific Reports. Available at: https://pmc.ncbi.nlm.nih.gov/articles/PMC9933082/"
+      },
+      {
+        "evidence_url": "",
+        "publishing_year": 2020,
+        "url_description": "Essential Organic Ingredients. (2020). Organic Camu Camu powder. Retrieved from https://essentialorganicingredients.com/products/nutrition-boosters-organic-camu-camu-powder"
+      },
+      {
+        "evidence_url": "",
+        "publishing_year": 2023,
+        "url_description": "Van Loon, R. (n.d.). Orphan Crops For Sustainable Food and Nutrition Security. Wageningen University Repository. https://edepot.wur.nl/559039"
+      },
+      {
+        "evidence_url": "",
+        "publishing_year": 2025,
+        "url_description": "Unspecified authors. (2025). Phenotypic characterization of wild Myrciaria dubia (Kunth) accessions. Frontiers in Conservation Science. https://doi.org/10.3389/fcosc.2025.1623515"
+      },
+      {
+        "evidence_url": "",
+        "publishing_year": 2025,
+        "url_description": "Ramírez, M., & Torres, L. (2025). Nutritional and Pharmacological Insights into Myrciaria dubia: Industrial and Health Implications. *PMC*. https://pmc.ncbi.nlm.nih.gov/articles/PMC12101967/"
+      }
+    ],
+    "free_access": "yes",
+    "industrial_applications": [
+      "Used as a natural vitamin C source in nutraceuticals and functional foods.",
+      "Ingredient in beverages, juices, purees, and food supplements for antioxidant enrichment."
+    ],
+    "licenses_emitted": "unsure",
+    "patents_associated": "yes",
+    "products_or_services": [
+      "High-ascorbic acid (Vitamin C) fruit pulp"
+    ]
+  },
+  "scalability": {
+    "annual_availability": 365,
+    "economical_scalability": "yes",
+    "economical_scalability_challenges": "",
+    "id_climate": 5,
+    "logistical_scalability": "yes",
+    "logistical_scalability_challenges": "Sustainable harvesting is critical due to dependence on wild populations, which face increased harvest pressure threatening long-term viability[1].. Limited domestication and cultivation infrastructure restrict consistent supply; commercial cultivation is still developing[2][4].. Manual harvesting methods and seasonality (floodable vs. non-floodable regions) complicate large-scale, year-round production and supply chain consistency[2].. Lack of comprehensive post-harvest processing and product standardization protocols for bioactive compounds (high ascorbic acid, anthocyanins, phenolics, flavonoids) limits scalability[3].. Supply chain transparency and certification frameworks (e.g., fair-trade, Biotrade) are underdeveloped, affecting market trust and scalability[3].",
+    "max_unit": "kg",
+    "max_value": 1000.0,
+    "min_unit": "kg",
+    "min_value": 1.0,
+    "required_equipment": [
+      "Industrial-scale extraction units capable of preserving bioactive compounds (e.g., cold-press extraction, solvent extraction with controlled parameters).",
+      "Freeze-drying or spray-drying systems for producing dehydrated fruit powders with retention of vitamin C and other bioactives.",
+      "Chromatography and filtration systems for purification and concentration of anthocyanin, phenolics, and flavonoids.",
+      "Controlled-environment fermentation or biotechnological processing units to enhance bioactive profiles.",
+      "Quality control laboratories equipped for bioactive content analysis (HPLC, GC-MS, spectrometry).",
+      "Packaging lines compliant with organic and fair trade certification standards."
+    ],
+    "required_skills": [
+      "Expertise in biotechnological processing and scale-up of bioactive compound extraction.",
+      "Process engineering skills for handling critical extraction and drying parameters.",
+      "Quality assurance and analytical chemistry skills to monitor bioactive compound retention and product stability.",
+      "Regulatory knowledge related to organic, fair trade, and biotrade certifications.",
+      "Supply chain and production management to ensure raw material uniformity and cost control."
+    ],
+    "required_supplies": [
+      "High-quality raw fruit pulp with uniform bioactive content.",
+      "Solvents and reagents suitable for extraction and purification of phenolics and flavonoids.",
+      "Freeze-drying or spray-drying consumables (e.g., carrier agents, drying gases).",
+      "Certification and compliance documentation materials.",
+      "Preservatives or stabilizers approved for food-grade or cosmetic-grade products, if required."
+    ],
+    "technical_scalability": "yes",
+    "technical_scalability_challenges": "Industry scale is currently small and too new to compete on economy of scale despite potential growth.. Raw material collection and production lack uniformity, affecting consistent quality and scalability.. High-value bioactive extraction processes require biotechnological advancements for improved yield and stability.. Critical processing conditions (temperature, pressure, residence time) complicate scale-up without loss of bioactive compounds.. Certification demands (organic, fair trade, Biotrade, FairWild) add complexity and cost to scaling operations.. Cost of production remains high, especially when benchmarking wild collection against cultivation."
+  },
+  "sustainability": {
+    "closes_productive_cycle_gap": false,
+    "contributes_circular_economy": "The biochemical transformation and stabilization processes of Myrciaria dubia align well with circular economy principles by enabling efficient resource use and waste minimization. Preservation technologies like freeze-drying and spray-drying prevent rapid spoilage, reducing food loss and extending product usability. The use of microencapsulation and carrier agents (e.g., maltodextrin) to protect sensitive compounds during drying exemplifies value addition and waste reduction. The ability to stabilize bioactive compounds enhances the potential for diverse product formulations (e.g., powders, extracts), encouraging full utilization of harvested fruit. These processes support sustainable production cycles by enabling longer storage and distribution chains, reducing the need for frequent harvesting and lowering environmental impact. Furthermore, optimizing genetic and environmental factors for compound biosynthesis promotes targeted agriculture, potentially increasing yield and quality without overexploitation. In sum, the transformation process supports circular economy goals through enhanced preservation, value addition, and sustainable resource management[1][2][3].",
+    "contributes_species_preservation": "The transformation process of Myrciaria dubia, involving biosynthesis and accumulation of bioactive phytochemicals such as ascorbic acid, anthocyanins, phenolic compounds, and flavonoids, directly supports the fruit's preservation by enhancing and stabilizing its antioxidant properties. Transcriptome analysis revealing the metabolic pathways allows for targeted cultivation and harvesting strategies influenced by genetic and environmental factors, optimizing bioactive compound content. Post-harvest processing methods such as freeze-drying and spray-drying significantly extend shelf life by preserving key nutrients and bioactives, while thermal treatments like thermosonication modulate compound stability. Refrigerated storage at optimal temperatures (around 15 °C) and specific packaging (PVC film covered trays) further conserve fruit quality and bioactive content, minimizing degradation of ascorbic acid and phenolics. Freezing pulp at -18 °C maintains physicochemical characteristics for extended periods (up to 15 months), demonstrating effective preservation techniques. These biochemical and processing transformations underpin the revalorization of camu camu by maintaining its health-beneficial properties for longer periods, supporting product development and marketability[1][2][3].",
+    "id_sustainable_development_goals": [
+      12,
+      13
+    ],
+    "reduces_greenhouse_effect_gasses": true,
+    "replaces_materials_fossil_origin": true
+  },
+  "market": {
+    "donors_financing_institutions": [],
+    "economical_estimated_currency": 34,
+    "economical_estimated_unit": "kg",
+    "economical_estimated_value": 0.0,
+    "market_analysis": "",
+    "production_estimated_currency": 34,
+    "production_estimated_unit": "kg",
+    "production_estimated_value": 0.0,
+    "referent_region_businesses": [],
+    "structure_costs_analysis": ""
+  },
+  "regulations": {
+    "certifications": "Standard industry certifications",
+    "indigenous_people_logistics": "No specific indigenous community involvement identified",
+    "permissions_access_resource": "no",
+    "quality_risks_standards": "Quality risks include degradation of bioactive compounds such as ascorbic acid, anthocyanins, phenolic and flavonoid compounds during processing (freeze-drying, spray-drying, nectar formulation).. Contamination risks from microbial growth if sanitary and processing conditions are inadequate.. Mislabeling or unsupported health claims could lead to regulatory sanctions and consumer mistrust.. Variation in raw material quality due to wild versus domesticated sources and seasonal/environmental factors.",
+    "regulations": "In Latin America and the Caribbean, regulations on functional foods, including products like Myrciaria dubia (camu-camu) fruit pulp and extracts, vary significantly by country but generally follow frameworks influenced by Codex Alimentarius and national food safety agencies.. In Brazil, functional and health claims on such products are allowed only for health maintenance and risk reduction; prevention or cure claims are prohibited since those would classify the product as a drug subject to pharmaceutical regulations.. Labels must be clear, non-misleading, and inform any use restrictions or possible adverse effects. Mixtures of food components with pharmacologically active herbals are regulated as drugs or phytotherapeutics.. Marketing and advertising materials must comply with these regulations, ensuring no misleading health claims are made.",
+    "waste_management": "Waste management practices focus on minimizing organic waste from fruit processing by valorizing by-products (e.g., peels, seeds) potentially rich in bioactive compounds.. Proper disposal or recycling of solid waste to avoid environmental contamination is essential, particularly in sensitive Amazonian ecosystems.. Implementation of sustainable practices such as composting organic residues or using them for animal feed is encouraged to reduce environmental impact."
+  }
+}

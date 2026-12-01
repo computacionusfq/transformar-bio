@@ -1,0 +1,30 @@
+# Verifies the opportunity corpus (front-matter, languages, links, personal data,
+# snapshot checksums) whenever the corpus or its sources change.
+name: Corpus check
+
+on:
+  push:
+    paths: ['opportunities/**', 'raw/portal-export/**', 'raw/expert-edited/**', '.github/workflows/corpus.yml']
+  pull_request:
+    paths: ['opportunities/**', 'raw/portal-export/**', 'raw/expert-edited/**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Corpus is up to date with its snapshot
+        run: |
+          python opportunities/build.py
+          git diff --exit-code -- opportunities/ || { echo "Regenerate the corpus: python opportunities/build.py"; exit 1; }
+      - name: Acceptance checks
+        run: python opportunities/check.py

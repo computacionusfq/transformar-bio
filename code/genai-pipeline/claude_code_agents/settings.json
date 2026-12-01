@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(python3 run_pipeline.py generate *)",
+      "Bash(python3 run_pipeline.py split *)",
+      "Bash(python3 run_pipeline.py convert *)",
+      "Bash(python3 .claude/tools/check_portal_format.py *)",
+      "Bash(python3 .claude/tools/check_references.py *)",
+      "Bash(ls *)",
+      "Bash(wc *)",
+      "Bash(test *)",
+      "Read",
+      "Grep",
+      "Glob"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Edit(./.env)",
+      "Bash(cat .env)",
+      "Bash(rm -rf *)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/guard.sh"
+          }
+        ]
+      }
+    ]
+  }
+}

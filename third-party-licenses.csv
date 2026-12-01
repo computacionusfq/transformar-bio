@@ -1,0 +1,189 @@
+componente,paquete,ecosistema,directa,version,version_registro,licencia,estado
+code/portal/webapp (frontend),@fortawesome/fontawesome-svg-core,npm,sí,6.1.2,6.1.2,MIT,permisiva
+code/portal/webapp (frontend),@fortawesome/free-brands-svg-icons,npm,sí,6.1.2,6.1.2,(CC-BY-4.0 AND MIT),"iconos: exige atribución, que esta tabla cumple"
+code/portal/webapp (frontend),@fortawesome/free-solid-svg-icons,npm,sí,6.1.2,6.1.2,(CC-BY-4.0 AND MIT),"iconos: exige atribución, que esta tabla cumple"
+code/portal/webapp (frontend),@fortawesome/react-fontawesome,npm,sí,0.2.0,0.2.0,MIT,permisiva
+code/portal/webapp (frontend),@hookform/resolvers,npm,sí,2.9.7,2.9.7,MIT,permisiva
+code/portal/webapp (frontend),@tanstack/react-query,npm,sí,4.0.10,4.0.10,MIT,permisiva
+code/portal/webapp (frontend),@tanstack/react-query-devtools,npm,sí,4.0.10,4.0.10,MIT,permisiva
+code/portal/webapp (frontend),@testing-library/jest-dom,npm,sí,5.16.5,5.16.5,MIT,permisiva
+code/portal/webapp (frontend),@testing-library/react,npm,sí,13.3.0,13.3.0,MIT,permisiva
+code/portal/webapp (frontend),@testing-library/user-event,npm,sí,13.5.0,13.5.0,MIT,permisiva
+code/portal/webapp (frontend),aws-amplify,npm,sí,4.3.30,4.3.30,Apache-2.0,permisiva
+code/portal/webapp (frontend),axios,npm,sí,0.27.2,0.27.2,MIT,permisiva
+code/portal/webapp (frontend),history,npm,sí,5.3.0,5.3.0,MIT,permisiva
+code/portal/webapp (frontend),intl-messageformat,npm,sí,10.1.1,10.1.1,BSD-3-Clause,permisiva
+code/portal/webapp (frontend),joi,npm,sí,17.6.0,17.6.0,BSD-3-Clause,permisiva
+code/portal/webapp (frontend),joi-password,npm,sí,4.0.0,4.0.0,ISC,permisiva
+code/portal/webapp (frontend),js-cookie,npm,sí,3.0.1,3.0.1,MIT,permisiva
+code/portal/webapp (frontend),lodash.omit,npm,sí,4.5.0,4.5.0,MIT,permisiva
+code/portal/webapp (frontend),md5,npm,sí,2.3.0,2.3.0,BSD-3-Clause,permisiva
+code/portal/webapp (frontend),object-path,npm,sí,0.11.8,0.11.8,MIT,permisiva
+code/portal/webapp (frontend),prop-types,npm,sí,15.8.1,15.8.1,MIT,permisiva
+code/portal/webapp (frontend),react,npm,sí,18.2.0,18.2.0,MIT,permisiva
+code/portal/webapp (frontend),react-country-flag,npm,sí,3.0.2,3.0.2,MIT,permisiva
+code/portal/webapp (frontend),react-dom,npm,sí,18.2.0,18.2.0,MIT,permisiva
+code/portal/webapp (frontend),react-faq-component,npm,sí,1.3.4,1.3.4,MIT,permisiva
+code/portal/webapp (frontend),react-hook-form,npm,sí,7.34.0,7.34.0,MIT,permisiva
+code/portal/webapp (frontend),react-infinite-scroll-component,npm,sí,6.1.0,6.1.0,MIT,permisiva
+code/portal/webapp (frontend),react-router-dom,npm,sí,6.3.0,6.3.0,MIT,permisiva
+code/portal/webapp (frontend),react-scripts,npm,sí,5.0.1,5.0.1,MIT,permisiva
+code/portal/webapp (frontend),sass,npm,sí,1.54.3,1.54.3,MIT,permisiva
+code/portal/webapp (frontend),semantic-ui-less,npm,sí,2.5.0,2.5.0,MIT,permisiva
+code/portal/webapp (frontend),semantic-ui-react,npm,sí,2.1.3,2.1.3,MIT,permisiva
+code/portal/webapp (frontend),web-vitals,npm,sí,2.1.4,2.1.4,Apache-2.0,permisiva
+code/portal/webapp (frontend),@babel/core,npm,desarrollo,7.18.10,7.18.10,MIT,permisiva
+code/portal/webapp (frontend),@babel/eslint-parser,npm,desarrollo,7.18.9,7.18.9,MIT,permisiva
+code/portal/webapp (frontend),@babel/preset-react,npm,desarrollo,7.18.6,7.18.6,MIT,permisiva
+code/portal/webapp (frontend),@craco/craco,npm,desarrollo,5.9.0,5.9.0,Apache-2.0,permisiva
+code/portal/webapp (frontend),@semantic-ui-react/craco-less,npm,desarrollo,2.0.2,2.0.2,MIT,permisiva
+code/portal/webapp (frontend),@types/object-path,npm,desarrollo,0.11.1,0.11.1,MIT,permisiva
+code/portal/webapp (frontend),babel-eslint,npm,desarrollo,10.1.0,10.1.0,MIT,permisiva
+code/portal/webapp (frontend),cross-env,npm,desarrollo,7.0.3,7.0.3,MIT,permisiva
+code/portal/webapp (frontend),dotenv,npm,desarrollo,16.0.1,16.0.1,BSD-2-Clause,permisiva
+code/portal/webapp (frontend),dotenv-expand,npm,desarrollo,8.0.3,8.0.3,BSD-2-Clause,permisiva
+code/portal/webapp (frontend),eslint,npm,desarrollo,7.32.0,7.32.0,MIT,permisiva
+code/portal/webapp (frontend),eslint-config-greencoast,npm,desarrollo,0.0.2,0.0.2,MIT,permisiva
+code/portal/webapp (frontend),eslint-plugin-flowtype,npm,desarrollo,7.0.0,7.0.0,BSD-3-Clause,permisiva
+code/portal/webapp (frontend),eslint-plugin-import,npm,desarrollo,2.26.0,2.26.0,MIT,permisiva
+code/portal/webapp (frontend),eslint-plugin-jsx-a11y,npm,desarrollo,6.6.1,6.6.1,MIT,permisiva
+code/portal/webapp (frontend),eslint-plugin-react,npm,desarrollo,7.30.1,7.30.1,MIT,permisiva
+code/portal/webapp (frontend),eslint-plugin-react-hooks,npm,desarrollo,4.6.0,4.6.0,MIT,permisiva
+code/portal/webapp (frontend),esm,npm,desarrollo,3.2.25,3.2.25,MIT,permisiva
+code/portal/webapp (frontend),prettier,npm,desarrollo,2.7.1,2.7.1,MIT,permisiva
+code/portal/webapp (frontend),serverless,npm,desarrollo,3.21.0,3.21.0,MIT,permisiva
+code/portal/webapp (frontend),serverless-deployment-bucket,npm,desarrollo,1.6.0,1.6.0,MIT,permisiva
+code/portal/webapp (frontend),serverless-plugin-scripts,npm,desarrollo,1.0.2,1.0.2,MIT,permisiva
+code/portal/webapp (frontend),serverless-s3-deploy,npm,desarrollo,0.10.1,0.10.1,MIT,permisiva
+code/portal/backend (API),aws-jwt-verify,npm,sí,3.4.0,3.4.0,Apache-2.0,permisiva
+code/portal/backend (API),http-status-codes,npm,sí,2.2.0,2.2.0,MIT,permisiva
+code/portal/backend (API),joi,npm,sí,17.8.4,17.8.4,BSD-3-Clause,permisiva
+code/portal/backend (API),pg-promise,npm,sí,10.15.4,10.15.4,MIT,permisiva
+code/portal/backend (API),safe-json-stringify,npm,sí,1.2.0,1.2.0,MIT,permisiva
+code/portal/backend (API),@hapi/boom,npm,desarrollo,10.0.1,10.0.1,BSD-3-Clause,permisiva
+code/portal/backend (API),@redocly/cli,npm,desarrollo,1.0.0-beta.124,1.0.0-beta.124,MIT,permisiva
+code/portal/backend (API),@types/aws-lambda,npm,desarrollo,8.10.114,8.10.114,MIT,permisiva
+code/portal/backend (API),@types/jest,npm,desarrollo,29.5.0,29.5.0,MIT,permisiva
+code/portal/backend (API),@types/node,npm,desarrollo,18.15.3,18.15.3,MIT,permisiva
+code/portal/backend (API),@types/safe-json-stringify,npm,desarrollo,1.1.2,1.1.2,MIT,permisiva
+code/portal/backend (API),@types/to-json-schema,npm,desarrollo,0.2.1,0.2.1,MIT,permisiva
+code/portal/backend (API),@typescript-eslint/eslint-plugin,npm,desarrollo,5.55.0,5.55.0,MIT,permisiva
+code/portal/backend (API),@typescript-eslint/parser,npm,desarrollo,5.55.0,5.55.0,BSD-2-Clause,permisiva
+code/portal/backend (API),aws-sdk,npm,desarrollo,2.1338.0,2.1338.0,Apache-2.0,permisiva
+code/portal/backend (API),cross-env,npm,desarrollo,7.0.3,7.0.3,MIT,permisiva
+code/portal/backend (API),dotenv,npm,desarrollo,16.0.3,16.0.3,BSD-2-Clause,permisiva
+code/portal/backend (API),dotenv-expand,npm,desarrollo,8.0.3,8.0.3,BSD-2-Clause,permisiva
+code/portal/backend (API),eslint,npm,desarrollo,8.36.0,8.36.0,MIT,permisiva
+code/portal/backend (API),eslint-config-greencoast,npm,desarrollo,0.0.2,0.0.2,MIT,permisiva
+code/portal/backend (API),felicity,npm,desarrollo,6.0.0,6.0.0,BSD-3-Clause,permisiva
+code/portal/backend (API),fork-ts-checker-webpack-plugin,npm,desarrollo,7.3.0,7.3.0,MIT,permisiva
+code/portal/backend (API),jest,npm,desarrollo,29.5.0,29.5.0,MIT,permisiva
+code/portal/backend (API),joi-to-json,npm,desarrollo,2.6.1,2.6.1,MIT,permisiva
+code/portal/backend (API),raw-loader,npm,desarrollo,4.0.2,4.0.2,MIT,permisiva
+code/portal/backend (API),redoc-cli,npm,desarrollo,0.13.21,0.13.21,MIT,permisiva
+code/portal/backend (API),serverless,npm,desarrollo,3.28.1,3.28.1,MIT,permisiva
+code/portal/backend (API),serverless-deployment-bucket,npm,desarrollo,1.6.0,1.6.0,MIT,permisiva
+code/portal/backend (API),serverless-iam-roles-per-function,npm,desarrollo,3.2.0,3.2.0,MIT,permisiva
+code/portal/backend (API),serverless-offline,npm,desarrollo,12.0.4,12.0.4,MIT,permisiva
+code/portal/backend (API),serverless-plugin-scripts,npm,desarrollo,1.0.2,1.0.2,MIT,permisiva
+code/portal/backend (API),serverless-webpack,npm,desarrollo,5.11.0,5.11.0,MIT,permisiva
+code/portal/backend (API),source-map-support,npm,desarrollo,0.5.21,0.5.21,MIT,permisiva
+code/portal/backend (API),to-json-schema,npm,desarrollo,0.2.5,0.2.5,MIT,permisiva
+code/portal/backend (API),ts-jest,npm,desarrollo,29.0.5,29.0.5,MIT,permisiva
+code/portal/backend (API),ts-loader,npm,desarrollo,9.4.2,9.4.2,MIT,permisiva
+code/portal/backend (API),ts-node,npm,desarrollo,10.9.1,10.9.1,MIT,permisiva
+code/portal/backend (API),tsconfig-paths,npm,desarrollo,3.14.2,3.14.2,MIT,permisiva
+code/portal/backend (API),tsconfig-paths-webpack-plugin,npm,desarrollo,4.0.1,4.0.1,MIT,permisiva
+code/portal/backend (API),typescript,npm,desarrollo,4.9.5,4.9.5,Apache-2.0,permisiva
+code/portal/backend (API),webpack,npm,desarrollo,5.76.2,5.76.2,MIT,permisiva
+code/portal/backend (API),webpack-node-externals,npm,desarrollo,3.0.0,3.0.0,MIT,permisiva
+code/portal/backend (API),yaml,npm,desarrollo,2.2.1,2.2.1,ISC,permisiva
+code/portal/resource-uploader,axios,npm,sí,1.1.3,1.1.3,MIT,permisiva
+code/portal/resource-uploader,csvdata,npm,sí,2.0.0,2.0.0,MIT,permisiva
+code/portal/resource-uploader,minimist,npm,sí,1.2.7,1.2.7,MIT,permisiva
+code/portal/resource-uploader,progress,npm,sí,2.0.3,2.0.3,MIT,permisiva
+code/portal/docs (MkDocs),Babel,PyPI,sí,2.12.1,2.18.0,BSD-3-Clause,permisiva
+code/portal/docs (MkDocs),click,PyPI,sí,8.1.3,8.5.1,BSD-3-Clause,permisiva
+code/portal/docs (MkDocs),csscompressor,PyPI,sí,0.9.5,0.9.5,BSD-3-Clause,permisiva
+code/portal/docs (MkDocs),ghp-import,PyPI,sí,2.1.0,2.1.0,Apache-2.0,permisiva
+code/portal/docs (MkDocs),gitdb,PyPI,sí,4.0.10,4.0.12,BSD-3-Clause,permisiva
+code/portal/docs (MkDocs),GitPython,PyPI,sí,3.1.31,3.2.1,BSD-3-Clause,permisiva
+code/portal/docs (MkDocs),htmlmin2,PyPI,sí,0.1.13,0.1.13,BSD-3-Clause,permisiva
+code/portal/docs (MkDocs),importlib-metadata,PyPI,sí,6.6.0,10.2.0,Apache-2.0,permisiva
+code/portal/docs (MkDocs),Jinja2,PyPI,sí,3.1.2,3.1.6,BSD-3-Clause,permisiva
+code/portal/docs (MkDocs),jsmin,PyPI,sí,3.0.1,3.0.1,MIT,permisiva
+code/portal/docs (MkDocs),Markdown,PyPI,sí,3.3.7,3.11.3,BSD-3-Clause,permisiva
+code/portal/docs (MkDocs),MarkupSafe,PyPI,sí,2.1.2,3.0.4,BSD-3-Clause,permisiva
+code/portal/docs (MkDocs),mergedeep,PyPI,sí,1.3.4,1.3.4,MIT,permisiva
+code/portal/docs (MkDocs),mkdocs,PyPI,sí,1.4.3,1.6.1,BSD-3-Clause,permisiva
+code/portal/docs (MkDocs),mkdocs-git-revision-date-localized-plugin,PyPI,sí,1.2.0,1.7.0,MIT,permisiva
+code/portal/docs (MkDocs),mkdocs-gitbook,PyPI,sí,0.0.1,0.0.1,Apache-2.0,permisiva
+code/portal/docs (MkDocs),mkdocs-minify-plugin,PyPI,sí,0.6.4,0.8.0,MIT,permisiva
+code/portal/docs (MkDocs),packaging,PyPI,sí,23.1,26.3,Apache-2.0 OR BSD-2-Clause,permisiva
+code/portal/docs (MkDocs),pymdown-extensions,PyPI,sí,9.11,13.1.1,MIT,permisiva
+code/portal/docs (MkDocs),python-dateutil,PyPI,sí,2.8.2,2.9.0.post0,Apache-2.0,permisiva
+code/portal/docs (MkDocs),pytz,PyPI,sí,2023.3,2026.5,MIT,permisiva
+code/portal/docs (MkDocs),PyYAML,PyPI,sí,6.0,6.0.3,MIT,permisiva
+code/portal/docs (MkDocs),pyyaml-env-tag,PyPI,sí,0.1,1.1,MIT,permisiva
+code/portal/docs (MkDocs),six,PyPI,sí,1.16.0,1.17.0,MIT,permisiva
+code/portal/docs (MkDocs),smmap,PyPI,sí,5.0.0,5.0.3,BSD-3-Clause,permisiva
+code/portal/docs (MkDocs),watchdog,PyPI,sí,3.0.0,7.1.0,Apache-2.0,permisiva
+code/portal/docs (MkDocs),zipp,PyPI,sí,3.15.0,4.1.2,MIT,permisiva
+code/genai-pipeline,annotated-types,PyPI,sí,0.7.0,0.8.0,MIT,permisiva
+code/genai-pipeline,anthropic,PyPI,sí,0.67.0,1.15.0,MIT,permisiva
+code/genai-pipeline,anyio,PyPI,sí,4.10.0,4.15.1,MIT,permisiva
+code/genai-pipeline,certifi,PyPI,sí,2025.8.3,2026.7.22,MPL-2.0,copyleft débil por archivo: solo obliga si se modifican sus propios archivos
+code/genai-pipeline,cffi,PyPI,sí,2.0.0,2.1.1,MIT-0,permisiva
+code/genai-pipeline,chardet,PyPI,sí,5.2.0,7.6.0,0BSD,permisiva
+code/genai-pipeline,charset-normalizer,PyPI,sí,3.4.3,3.5.2,MIT,permisiva
+code/genai-pipeline,colorama,PyPI,sí,0.4.6,0.4.6,BSD-3-Clause,permisiva
+code/genai-pipeline,cryptography,PyPI,sí,45.0.7,50.0.2,Apache-2.0 OR BSD-3-Clause,permisiva
+code/genai-pipeline,defusedxml,PyPI,sí,0.7.1,0.7.1,PSF-2.0,permisiva
+code/genai-pipeline,distro,PyPI,sí,1.9.0,1.9.0,Apache-2.0,permisiva
+code/genai-pipeline,et_xmlfile,PyPI,sí,2.0.0,2.0.0,MIT,permisiva
+code/genai-pipeline,exceptiongroup,PyPI,sí,1.3.0,1.3.1,MIT,permisiva
+code/genai-pipeline,filelock,PyPI,sí,3.19.1,4.2.0,MIT,permisiva
+code/genai-pipeline,fonttools,PyPI,sí,4.60.1,4.69.1,MIT,permisiva
+code/genai-pipeline,fpdf2,PyPI,sí,2.8.4,2.8.9,LGPL-3.0-only,"copyleft débil: se usa como dependencia instalada, sin modificarla ni incluirla"
+code/genai-pipeline,fsspec,PyPI,sí,2025.9.0,2026.9.0,BSD-3-Clause,permisiva
+code/genai-pipeline,h11,PyPI,sí,0.16.0,0.16.0,MIT,permisiva
+code/genai-pipeline,h2,PyPI,sí,4.3.0,4.4.1,MIT,permisiva
+code/genai-pipeline,hf-xet,PyPI,sí,1.1.10,1.7.0,Apache-2.0,permisiva
+code/genai-pipeline,hpack,PyPI,sí,4.1.0,4.2.0,MIT,permisiva
+code/genai-pipeline,httpcore,PyPI,sí,1.0.9,1.0.9,BSD-3-Clause,permisiva
+code/genai-pipeline,httpx,PyPI,sí,0.28.1,0.28.1,BSD-3-Clause,permisiva
+code/genai-pipeline,huggingface-hub,PyPI,sí,0.34.4,2.2.0,Apache-2.0,permisiva
+code/genai-pipeline,hyperframe,PyPI,sí,6.1.0,6.1.0,MIT,permisiva
+code/genai-pipeline,idna,PyPI,sí,3.10,3.20,BSD-3-Clause,permisiva
+code/genai-pipeline,jiter,PyPI,sí,0.10.0,0.17.0,MIT,permisiva
+code/genai-pipeline,numpy,PyPI,sí,2.3.3,2.5.4,BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0,permisiva
+code/genai-pipeline,openai,PyPI,sí,1.107.2,3.31.0,Apache-2.0,permisiva
+code/genai-pipeline,openpyxl,PyPI,sí,3.1.5,3.1.5,MIT,permisiva
+code/genai-pipeline,packaging,PyPI,sí,25.0,26.3,Apache-2.0 OR BSD-2-Clause,permisiva
+code/genai-pipeline,pandas,PyPI,sí,2.3.2,3.0.6,BSD-3-Clause,permisiva
+code/genai-pipeline,pandas-stubs,PyPI,sí,2.3.2.250827,3.0.5.260914,BSD-3-Clause,permisiva
+code/genai-pipeline,pillow,PyPI,sí,11.3.0,12.3.0,MIT-CMU,permisiva
+code/genai-pipeline,psycopg2-binary,PyPI,sí,2.9.11,2.9.13,LGPL-3.0-or-later,"copyleft débil: se usa como dependencia instalada, sin modificarla ni incluirla"
+code/genai-pipeline,pycparser,PyPI,sí,2.23,3.11,BSD-3-Clause,permisiva
+code/genai-pipeline,pydantic,PyPI,sí,2.11.9,2.14.1,MIT,permisiva
+code/genai-pipeline,pydantic_core,PyPI,sí,2.33.2,2.50.5,MIT,permisiva
+code/genai-pipeline,pyOpenSSL,PyPI,sí,25.1.0,26.4.0,Apache-2.0,permisiva
+code/genai-pipeline,PySocks,PyPI,sí,1.7.1,1.7.1,BSD-3-Clause,permisiva
+code/genai-pipeline,python-dateutil,PyPI,sí,2.9.0.post0,2.9.0.post0,Apache-2.0,permisiva
+code/genai-pipeline,python-dotenv,PyPI,sí,1.1.1,1.2.4,BSD-3-Clause,permisiva
+code/genai-pipeline,pytz,PyPI,sí,2025.2,2026.5,MIT,permisiva
+code/genai-pipeline,PyYAML,PyPI,sí,6.0.2,6.0.3,MIT,permisiva
+code/genai-pipeline,regex,PyPI,sí,2025.9.1,2026.9.29,Apache-2.0 AND CNRI-Python,permisiva
+code/genai-pipeline,requests,PyPI,sí,2.32.5,2.34.2,Apache-2.0,permisiva
+code/genai-pipeline,six,PyPI,sí,1.17.0,1.17.0,MIT,permisiva
+code/genai-pipeline,sniffio,PyPI,sí,1.3.1,1.3.1,Apache-2.0,permisiva
+code/genai-pipeline,tokenizers,PyPI,sí,0.22.0,0.23.3,Apache-2.0,permisiva
+code/genai-pipeline,tqdm,PyPI,sí,4.67.1,4.70.1,MPL-2.0 AND MIT,copyleft débil por archivo: solo obliga si se modifican sus propios archivos
+code/genai-pipeline,types-pytz,PyPI,sí,2025.2.0.20250809,2026.5.0.20261006,Apache-2.0,permisiva
+code/genai-pipeline,typing-inspection,PyPI,sí,0.4.1,0.4.4,MIT,permisiva
+code/genai-pipeline,typing_extensions,PyPI,sí,4.15.0,4.16.0,PSF-2.0,permisiva
+code/genai-pipeline,tzdata,PyPI,sí,2025.2,2026.6,Apache-2.0,permisiva
+code/genai-pipeline,urllib3,PyPI,sí,2.5.0,2.8.0,MIT,permisiva
+code/genai-pipeline,xlrd,PyPI,sí,2.0.2,2.0.2,BSD-3-Clause,permisiva
+site (workflow de Pages),pillow,PyPI,sí,11.1.0,12.3.0,MIT-CMU,permisiva
+site,Plus Jakarta Sans,tipografía,sí,,,OFL-1.1,tipografía: se distribuye con su licencia (site/static/fonts/OFL.txt)

@@ -1,0 +1,66 @@
+# Builds the static archive site (site/build.py) and publishes it on GitHub Pages.
+# Requires Settings → Pages → Source: "GitHub Actions". For the transformar.bio
+# domain (redirect or custom domain, and what to do before it expires), see site/README.md.
+#
+# The site is always built and checked. It is published only when the repository is
+# public: while it is private (as it is until the Bank approves it), the deploy is
+# skipped instead of failing. To publish from a private repository on a plan that
+# allows it, set the repository variable PUBLISH_PRIVATE_PAGES to "true".
+# The site links to the repository that builds it (GITHUB_REPOSITORY, see site/repo.py):
+# nothing here names the owner or the repository.
+name: Archive site
+
+on:
+  push:
+    branches: [main]
+    paths: ['site/**', 'raw/portal-export/**', 'raw/expert-edited/**', 'opportunities/index.csv',
+            'opportunities/expert-edited/index.csv', '.github/workflows/pages.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  PUBLISH: ${{ !github.event.repository.private || vars.PUBLISH_PRIVATE_PAGES == 'true' }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      publish: ${{ env.PUBLISH }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build
+        run: |
+          pip install pillow==11.1.0
+          python site/build.py
+      - name: Check (links, no third-party resources, old-portal redirects)
+        run: python site/check.py
+      - uses: actions/configure-pages@v5
+        if: env.PUBLISH == 'true'
+      - uses: actions/upload-pages-artifact@v3
+        if: env.PUBLISH == 'true'
+        with:
+          path: site/_site
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

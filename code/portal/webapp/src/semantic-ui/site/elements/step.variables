@@ -1,0 +1,19 @@
+/*******************************
+    User Variable Overrides
+*******************************/
+
+/* Arrow */
+@verticalArrowDisplay: none;
+@verticalActiveArrowDisplay: none;
+@verticalLastArrowDisplay: none;
+@verticalActiveLastArrowDisplay: none;
+
+/* hover color */
+@hoverColor: @blue;
+@downColor: @blue;
+@activeColor: @blue;
+
+@activeBackground: #fff;
+@activeHoverBackground: #fff;
+
+@titleFontWeight: 400;

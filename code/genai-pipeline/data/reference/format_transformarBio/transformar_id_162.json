@@ -1,0 +1,125 @@
+{
+  "basic_information": {
+    "biomass_class": "N",
+    "brief_biomass_description": "Eucalyptus leaves constitute raw and cheap materials with well-known antimicrobial activity, which are not commonly used in the aquaculture industry, thus constituting a source of antimicrobial agents for a new potential sustainable economy for the Ecuadorian market.",
+    "common_names": [
+      "eucalyptus"
+    ],
+    "current_negative_impact": "N/A",
+    "current_uses_or_transformations": [
+      "Eucalyptus leaf extracts are commonly used as natural antibacterials."
+    ],
+    "id_location": 8,
+    "id_source_class": 25,
+    "id_source_sub_class": 26,
+    "id_source_type": 2,
+    "id_trl_eu": 1,
+    "organic_material_name": "eucalyptus leaves",
+    "producing_species_name": "Eucalyptus globulus"
+  },
+  "market": {
+    "donors_financing_institutions": [
+      "BID",
+      "International Technical Assistance",
+      "bilateral organizations",
+      "Corporacion Financiera Nacional"
+    ],
+    "economical_estimated_currency": 34,
+    "economical_estimated_unit": "kg",
+    "economical_estimated_value": 44,
+    "market_analysis": "Value Per Unit\nThe economic value of eucalyptus leaf extract is determined by market prices and production efficiency. Prices for eucalyptus leaf extract can vary widely based on quality and extraction methods (conventionl or organic).\nMarket Prices: Global market prices for eucalyptus essential oils range from $16 to $44 per kg for conventional oils, while organic oils can fluctuate between $45 to $135 per kg. \nYield Estimates: The extract yield from eucalyptus leaves is typically expressed in terms of oil yield per area over time. Yields can range from 2 to 4 kg of pure essential oil from 200 kg of foliage during distillation runs.\nThe economic value of eucalyptus oil depends on its application in various industries, including pharmaceuticals, cosmetics, aromatherapy, flavor ans odors in household products, contributing to its demand and price stability in the market.",
+    "production_estimated_currency": 34,
+    "production_estimated_unit": "kg",
+    "production_estimated_value": 16,
+    "referent_region_businesses": [
+      "Young Living Essential Oils",
+      "doTERRA International",
+      "Plant Therapy",
+      "Healing Solutions",
+      "Edens Garden"
+    ],
+    "structure_costs_analysis": "The total production cost of leaf eucalyptus extract could include capital investmets, and operational costs (direct and indirect costs). Direct costs could include raw materials (eucalyptus leaves), labor, and utilities, while indirect costs include overheads such as maintenance, administrative expenses, and financing costs.\nRaw Material Costs: Raw material consumption, material flow, and material balance\nLand and site costs: civil works, equpment cost, auxiliary equipment, engineerig and consulting charges, working capital\nVariable costs: raw material, utilities\nFixed costs: labor and wages, overhead expenses, maintenance charges.\n\nEconomic Value Per Unit Estimation\nThe economic viability of eucalyptus extract production shoul consider several factors:\nReturn on Investment (ROI): Economic analyses often calculate ROI based on net profits generated against total investment costs. For example, the total plant cost (TPC) combines both direct and indirect costs to provide a comprehensive view of financial viability.\nPayback Period: This metric assesses how long it will take for an investment to pay off through generated profits. Shorter payback periods indicate more favorable economic conditions for producers.\n\nhttps://www.procurementresource.com/cost-analysis/eucalyptus-oil-production-process-from-eucalyptus-plant\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10462639/pdf/41598_2023_Article_40632.pdf"
+  },
+  "regulations": {
+    "certifications": "International certifications including the Green Deal agreement, and FairTrade are recommended.",
+    "indigenous_people_logistics": "Indigenous and local communties play and important role, specially in the production, collection and transportation of great volumes of eucalyptus leaves from the forest/crops areas to the extraction plant. Also in the transformation process, handlig the equipment and the wastes of the Eucalyptus leaf extract processing.",
+    "permissions_access_resource": "Yes, a permit for bioresource management from the Ministry of Evironment, Water and Ecological Transition of Ecuador is needed.",
+    "quality_risks_standards": "The quality of raw materials significantly impacts the scalability of eucalyptus extract production, influencing both the efficiency of extraction processes and the quality of the final products. The key aspects of how raw material quality affects scalability:\n- Composition of Eucalyptus Leaves: Eucalyptus leaves' chemical composition varies among species and even within individual trees, affecting the yield and quality of extracted compounds.\n- Freshness and Processing\nThe freshness of eucalyptus leaves at the time of processing is crucial. Generally, fresh leaves contain higher concentrations of essential oils and other bioactive compounds compared to older or dried leaves.\n- Environmental Factors\nEnvironmental conditions during cultivation, such as soil quality, climate, and water availability, directly influence the growth and chemical profile of eucalyptus trees.\n- Harvesting Techniques\nThe methods used for harvesting eucalyptus leaves can also affect their quality.",
+    "regulations": "Regulations are administered by the Ministry of Evironment, Water and Ecological Transition of Ecuador.",
+    "waste_management": "Eucalyptus leaves that are rich in valuable compounds can be fully utilized across various processes, reducing waste and increasing overall profitability. For example, by-products from essential oil extraction can be further processed into other valuable chemicals or used as biomass for energy production."
+  },
+  "scalability": {
+    "annual_availability": 4095,
+    "economical_scalability": "no",
+    "economical_scalability_challenges": "Cost Analysis: the cost-effectiveness of different extraction methods should be evaluated. High initial investments in equipment and ongoing operational costs must be justified by market demand and pricing for the final products.\n\nEconomic potential of essential oil production from New Zealand-grown Eucalyptus bosistoana:\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10462639/",
+    "id_climate": 3,
+    "logistical_scalability": "no",
+    "logistical_scalability_challenges": "- Leaves collection, transportation and storage\n- Quality control of eucalyptus extracts\n- Storage and transportation of leaf eucalyptus extract",
+    "max_unit": "ton of fresh folliage (continuous processing system)",
+    "max_value": 2.5,
+    "min_unit": "kg/run, yielding 2-4 kg pure eucalyptus oil in 40 min",
+    "min_value": 200,
+    "required_equipment": [
+      "Extractor",
+      "hydrodistillator",
+      "filtration unit",
+      "ultrasonicator",
+      "microwave oven",
+      "supercritcal extraction equipment"
+    ],
+    "required_skills": [
+      "Technical (chemical/physical treatments)",
+      "practical skills (equip. handling&operation)",
+      "R&D skills (interdisciplinary)"
+    ],
+    "required_supplies": [
+      "distilled water",
+      "ethanol",
+      "green solvents",
+      "supercritical fluids"
+    ],
+    "technical_scalability": "no",
+    "technical_scalability_challenges": "Collecting and quality control of eucalyptus leaves\n- Storage of great volumes of eucalyptus leaves\n- Size reduction of great volumes of eucalyptus leaves\n- Acquisition of larger equipment for scaling up extraction process (Larger equipment must maintain efficiency while handling increased volumes, which requires adaptation of existing technologies)\n- Monitoring and controlling the process parameters (temperature, pressure, and flow rates)"
+  },
+  "sustainability": {
+    "closes_productive_cycle_gap": true,
+    "contributes_circular_economy": "Yes, using residues from eucalyptus forest/crop management contributes to the CE, promoting a sustiaable use of an acgricultural/crop waste and minimizing the use of antibiotics produced by microorganisms tha can be harmful or can produce resistence to bacterial pathogens.",
+    "contributes_species_preservation": "Yes, conventional antibiotics in the environment can generate bacterial resistance genes, decrease microbial diversity, and can be toxic to some animals such as fish and invertebrates. Meanwhile, natural antibacterials are more eco-friendly alternatives.",
+    "id_sustainable_development_goals": [
+      8,
+      3,
+      9,
+      15,
+      12,
+      11
+    ],
+    "reduces_greenhouse_effect_gasses": true,
+    "replaces_materials_fossil_origin": false
+  },
+  "transformation_process": {
+    "associated_pollutants": [
+      "Some toxicological test of shrimp are necessary to evaluate before the use of eucalyptus extracts"
+    ],
+    "brief_description": "Eucalyptus leaf extracts are evaluated as antimicrobial agents against Vibrio spp., a common bacteria that is affecting the shrimp aquaculture industry.",
+    "developed_technologies": [
+      "Eco-alternative treatments for shrimp industry through Eucalyptus and Guava extracts for a sustainable economyhttps://journals.plos.org/plosone/article?id=10.1371/journal.pone.0304126"
+    ],
+    "evidences": [
+      {
+        "evidence_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0304126",
+        "publishing_year": 2024,
+        "url_description": "protocolo://servidor:puerto/directorio/pagina \nJournal PlusOne/original article/id=10.1371/30"
+      }
+    ],
+    "free_access": "idk",
+    "industrial_applications": [
+      "Aromatherapy",
+      "natural extracts to reduce the use of conventional antibiotics with negative impact on the environment."
+    ],
+    "licenses_emitted": "no",
+    "patents_associated": "no",
+    "products_or_services": [
+      "Antibacterial extracts against Vibrio parahaemolyticus and V. cholerae biofilms from shrimp industry"
+    ]
+  }
+}

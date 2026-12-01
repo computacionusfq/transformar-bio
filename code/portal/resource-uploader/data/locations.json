@@ -1,0 +1,3502 @@
+[
+  {
+    "en": {
+      "name": "Mauritania",
+      "short_name": "MR"
+    },
+    "es": {
+      "name": "Mauritania",
+      "short_name": "MR"
+    },
+    "pt": {
+      "name": "Mauritânia",
+      "short_name": "MR"
+    }
+  },
+  {
+    "en": {
+      "name": "Aruba",
+      "short_name": "AW"
+    },
+    "es": {
+      "name": "Aruba",
+      "short_name": "AW"
+    },
+    "pt": {
+      "name": "Aruba",
+      "short_name": "AW"
+    }
+  },
+  {
+    "en": {
+      "name": "Argentina",
+      "short_name": "AR"
+    },
+    "es": {
+      "name": "Argentina",
+      "short_name": "AR"
+    },
+    "pt": {
+      "name": "Argentina",
+      "short_name": "AR"
+    }
+  },
+  {
+    "en": {
+      "name": "Sweden",
+      "short_name": "SE"
+    },
+    "es": {
+      "name": "Suecia",
+      "short_name": "SE"
+    },
+    "pt": {
+      "name": "Suécia",
+      "short_name": "SE"
+    }
+  },
+  {
+    "en": {
+      "name": "Maldives",
+      "short_name": "MV"
+    },
+    "es": {
+      "name": "Maldivas",
+      "short_name": "MV"
+    },
+    "pt": {
+      "name": "Maldivas",
+      "short_name": "MV"
+    }
+  },
+  {
+    "en": {
+      "name": "Mexico",
+      "short_name": "MX"
+    },
+    "es": {
+      "name": "México",
+      "short_name": "MX"
+    },
+    "pt": {
+      "name": "México",
+      "short_name": "MX"
+    }
+  },
+  {
+    "en": {
+      "name": "New Zealand",
+      "short_name": "NZ"
+    },
+    "es": {
+      "name": "Nueva Zelanda",
+      "short_name": "NZ"
+    },
+    "pt": {
+      "name": "Nova Zelândia",
+      "short_name": "NZ"
+    }
+  },
+  {
+    "en": {
+      "name": "Ecuador",
+      "short_name": "EC"
+    },
+    "es": {
+      "name": "Ecuador",
+      "short_name": "EC"
+    },
+    "pt": {
+      "name": "Equador",
+      "short_name": "EC"
+    }
+  },
+  {
+    "en": {
+      "name": "Wallis and Futuna",
+      "short_name": "WF"
+    },
+    "es": {
+      "name": "Wallis y Futuna",
+      "short_name": "WF"
+    },
+    "pt": {
+      "name": "Wallis e Futuna",
+      "short_name": "WF"
+    }
+  },
+  {
+    "en": {
+      "name": "Åland Islands",
+      "short_name": "AX"
+    },
+    "es": {
+      "name": "Alandia",
+      "short_name": "AX"
+    },
+    "pt": {
+      "name": "Alândia",
+      "short_name": "AX"
+    }
+  },
+  {
+    "en": {
+      "name": "Montenegro",
+      "short_name": "ME"
+    },
+    "es": {
+      "name": "Montenegro",
+      "short_name": "ME"
+    },
+    "pt": {
+      "name": "Montenegro",
+      "short_name": "ME"
+    }
+  },
+  {
+    "en": {
+      "name": "Pakistan",
+      "short_name": "PK"
+    },
+    "es": {
+      "name": "Pakistán",
+      "short_name": "PK"
+    },
+    "pt": {
+      "name": "Paquistão",
+      "short_name": "PK"
+    }
+  },
+  {
+    "en": {
+      "name": "Pitcairn Islands",
+      "short_name": "PN"
+    },
+    "es": {
+      "name": "Islas Pitcairn",
+      "short_name": "PN"
+    },
+    "pt": {
+      "name": "Ilhas Pitcairn",
+      "short_name": "PN"
+    }
+  },
+  {
+    "en": {
+      "name": "Zambia",
+      "short_name": "ZM"
+    },
+    "es": {
+      "name": "Zambia",
+      "short_name": "ZM"
+    },
+    "pt": {
+      "name": "Zâmbia",
+      "short_name": "ZM"
+    }
+  },
+  {
+    "en": {
+      "name": "Seychelles",
+      "short_name": "SC"
+    },
+    "es": {
+      "name": "Seychelles",
+      "short_name": "SC"
+    },
+    "pt": {
+      "name": "Seicheles",
+      "short_name": "SC"
+    }
+  },
+  {
+    "en": {
+      "name": "Malaysia",
+      "short_name": "MY"
+    },
+    "es": {
+      "name": "Malasia",
+      "short_name": "MY"
+    },
+    "pt": {
+      "name": "Malásia",
+      "short_name": "MY"
+    }
+  },
+  {
+    "en": {
+      "name": "Norway",
+      "short_name": "NO"
+    },
+    "es": {
+      "name": "Noruega",
+      "short_name": "NO"
+    },
+    "pt": {
+      "name": "Noruega",
+      "short_name": "NO"
+    }
+  },
+  {
+    "en": {
+      "name": "Uzbekistan",
+      "short_name": "UZ"
+    },
+    "es": {
+      "name": "Uzbekistán",
+      "short_name": "UZ"
+    },
+    "pt": {
+      "name": "Uzbequistão",
+      "short_name": "UZ"
+    }
+  },
+  {
+    "en": {
+      "name": "Vanuatu",
+      "short_name": "VU"
+    },
+    "es": {
+      "name": "Vanuatu",
+      "short_name": "VU"
+    },
+    "pt": {
+      "name": "Vanuatu",
+      "short_name": "VU"
+    }
+  },
+  {
+    "en": {
+      "name": "French Southern and Antarctic Lands",
+      "short_name": "TF"
+    },
+    "es": {
+      "name": "Tierras Australes y Antárticas Francesas",
+      "short_name": "TF"
+    },
+    "pt": {
+      "name": "Terras Austrais e Antárticas Francesas",
+      "short_name": "TF"
+    }
+  },
+  {
+    "en": {
+      "name": "Christmas Island",
+      "short_name": "CX"
+    },
+    "es": {
+      "name": "Isla de Navidad",
+      "short_name": "CX"
+    },
+    "pt": {
+      "name": "Ilha do Natal",
+      "short_name": "CX"
+    }
+  },
+  {
+    "en": {
+      "name": "Singapore",
+      "short_name": "SG"
+    },
+    "es": {
+      "name": "Singapur",
+      "short_name": "SG"
+    },
+    "pt": {
+      "name": "Singapura",
+      "short_name": "SG"
+    }
+  },
+  {
+    "en": {
+      "name": "Suriname",
+      "short_name": "SR"
+    },
+    "es": {
+      "name": "Surinam",
+      "short_name": "SR"
+    },
+    "pt": {
+      "name": "Suriname",
+      "short_name": "SR"
+    }
+  },
+  {
+    "en": {
+      "name": "Western Sahara",
+      "short_name": "EH"
+    },
+    "es": {
+      "name": "Sahara Occidental",
+      "short_name": "EH"
+    },
+    "pt": {
+      "name": "Saara Ocidental",
+      "short_name": "EH"
+    }
+  },
+  {
+    "en": {
+      "name": "Saint Martin",
+      "short_name": "MF"
+    },
+    "es": {
+      "name": "Saint Martin",
+      "short_name": "MF"
+    },
+    "pt": {
+      "name": "São Martinho",
+      "short_name": "MF"
+    }
+  },
+  {
+    "en": {
+      "name": "Costa Rica",
+      "short_name": "CR"
+    },
+    "es": {
+      "name": "Costa Rica",
+      "short_name": "CR"
+    },
+    "pt": {
+      "name": "Costa Rica",
+      "short_name": "CR"
+    }
+  },
+  {
+    "en": {
+      "name": "Heard Island and McDonald Islands",
+      "short_name": "HM"
+    },
+    "es": {
+      "name": "Islas Heard y McDonald",
+      "short_name": "HM"
+    },
+    "pt": {
+      "name": "Ilha Heard e Ilhas McDonald",
+      "short_name": "HM"
+    }
+  },
+  {
+    "en": {
+      "name": "Ireland",
+      "short_name": "IE"
+    },
+    "es": {
+      "name": "Irlanda",
+      "short_name": "IE"
+    },
+    "pt": {
+      "name": "Irlanda",
+      "short_name": "IE"
+    }
+  },
+  {
+    "en": {
+      "name": "Antarctica",
+      "short_name": "AQ"
+    },
+    "es": {
+      "name": "Antártida",
+      "short_name": "AQ"
+    },
+    "pt": {
+      "name": "Antártida",
+      "short_name": "AQ"
+    }
+  },
+  {
+    "en": {
+      "name": "Australia",
+      "short_name": "AU"
+    },
+    "es": {
+      "name": "Australia",
+      "short_name": "AU"
+    },
+    "pt": {
+      "name": "Austrália",
+      "short_name": "AU"
+    }
+  },
+  {
+    "en": {
+      "name": "Libya",
+      "short_name": "LY"
+    },
+    "es": {
+      "name": "Libia",
+      "short_name": "LY"
+    },
+    "pt": {
+      "name": "Líbia",
+      "short_name": "LY"
+    }
+  },
+  {
+    "en": {
+      "name": "Qatar",
+      "short_name": "QA"
+    },
+    "es": {
+      "name": "Catar",
+      "short_name": "QA"
+    },
+    "pt": {
+      "name": "Catar",
+      "short_name": "QA"
+    }
+  },
+  {
+    "en": {
+      "name": "Greenland",
+      "short_name": "GL"
+    },
+    "es": {
+      "name": "Groenlandia",
+      "short_name": "GL"
+    },
+    "pt": {
+      "name": "Gronelândia",
+      "short_name": "GL"
+    }
+  },
+  {
+    "en": {
+      "name": "Mauritius",
+      "short_name": "MU"
+    },
+    "es": {
+      "name": "Mauricio",
+      "short_name": "MU"
+    },
+    "pt": {
+      "name": "Maurício",
+      "short_name": "MU"
+    }
+  },
+  {
+    "en": {
+      "name": "Kazakhstan",
+      "short_name": "KZ"
+    },
+    "es": {
+      "name": "Kazajistán",
+      "short_name": "KZ"
+    },
+    "pt": {
+      "name": "Cazaquistão",
+      "short_name": "KZ"
+    }
+  },
+  {
+    "en": {
+      "name": "British Indian Ocean Territory",
+      "short_name": "IO"
+    },
+    "es": {
+      "name": "Territorio Británico del Océano Índico",
+      "short_name": "IO"
+    },
+    "pt": {
+      "name": "Território Britânico do Oceano Índico",
+      "short_name": "IO"
+    }
+  },
+  {
+    "en": {
+      "name": "Albania",
+      "short_name": "AL"
+    },
+    "es": {
+      "name": "Albania",
+      "short_name": "AL"
+    },
+    "pt": {
+      "name": "Albânia",
+      "short_name": "AL"
+    }
+  },
+  {
+    "en": {
+      "name": "Bahrain",
+      "short_name": "BH"
+    },
+    "es": {
+      "name": "Bahrein",
+      "short_name": "BH"
+    },
+    "pt": {
+      "name": "Bahrein",
+      "short_name": "BH"
+    }
+  },
+  {
+    "en": {
+      "name": "Papua New Guinea",
+      "short_name": "PG"
+    },
+    "es": {
+      "name": "Papúa Nueva Guinea",
+      "short_name": "PG"
+    },
+    "pt": {
+      "name": "Papua Nova Guiné",
+      "short_name": "PG"
+    }
+  },
+  {
+    "en": {
+      "name": "Burundi",
+      "short_name": "BI"
+    },
+    "es": {
+      "name": "Burundi",
+      "short_name": "BI"
+    },
+    "pt": {
+      "name": "Burundi",
+      "short_name": "BI"
+    }
+  },
+  {
+    "en": {
+      "name": "India",
+      "short_name": "IN"
+    },
+    "es": {
+      "name": "India",
+      "short_name": "IN"
+    },
+    "pt": {
+      "name": "Índia",
+      "short_name": "IN"
+    }
+  },
+  {
+    "en": {
+      "name": "Uruguay",
+      "short_name": "UY"
+    },
+    "es": {
+      "name": "Uruguay",
+      "short_name": "UY"
+    },
+    "pt": {
+      "name": "Uruguai",
+      "short_name": "UY"
+    }
+  },
+  {
+    "en": {
+      "name": "Saint Lucia",
+      "short_name": "LC"
+    },
+    "es": {
+      "name": "Santa Lucía",
+      "short_name": "LC"
+    },
+    "pt": {
+      "name": "Santa Lúcia",
+      "short_name": "LC"
+    }
+  },
+  {
+    "en": {
+      "name": "Barbados",
+      "short_name": "BB"
+    },
+    "es": {
+      "name": "Barbados",
+      "short_name": "BB"
+    },
+    "pt": {
+      "name": "Barbados",
+      "short_name": "BB"
+    }
+  },
+  {
+    "en": {
+      "name": "New Caledonia",
+      "short_name": "NC"
+    },
+    "es": {
+      "name": "Nueva Caledonia",
+      "short_name": "NC"
+    },
+    "pt": {
+      "name": "Nova Caledónia",
+      "short_name": "NC"
+    }
+  },
+  {
+    "en": {
+      "name": "Latvia",
+      "short_name": "LV"
+    },
+    "es": {
+      "name": "Letonia",
+      "short_name": "LV"
+    },
+    "pt": {
+      "name": "Letónia",
+      "short_name": "LV"
+    }
+  },
+  {
+    "en": {
+      "name": "Estonia",
+      "short_name": "EE"
+    },
+    "es": {
+      "name": "Estonia",
+      "short_name": "EE"
+    },
+    "pt": {
+      "name": "Estónia",
+      "short_name": "EE"
+    }
+  },
+  {
+    "en": {
+      "name": "Niue",
+      "short_name": "NU"
+    },
+    "es": {
+      "name": "Niue",
+      "short_name": "NU"
+    },
+    "pt": {
+      "name": "Niue",
+      "short_name": "NU"
+    }
+  },
+  {
+    "en": {
+      "name": "Saint Barthélemy",
+      "short_name": "BL"
+    },
+    "es": {
+      "name": "San Bartolomé",
+      "short_name": "BL"
+    },
+    "pt": {
+      "name": "São Bartolomeu",
+      "short_name": "BL"
+    }
+  },
+  {
+    "en": {
+      "name": "Puerto Rico",
+      "short_name": "PR"
+    },
+    "es": {
+      "name": "Puerto Rico",
+      "short_name": "PR"
+    },
+    "pt": {
+      "name": "Porto Rico",
+      "short_name": "PR"
+    }
+  },
+  {
+    "en": {
+      "name": "Grenada",
+      "short_name": "GD"
+    },
+    "es": {
+      "name": "Grenada",
+      "short_name": "GD"
+    },
+    "pt": {
+      "name": "Granada",
+      "short_name": "GD"
+    }
+  },
+  {
+    "en": {
+      "name": "Macau",
+      "short_name": "MO"
+    },
+    "es": {
+      "name": "Macao",
+      "short_name": "MO"
+    },
+    "pt": {
+      "name": "Macau",
+      "short_name": "MO"
+    }
+  },
+  {
+    "en": {
+      "name": "Cyprus",
+      "short_name": "CY"
+    },
+    "es": {
+      "name": "Chipre",
+      "short_name": "CY"
+    },
+    "pt": {
+      "name": "Chipre",
+      "short_name": "CY"
+    }
+  },
+  {
+    "en": {
+      "name": "Isle of Man",
+      "short_name": "IM"
+    },
+    "es": {
+      "name": "Isla de Man",
+      "short_name": "IM"
+    },
+    "pt": {
+      "name": "Ilha de Man",
+      "short_name": "IM"
+    }
+  },
+  {
+    "en": {
+      "name": "Greece",
+      "short_name": "GR"
+    },
+    "es": {
+      "name": "Grecia",
+      "short_name": "GR"
+    },
+    "pt": {
+      "name": "Grécia",
+      "short_name": "GR"
+    }
+  },
+  {
+    "en": {
+      "name": "Syria",
+      "short_name": "SY"
+    },
+    "es": {
+      "name": "Siria",
+      "short_name": "SY"
+    },
+    "pt": {
+      "name": "Síria",
+      "short_name": "SY"
+    }
+  },
+  {
+    "en": {
+      "name": "Lithuania",
+      "short_name": "LT"
+    },
+    "es": {
+      "name": "Lituania",
+      "short_name": "LT"
+    },
+    "pt": {
+      "name": "Lituânia",
+      "short_name": "LT"
+    }
+  },
+  {
+    "en": {
+      "name": "Curaçao",
+      "short_name": "CW"
+    },
+    "es": {
+      "name": "Curazao",
+      "short_name": "CW"
+    },
+    "pt": {
+      "name": "ilha da Curação",
+      "short_name": "CW"
+    }
+  },
+  {
+    "en": {
+      "name": "Dominica",
+      "short_name": "DM"
+    },
+    "es": {
+      "name": "Dominica",
+      "short_name": "DM"
+    },
+    "pt": {
+      "name": "Dominica",
+      "short_name": "DM"
+    }
+  },
+  {
+    "en": {
+      "name": "Niger",
+      "short_name": "NE"
+    },
+    "es": {
+      "name": "Níger",
+      "short_name": "NE"
+    },
+    "pt": {
+      "name": "Níger",
+      "short_name": "NE"
+    }
+  },
+  {
+    "en": {
+      "name": "Kyrgyzstan",
+      "short_name": "KG"
+    },
+    "es": {
+      "name": "Kirguizistán",
+      "short_name": "KG"
+    },
+    "pt": {
+      "name": "Quirguistão",
+      "short_name": "KG"
+    }
+  },
+  {
+    "en": {
+      "name": "Trinidad and Tobago",
+      "short_name": "TT"
+    },
+    "es": {
+      "name": "Trinidad y Tobago",
+      "short_name": "TT"
+    },
+    "pt": {
+      "name": "Trinidade e Tobago",
+      "short_name": "TT"
+    }
+  },
+  {
+    "en": {
+      "name": "Togo",
+      "short_name": "TG"
+    },
+    "es": {
+      "name": "Togo",
+      "short_name": "TG"
+    },
+    "pt": {
+      "name": "Togo",
+      "short_name": "TG"
+    }
+  },
+  {
+    "en": {
+      "name": "Palestine",
+      "short_name": "PS"
+    },
+    "es": {
+      "name": "Palestina",
+      "short_name": "PS"
+    },
+    "pt": {
+      "name": "Palestina",
+      "short_name": "PS"
+    }
+  },
+  {
+    "en": {
+      "name": "Madagascar",
+      "short_name": "MG"
+    },
+    "es": {
+      "name": "Madagascar",
+      "short_name": "MG"
+    },
+    "pt": {
+      "name": "Madagáscar",
+      "short_name": "MG"
+    }
+  },
+  {
+    "en": {
+      "name": "Croatia",
+      "short_name": "HR"
+    },
+    "es": {
+      "name": "Croacia",
+      "short_name": "HR"
+    },
+    "pt": {
+      "name": "Croácia",
+      "short_name": "HR"
+    }
+  },
+  {
+    "en": {
+      "name": "Faroe Islands",
+      "short_name": "FO"
+    },
+    "es": {
+      "name": "Islas Faroe",
+      "short_name": "FO"
+    },
+    "pt": {
+      "name": "Ilhas Faroé",
+      "short_name": "FO"
+    }
+  },
+  {
+    "en": {
+      "name": "Haiti",
+      "short_name": "HT"
+    },
+    "es": {
+      "name": "Haití",
+      "short_name": "HT"
+    },
+    "pt": {
+      "name": "Haiti",
+      "short_name": "HT"
+    }
+  },
+  {
+    "en": {
+      "name": "Montserrat",
+      "short_name": "MS"
+    },
+    "es": {
+      "name": "Montserrat",
+      "short_name": "MS"
+    },
+    "pt": {
+      "name": "Montserrat",
+      "short_name": "MS"
+    }
+  },
+  {
+    "en": {
+      "name": "Cook Islands",
+      "short_name": "CK"
+    },
+    "es": {
+      "name": "Islas Cook",
+      "short_name": "CK"
+    },
+    "pt": {
+      "name": "Ilhas Cook",
+      "short_name": "CK"
+    }
+  },
+  {
+    "en": {
+      "name": "Timor-Leste",
+      "short_name": "TL"
+    },
+    "es": {
+      "name": "Timor Oriental",
+      "short_name": "TL"
+    },
+    "pt": {
+      "name": "Timor-Leste",
+      "short_name": "TL"
+    }
+  },
+  {
+    "en": {
+      "name": "Martinique",
+      "short_name": "MQ"
+    },
+    "es": {
+      "name": "Martinica",
+      "short_name": "MQ"
+    },
+    "pt": {
+      "name": "Martinica",
+      "short_name": "MQ"
+    }
+  },
+  {
+    "en": {
+      "name": "Cuba",
+      "short_name": "CU"
+    },
+    "es": {
+      "name": "Cuba",
+      "short_name": "CU"
+    },
+    "pt": {
+      "name": "Cuba",
+      "short_name": "CU"
+    }
+  },
+  {
+    "en": {
+      "name": "Taiwan",
+      "short_name": "TW"
+    },
+    "es": {
+      "name": "Taiwán",
+      "short_name": "TW"
+    },
+    "pt": {
+      "name": "Ilha Formosa",
+      "short_name": "TW"
+    }
+  },
+  {
+    "en": {
+      "name": "Eswatini",
+      "short_name": "SZ"
+    },
+    "es": {
+      "name": "Suazilandia",
+      "short_name": "SZ"
+    },
+    "pt": {
+      "name": "Suazilândia",
+      "short_name": "SZ"
+    }
+  },
+  {
+    "en": {
+      "name": "Ukraine",
+      "short_name": "UA"
+    },
+    "es": {
+      "name": "Ucrania",
+      "short_name": "UA"
+    },
+    "pt": {
+      "name": "Ucrânia",
+      "short_name": "UA"
+    }
+  },
+  {
+    "en": {
+      "name": "Bermuda",
+      "short_name": "BM"
+    },
+    "es": {
+      "name": "Bermudas",
+      "short_name": "BM"
+    },
+    "pt": {
+      "name": "Bermudas",
+      "short_name": "BM"
+    }
+  },
+  {
+    "en": {
+      "name": "South Korea",
+      "short_name": "KR"
+    },
+    "es": {
+      "name": "Corea del Sur",
+      "short_name": "KR"
+    },
+    "pt": {
+      "name": "Coreia do Sul",
+      "short_name": "KR"
+    }
+  },
+  {
+    "en": {
+      "name": "Peru",
+      "short_name": "PE"
+    },
+    "es": {
+      "name": "Perú",
+      "short_name": "PE"
+    },
+    "pt": {
+      "name": "Perú",
+      "short_name": "PE"
+    }
+  },
+  {
+    "en": {
+      "name": "Iraq",
+      "short_name": "IQ"
+    },
+    "es": {
+      "name": "Irak",
+      "short_name": "IQ"
+    },
+    "pt": {
+      "name": "Iraque",
+      "short_name": "IQ"
+    }
+  },
+  {
+    "en": {
+      "name": "Moldova",
+      "short_name": "MD"
+    },
+    "es": {
+      "name": "Moldavia",
+      "short_name": "MD"
+    },
+    "pt": {
+      "name": "Moldávia",
+      "short_name": "MD"
+    }
+  },
+  {
+    "en": {
+      "name": "San Marino",
+      "short_name": "SM"
+    },
+    "es": {
+      "name": "San Marino",
+      "short_name": "SM"
+    },
+    "pt": {
+      "name": "San Marino",
+      "short_name": "SM"
+    }
+  },
+  {
+    "en": {
+      "name": "Venezuela",
+      "short_name": "VE"
+    },
+    "es": {
+      "name": "Venezuela",
+      "short_name": "VE"
+    },
+    "pt": {
+      "name": "Venezuela",
+      "short_name": "VE"
+    }
+  },
+  {
+    "en": {
+      "name": "Guyana",
+      "short_name": "GY"
+    },
+    "es": {
+      "name": "Guyana",
+      "short_name": "GY"
+    },
+    "pt": {
+      "name": "Guiana",
+      "short_name": "GY"
+    }
+  },
+  {
+    "en": {
+      "name": "Cayman Islands",
+      "short_name": "KY"
+    },
+    "es": {
+      "name": "Islas Caimán",
+      "short_name": "KY"
+    },
+    "pt": {
+      "name": "Ilhas Caimão",
+      "short_name": "KY"
+    }
+  },
+  {
+    "en": {
+      "name": "Cambodia",
+      "short_name": "KH"
+    },
+    "es": {
+      "name": "Camboya",
+      "short_name": "KH"
+    },
+    "pt": {
+      "name": "Camboja",
+      "short_name": "KH"
+    }
+  },
+  {
+    "en": {
+      "name": "Cocos (Keeling) Islands",
+      "short_name": "CC"
+    },
+    "es": {
+      "name": "Islas Cocos o Islas Keeling",
+      "short_name": "CC"
+    },
+    "pt": {
+      "name": "Ilhas Cocos (Keeling)",
+      "short_name": "CC"
+    }
+  },
+  {
+    "en": {
+      "name": "Malta",
+      "short_name": "MT"
+    },
+    "es": {
+      "name": "Malta",
+      "short_name": "MT"
+    },
+    "pt": {
+      "name": "Malta",
+      "short_name": "MT"
+    }
+  },
+  {
+    "en": {
+      "name": "Sri Lanka",
+      "short_name": "LK"
+    },
+    "es": {
+      "name": "Sri Lanka",
+      "short_name": "LK"
+    },
+    "pt": {
+      "name": "Sri Lanka",
+      "short_name": "LK"
+    }
+  },
+  {
+    "en": {
+      "name": "Israel",
+      "short_name": "IL"
+    },
+    "es": {
+      "name": "Israel",
+      "short_name": "IL"
+    },
+    "pt": {
+      "name": "Israel",
+      "short_name": "IL"
+    }
+  },
+  {
+    "en": {
+      "name": "Sudan",
+      "short_name": "SD"
+    },
+    "es": {
+      "name": "Sudán",
+      "short_name": "SD"
+    },
+    "pt": {
+      "name": "Sudão",
+      "short_name": "SD"
+    }
+  },
+  {
+    "en": {
+      "name": "United States Virgin Islands",
+      "short_name": "VI"
+    },
+    "es": {
+      "name": "Islas Vírgenes de los Estados Unidos",
+      "short_name": "VI"
+    },
+    "pt": {
+      "name": "Ilhas Virgens dos Estados Unidos",
+      "short_name": "VI"
+    }
+  },
+  {
+    "en": {
+      "name": "Eritrea",
+      "short_name": "ER"
+    },
+    "es": {
+      "name": "Eritrea",
+      "short_name": "ER"
+    },
+    "pt": {
+      "name": "Eritreia",
+      "short_name": "ER"
+    }
+  },
+  {
+    "en": {
+      "name": "Mali",
+      "short_name": "ML"
+    },
+    "es": {
+      "name": "Mali",
+      "short_name": "ML"
+    },
+    "pt": {
+      "name": "Mali",
+      "short_name": "ML"
+    }
+  },
+  {
+    "en": {
+      "name": "Somalia",
+      "short_name": "SO"
+    },
+    "es": {
+      "name": "Somalia",
+      "short_name": "SO"
+    },
+    "pt": {
+      "name": "Somália",
+      "short_name": "SO"
+    }
+  },
+  {
+    "en": {
+      "name": "Norfolk Island",
+      "short_name": "NF"
+    },
+    "es": {
+      "name": "Isla de Norfolk",
+      "short_name": "NF"
+    },
+    "pt": {
+      "name": "Ilha Norfolk",
+      "short_name": "NF"
+    }
+  },
+  {
+    "en": {
+      "name": "Comoros",
+      "short_name": "KM"
+    },
+    "es": {
+      "name": "Comoras",
+      "short_name": "KM"
+    },
+    "pt": {
+      "name": "Comores",
+      "short_name": "KM"
+    }
+  },
+  {
+    "en": {
+      "name": "Nicaragua",
+      "short_name": "NI"
+    },
+    "es": {
+      "name": "Nicaragua",
+      "short_name": "NI"
+    },
+    "pt": {
+      "name": "Nicarágua",
+      "short_name": "NI"
+    }
+  },
+  {
+    "en": {
+      "name": "Russia",
+      "short_name": "RU"
+    },
+    "es": {
+      "name": "Rusia",
+      "short_name": "RU"
+    },
+    "pt": {
+      "name": "Rússia",
+      "short_name": "RU"
+    }
+  },
+  {
+    "en": {
+      "name": "Uganda",
+      "short_name": "UG"
+    },
+    "es": {
+      "name": "Uganda",
+      "short_name": "UG"
+    },
+    "pt": {
+      "name": "Uganda",
+      "short_name": "UG"
+    }
+  },
+  {
+    "en": {
+      "name": "Nauru",
+      "short_name": "NR"
+    },
+    "es": {
+      "name": "Nauru",
+      "short_name": "NR"
+    },
+    "pt": {
+      "name": "Nauru",
+      "short_name": "NR"
+    }
+  },
+  {
+    "en": {
+      "name": "Switzerland",
+      "short_name": "CH"
+    },
+    "es": {
+      "name": "Suiza",
+      "short_name": "CH"
+    },
+    "pt": {
+      "name": "Suíça",
+      "short_name": "CH"
+    }
+  },
+  {
+    "en": {
+      "name": "Portugal",
+      "short_name": "PT"
+    },
+    "es": {
+      "name": "Portugal",
+      "short_name": "PT"
+    },
+    "pt": {
+      "name": "Portugal",
+      "short_name": "PT"
+    }
+  },
+  {
+    "en": {
+      "name": "Tajikistan",
+      "short_name": "TJ"
+    },
+    "es": {
+      "name": "Tayikistán",
+      "short_name": "TJ"
+    },
+    "pt": {
+      "name": "Tajiquistão",
+      "short_name": "TJ"
+    }
+  },
+  {
+    "en": {
+      "name": "South Sudan",
+      "short_name": "SS"
+    },
+    "es": {
+      "name": "Sudán del Sur",
+      "short_name": "SS"
+    },
+    "pt": {
+      "name": "Sudão do Sul",
+      "short_name": "SS"
+    }
+  },
+  {
+    "en": {
+      "name": "Bouvet Island",
+      "short_name": "BV"
+    },
+    "es": {
+      "name": "Isla Bouvet",
+      "short_name": "BV"
+    },
+    "pt": {
+      "name": "Ilha Bouvet",
+      "short_name": "BV"
+    }
+  },
+  {
+    "en": {
+      "name": "Micronesia",
+      "short_name": "FM"
+    },
+    "es": {
+      "name": "Micronesia",
+      "short_name": "FM"
+    },
+    "pt": {
+      "name": "Micronésia",
+      "short_name": "FM"
+    }
+  },
+  {
+    "en": {
+      "name": "American Samoa",
+      "short_name": "AS"
+    },
+    "es": {
+      "name": "Samoa Americana",
+      "short_name": "AS"
+    },
+    "pt": {
+      "name": "Samoa Americana",
+      "short_name": "AS"
+    }
+  },
+  {
+    "en": {
+      "name": "Czechia",
+      "short_name": "CZ"
+    },
+    "es": {
+      "name": "Chequia",
+      "short_name": "CZ"
+    },
+    "pt": {
+      "name": "Chéquia",
+      "short_name": "CZ"
+    }
+  },
+  {
+    "en": {
+      "name": "Botswana",
+      "short_name": "BW"
+    },
+    "es": {
+      "name": "Botswana",
+      "short_name": "BW"
+    },
+    "pt": {
+      "name": "Botswana",
+      "short_name": "BW"
+    }
+  },
+  {
+    "en": {
+      "name": "Tunisia",
+      "short_name": "TN"
+    },
+    "es": {
+      "name": "Túnez",
+      "short_name": "TN"
+    },
+    "pt": {
+      "name": "Tunísia",
+      "short_name": "TN"
+    }
+  },
+  {
+    "en": {
+      "name": "Anguilla",
+      "short_name": "AI"
+    },
+    "es": {
+      "name": "Anguilla",
+      "short_name": "AI"
+    },
+    "pt": {
+      "name": "Anguilla",
+      "short_name": "AI"
+    }
+  },
+  {
+    "en": {
+      "name": "Guinea-Bissau",
+      "short_name": "GW"
+    },
+    "es": {
+      "name": "Guinea-Bisáu",
+      "short_name": "GW"
+    },
+    "pt": {
+      "name": "Guiné-Bissau",
+      "short_name": "GW"
+    }
+  },
+  {
+    "en": {
+      "name": "Slovakia",
+      "short_name": "SK"
+    },
+    "es": {
+      "name": "República Eslovaca",
+      "short_name": "SK"
+    },
+    "pt": {
+      "name": "Eslováquia",
+      "short_name": "SK"
+    }
+  },
+  {
+    "en": {
+      "name": "Marshall Islands",
+      "short_name": "MH"
+    },
+    "es": {
+      "name": "Islas Marshall",
+      "short_name": "MH"
+    },
+    "pt": {
+      "name": "Ilhas Marshall",
+      "short_name": "MH"
+    }
+  },
+  {
+    "en": {
+      "name": "Algeria",
+      "short_name": "DZ"
+    },
+    "es": {
+      "name": "Argelia",
+      "short_name": "DZ"
+    },
+    "pt": {
+      "name": "Argélia",
+      "short_name": "DZ"
+    }
+  },
+  {
+    "en": {
+      "name": "Jamaica",
+      "short_name": "JM"
+    },
+    "es": {
+      "name": "Jamaica",
+      "short_name": "JM"
+    },
+    "pt": {
+      "name": "Jamaica",
+      "short_name": "JM"
+    }
+  },
+  {
+    "en": {
+      "name": "Mozambique",
+      "short_name": "MZ"
+    },
+    "es": {
+      "name": "Mozambique",
+      "short_name": "MZ"
+    },
+    "pt": {
+      "name": "Moçambique",
+      "short_name": "MZ"
+    }
+  },
+  {
+    "en": {
+      "name": "Spain",
+      "short_name": "ES"
+    },
+    "es": {
+      "name": "España",
+      "short_name": "ES"
+    },
+    "pt": {
+      "name": "Espanha",
+      "short_name": "ES"
+    }
+  },
+  {
+    "en": {
+      "name": "Honduras",
+      "short_name": "HN"
+    },
+    "es": {
+      "name": "Honduras",
+      "short_name": "HN"
+    },
+    "pt": {
+      "name": "Honduras",
+      "short_name": "HN"
+    }
+  },
+  {
+    "en": {
+      "name": "Netherlands",
+      "short_name": "NL"
+    },
+    "es": {
+      "name": "Países Bajos",
+      "short_name": "NL"
+    },
+    "pt": {
+      "name": "Holanda",
+      "short_name": "NL"
+    }
+  },
+  {
+    "en": {
+      "name": "South Africa",
+      "short_name": "ZA"
+    },
+    "es": {
+      "name": "Sudáfrica",
+      "short_name": "ZA"
+    },
+    "pt": {
+      "name": "África do Sul",
+      "short_name": "ZA"
+    }
+  },
+  {
+    "en": {
+      "name": "Azerbaijan",
+      "short_name": "AZ"
+    },
+    "es": {
+      "name": "Azerbaiyán",
+      "short_name": "AZ"
+    },
+    "pt": {
+      "name": "Azerbeijão",
+      "short_name": "AZ"
+    }
+  },
+  {
+    "en": {
+      "name": "North Macedonia",
+      "short_name": "MK"
+    },
+    "es": {
+      "name": "Macedonia del Norte",
+      "short_name": "MK"
+    },
+    "pt": {
+      "name": "Macedónia do Norte",
+      "short_name": "MK"
+    }
+  },
+  {
+    "en": {
+      "name": "Gambia",
+      "short_name": "GM"
+    },
+    "es": {
+      "name": "Gambia",
+      "short_name": "GM"
+    },
+    "pt": {
+      "name": "Gâmbia",
+      "short_name": "GM"
+    }
+  },
+  {
+    "en": {
+      "name": "Liberia",
+      "short_name": "LR"
+    },
+    "es": {
+      "name": "Liberia",
+      "short_name": "LR"
+    },
+    "pt": {
+      "name": "Libéria",
+      "short_name": "LR"
+    }
+  },
+  {
+    "en": {
+      "name": "Luxembourg",
+      "short_name": "LU"
+    },
+    "es": {
+      "name": "Luxemburgo",
+      "short_name": "LU"
+    },
+    "pt": {
+      "name": "Luxemburgo",
+      "short_name": "LU"
+    }
+  },
+  {
+    "en": {
+      "name": "Cape Verde",
+      "short_name": "CV"
+    },
+    "es": {
+      "name": "Cabo Verde",
+      "short_name": "CV"
+    },
+    "pt": {
+      "name": "Cabo Verde",
+      "short_name": "CV"
+    }
+  },
+  {
+    "en": {
+      "name": "Bahamas",
+      "short_name": "BS"
+    },
+    "es": {
+      "name": "Bahamas",
+      "short_name": "BS"
+    },
+    "pt": {
+      "name": "Bahamas",
+      "short_name": "BS"
+    }
+  },
+  {
+    "en": {
+      "name": "Georgia",
+      "short_name": "GE"
+    },
+    "es": {
+      "name": "Georgia",
+      "short_name": "GE"
+    },
+    "pt": {
+      "name": "Geórgia",
+      "short_name": "GE"
+    }
+  },
+  {
+    "en": {
+      "name": "Kiribati",
+      "short_name": "KI"
+    },
+    "es": {
+      "name": "Kiribati",
+      "short_name": "KI"
+    },
+    "pt": {
+      "name": "Kiribati",
+      "short_name": "KI"
+    }
+  },
+  {
+    "en": {
+      "name": "Tanzania",
+      "short_name": "TZ"
+    },
+    "es": {
+      "name": "Tanzania",
+      "short_name": "TZ"
+    },
+    "pt": {
+      "name": "Tanzânia",
+      "short_name": "TZ"
+    }
+  },
+  {
+    "en": {
+      "name": "China",
+      "short_name": "CN"
+    },
+    "es": {
+      "name": "China",
+      "short_name": "CN"
+    },
+    "pt": {
+      "name": "China",
+      "short_name": "CN"
+    }
+  },
+  {
+    "en": {
+      "name": "Guatemala",
+      "short_name": "GT"
+    },
+    "es": {
+      "name": "Guatemala",
+      "short_name": "GT"
+    },
+    "pt": {
+      "name": "Guatemala",
+      "short_name": "GT"
+    }
+  },
+  {
+    "en": {
+      "name": "São Tomé and Príncipe",
+      "short_name": "ST"
+    },
+    "es": {
+      "name": "Santo Tomé y Príncipe",
+      "short_name": "ST"
+    },
+    "pt": {
+      "name": "São Tomé e Príncipe",
+      "short_name": "ST"
+    }
+  },
+  {
+    "en": {
+      "name": "Germany",
+      "short_name": "DE"
+    },
+    "es": {
+      "name": "Alemania",
+      "short_name": "DE"
+    },
+    "pt": {
+      "name": "Alemanha",
+      "short_name": "DE"
+    }
+  },
+  {
+    "en": {
+      "name": "Sierra Leone",
+      "short_name": "SL"
+    },
+    "es": {
+      "name": "Sierra Leone",
+      "short_name": "SL"
+    },
+    "pt": {
+      "name": "Serra Leoa",
+      "short_name": "SL"
+    }
+  },
+  {
+    "en": {
+      "name": "Chad",
+      "short_name": "TD"
+    },
+    "es": {
+      "name": "Chad",
+      "short_name": "TD"
+    },
+    "pt": {
+      "name": "Chade",
+      "short_name": "TD"
+    }
+  },
+  {
+    "en": {
+      "name": "United Kingdom",
+      "short_name": "GB"
+    },
+    "es": {
+      "name": "Reino Unido",
+      "short_name": "GB"
+    },
+    "pt": {
+      "name": "Reino Unido",
+      "short_name": "GB"
+    }
+  },
+  {
+    "en": {
+      "name": "Slovenia",
+      "short_name": "SI"
+    },
+    "es": {
+      "name": "Eslovenia",
+      "short_name": "SI"
+    },
+    "pt": {
+      "name": "Eslovénia",
+      "short_name": "SI"
+    }
+  },
+  {
+    "en": {
+      "name": "Thailand",
+      "short_name": "TH"
+    },
+    "es": {
+      "name": "Tailandia",
+      "short_name": "TH"
+    },
+    "pt": {
+      "name": "Tailândia",
+      "short_name": "TH"
+    }
+  },
+  {
+    "en": {
+      "name": "Indonesia",
+      "short_name": "ID"
+    },
+    "es": {
+      "name": "Indonesia",
+      "short_name": "ID"
+    },
+    "pt": {
+      "name": "Indonésia",
+      "short_name": "ID"
+    }
+  },
+  {
+    "en": {
+      "name": "Northern Mariana Islands",
+      "short_name": "MP"
+    },
+    "es": {
+      "name": "Islas Marianas del Norte",
+      "short_name": "MP"
+    },
+    "pt": {
+      "name": "Marianas Setentrionais",
+      "short_name": "MP"
+    }
+  },
+  {
+    "en": {
+      "name": "Guam",
+      "short_name": "GU"
+    },
+    "es": {
+      "name": "Guam",
+      "short_name": "GU"
+    },
+    "pt": {
+      "name": "Guam",
+      "short_name": "GU"
+    }
+  },
+  {
+    "en": {
+      "name": "Finland",
+      "short_name": "FI"
+    },
+    "es": {
+      "name": "Finlandia",
+      "short_name": "FI"
+    },
+    "pt": {
+      "name": "Finlândia",
+      "short_name": "FI"
+    }
+  },
+  {
+    "en": {
+      "name": "Mayotte",
+      "short_name": "YT"
+    },
+    "es": {
+      "name": "Mayotte",
+      "short_name": "YT"
+    },
+    "pt": {
+      "name": "Mayotte",
+      "short_name": "YT"
+    }
+  },
+  {
+    "en": {
+      "name": "Gibraltar",
+      "short_name": "GI"
+    },
+    "es": {
+      "name": "Gibraltar",
+      "short_name": "GI"
+    },
+    "pt": {
+      "name": "Gibraltar",
+      "short_name": "GI"
+    }
+  },
+  {
+    "en": {
+      "name": "Turkmenistan",
+      "short_name": "TM"
+    },
+    "es": {
+      "name": "Turkmenistán",
+      "short_name": "TM"
+    },
+    "pt": {
+      "name": "Turquemenistão",
+      "short_name": "TM"
+    }
+  },
+  {
+    "en": {
+      "name": "Kosovo",
+      "short_name": "XK"
+    },
+    "es": {
+      "name": "Kosovo",
+      "short_name": "XK"
+    },
+    "pt": {
+      "name": "Kosovo",
+      "short_name": "XK"
+    }
+  },
+  {
+    "en": {
+      "name": "Ivory Coast",
+      "short_name": "CI"
+    },
+    "es": {
+      "name": "Costa de Marfil",
+      "short_name": "CI"
+    },
+    "pt": {
+      "name": "Costa do Marfim",
+      "short_name": "CI"
+    }
+  },
+  {
+    "en": {
+      "name": "Morocco",
+      "short_name": "MA"
+    },
+    "es": {
+      "name": "Marruecos",
+      "short_name": "MA"
+    },
+    "pt": {
+      "name": "Marrocos",
+      "short_name": "MA"
+    }
+  },
+  {
+    "en": {
+      "name": "Dominican Republic",
+      "short_name": "DO"
+    },
+    "es": {
+      "name": "República Dominicana",
+      "short_name": "DO"
+    },
+    "pt": {
+      "name": "República Dominicana",
+      "short_name": "DO"
+    }
+  },
+  {
+    "en": {
+      "name": "Ghana",
+      "short_name": "GH"
+    },
+    "es": {
+      "name": "Ghana",
+      "short_name": "GH"
+    },
+    "pt": {
+      "name": "Gana",
+      "short_name": "GH"
+    }
+  },
+  {
+    "en": {
+      "name": "Vatican City",
+      "short_name": "VA"
+    },
+    "es": {
+      "name": "Ciudad del Vaticano",
+      "short_name": "VA"
+    },
+    "pt": {
+      "name": "Cidade do Vaticano",
+      "short_name": "VA"
+    }
+  },
+  {
+    "en": {
+      "name": "Jersey",
+      "short_name": "JE"
+    },
+    "es": {
+      "name": "Jersey",
+      "short_name": "JE"
+    },
+    "pt": {
+      "name": "Jersey",
+      "short_name": "JE"
+    }
+  },
+  {
+    "en": {
+      "name": "Turkey",
+      "short_name": "TR"
+    },
+    "es": {
+      "name": "Turquía",
+      "short_name": "TR"
+    },
+    "pt": {
+      "name": "Turquia",
+      "short_name": "TR"
+    }
+  },
+  {
+    "en": {
+      "name": "Tuvalu",
+      "short_name": "TV"
+    },
+    "es": {
+      "name": "Tuvalu",
+      "short_name": "TV"
+    },
+    "pt": {
+      "name": "Tuvalu",
+      "short_name": "TV"
+    }
+  },
+  {
+    "en": {
+      "name": "Iran",
+      "short_name": "IR"
+    },
+    "es": {
+      "name": "Iran",
+      "short_name": "IR"
+    },
+    "pt": {
+      "name": "Irão",
+      "short_name": "IR"
+    }
+  },
+  {
+    "en": {
+      "name": "Egypt",
+      "short_name": "EG"
+    },
+    "es": {
+      "name": "Egipto",
+      "short_name": "EG"
+    },
+    "pt": {
+      "name": "Egito",
+      "short_name": "EG"
+    }
+  },
+  {
+    "en": {
+      "name": "Denmark",
+      "short_name": "DK"
+    },
+    "es": {
+      "name": "Dinamarca",
+      "short_name": "DK"
+    },
+    "pt": {
+      "name": "Dinamarca",
+      "short_name": "DK"
+    }
+  },
+  {
+    "en": {
+      "name": "Kenya",
+      "short_name": "KE"
+    },
+    "es": {
+      "name": "Kenia",
+      "short_name": "KE"
+    },
+    "pt": {
+      "name": "Quénia",
+      "short_name": "KE"
+    }
+  },
+  {
+    "en": {
+      "name": "Bulgaria",
+      "short_name": "BG"
+    },
+    "es": {
+      "name": "Bulgaria",
+      "short_name": "BG"
+    },
+    "pt": {
+      "name": "Bulgária",
+      "short_name": "BG"
+    }
+  },
+  {
+    "en": {
+      "name": "Zimbabwe",
+      "short_name": "ZW"
+    },
+    "es": {
+      "name": "Zimbabue",
+      "short_name": "ZW"
+    },
+    "pt": {
+      "name": "Zimbabwe",
+      "short_name": "ZW"
+    }
+  },
+  {
+    "en": {
+      "name": "Angola",
+      "short_name": "AO"
+    },
+    "es": {
+      "name": "Angola",
+      "short_name": "AO"
+    },
+    "pt": {
+      "name": "Angola",
+      "short_name": "AO"
+    }
+  },
+  {
+    "en": {
+      "name": "Nigeria",
+      "short_name": "NG"
+    },
+    "es": {
+      "name": "Nigeria",
+      "short_name": "NG"
+    },
+    "pt": {
+      "name": "Nigéria",
+      "short_name": "NG"
+    }
+  },
+  {
+    "en": {
+      "name": "Poland",
+      "short_name": "PL"
+    },
+    "es": {
+      "name": "Polonia",
+      "short_name": "PL"
+    },
+    "pt": {
+      "name": "Polónia",
+      "short_name": "PL"
+    }
+  },
+  {
+    "en": {
+      "name": "Senegal",
+      "short_name": "SN"
+    },
+    "es": {
+      "name": "Senegal",
+      "short_name": "SN"
+    },
+    "pt": {
+      "name": "Senegal",
+      "short_name": "SN"
+    }
+  },
+  {
+    "en": {
+      "name": "Saint Helena, Ascension and Tristan da Cunha",
+      "short_name": "SH"
+    },
+    "es": {
+      "name": "Santa Elena, Ascensión y Tristán de Acuña",
+      "short_name": "SH"
+    },
+    "pt": {
+      "name": "Santa Helena, Ascensão e Tristão da Cunha",
+      "short_name": "SH"
+    }
+  },
+  {
+    "en": {
+      "name": "Lebanon",
+      "short_name": "LB"
+    },
+    "es": {
+      "name": "Líbano",
+      "short_name": "LB"
+    },
+    "pt": {
+      "name": "Líbano",
+      "short_name": "LB"
+    }
+  },
+  {
+    "en": {
+      "name": "Samoa",
+      "short_name": "WS"
+    },
+    "es": {
+      "name": "Samoa",
+      "short_name": "WS"
+    },
+    "pt": {
+      "name": "Samoa",
+      "short_name": "WS"
+    }
+  },
+  {
+    "en": {
+      "name": "Philippines",
+      "short_name": "PH"
+    },
+    "es": {
+      "name": "Filipinas",
+      "short_name": "PH"
+    },
+    "pt": {
+      "name": "Filipinas",
+      "short_name": "PH"
+    }
+  },
+  {
+    "en": {
+      "name": "Guernsey",
+      "short_name": "GG"
+    },
+    "es": {
+      "name": "Guernsey",
+      "short_name": "GG"
+    },
+    "pt": {
+      "name": "Guernsey",
+      "short_name": "GG"
+    }
+  },
+  {
+    "en": {
+      "name": "El Salvador",
+      "short_name": "SV"
+    },
+    "es": {
+      "name": "El Salvador",
+      "short_name": "SV"
+    },
+    "pt": {
+      "name": "El Salvador",
+      "short_name": "SV"
+    }
+  },
+  {
+    "en": {
+      "name": "Kuwait",
+      "short_name": "KW"
+    },
+    "es": {
+      "name": "Kuwait",
+      "short_name": "KW"
+    },
+    "pt": {
+      "name": "Kuwait",
+      "short_name": "KW"
+    }
+  },
+  {
+    "en": {
+      "name": "Tonga",
+      "short_name": "TO"
+    },
+    "es": {
+      "name": "Tonga",
+      "short_name": "TO"
+    },
+    "pt": {
+      "name": "Tonga",
+      "short_name": "TO"
+    }
+  },
+  {
+    "en": {
+      "name": "Oman",
+      "short_name": "OM"
+    },
+    "es": {
+      "name": "Omán",
+      "short_name": "OM"
+    },
+    "pt": {
+      "name": "Omã",
+      "short_name": "OM"
+    }
+  },
+  {
+    "en": {
+      "name": "Afghanistan",
+      "short_name": "AF"
+    },
+    "es": {
+      "name": "Afganistán",
+      "short_name": "AF"
+    },
+    "pt": {
+      "name": "Afeganistão",
+      "short_name": "AF"
+    }
+  },
+  {
+    "en": {
+      "name": "Saint Kitts and Nevis",
+      "short_name": "KN"
+    },
+    "es": {
+      "name": "San Cristóbal y Nieves",
+      "short_name": "KN"
+    },
+    "pt": {
+      "name": "São Cristóvão e Nevis",
+      "short_name": "KN"
+    }
+  },
+  {
+    "en": {
+      "name": "Central African Republic",
+      "short_name": "CF"
+    },
+    "es": {
+      "name": "República Centroafricana",
+      "short_name": "CF"
+    },
+    "pt": {
+      "name": "República Centro-Africana",
+      "short_name": "CF"
+    }
+  },
+  {
+    "en": {
+      "name": "Serbia",
+      "short_name": "RS"
+    },
+    "es": {
+      "name": "Serbia",
+      "short_name": "RS"
+    },
+    "pt": {
+      "name": "Sérvia",
+      "short_name": "RS"
+    }
+  },
+  {
+    "en": {
+      "name": "Armenia",
+      "short_name": "AM"
+    },
+    "es": {
+      "name": "Armenia",
+      "short_name": "AM"
+    },
+    "pt": {
+      "name": "Arménia",
+      "short_name": "AM"
+    }
+  },
+  {
+    "en": {
+      "name": "Bangladesh",
+      "short_name": "BD"
+    },
+    "es": {
+      "name": "Bangladesh",
+      "short_name": "BD"
+    },
+    "pt": {
+      "name": "Bangladesh",
+      "short_name": "BD"
+    }
+  },
+  {
+    "en": {
+      "name": "Laos",
+      "short_name": "LA"
+    },
+    "es": {
+      "name": "Laos",
+      "short_name": "LA"
+    },
+    "pt": {
+      "name": "Laos",
+      "short_name": "LA"
+    }
+  },
+  {
+    "en": {
+      "name": "Chile",
+      "short_name": "CL"
+    },
+    "es": {
+      "name": "Chile",
+      "short_name": "CL"
+    },
+    "pt": {
+      "name": "Chile",
+      "short_name": "CL"
+    }
+  },
+  {
+    "en": {
+      "name": "French Polynesia",
+      "short_name": "PF"
+    },
+    "es": {
+      "name": "Polinesia Francesa",
+      "short_name": "PF"
+    },
+    "pt": {
+      "name": "Polinésia Francesa",
+      "short_name": "PF"
+    }
+  },
+  {
+    "en": {
+      "name": "Panama",
+      "short_name": "PA"
+    },
+    "es": {
+      "name": "Panamá",
+      "short_name": "PA"
+    },
+    "pt": {
+      "name": "Panamá",
+      "short_name": "PA"
+    }
+  },
+  {
+    "en": {
+      "name": "United States",
+      "short_name": "US"
+    },
+    "es": {
+      "name": "Estados Unidos",
+      "short_name": "US"
+    },
+    "pt": {
+      "name": "Estados Unidos",
+      "short_name": "US"
+    }
+  },
+  {
+    "en": {
+      "name": "Nepal",
+      "short_name": "NP"
+    },
+    "es": {
+      "name": "Nepal",
+      "short_name": "NP"
+    },
+    "pt": {
+      "name": "Nepal",
+      "short_name": "NP"
+    }
+  },
+  {
+    "en": {
+      "name": "Myanmar",
+      "short_name": "MM"
+    },
+    "es": {
+      "name": "Myanmar",
+      "short_name": "MM"
+    },
+    "pt": {
+      "name": "Myanmar",
+      "short_name": "MM"
+    }
+  },
+  {
+    "en": {
+      "name": "Falkland Islands",
+      "short_name": "FK"
+    },
+    "es": {
+      "name": "Islas Malvinas",
+      "short_name": "FK"
+    },
+    "pt": {
+      "name": "Ilhas Malvinas",
+      "short_name": "FK"
+    }
+  },
+  {
+    "en": {
+      "name": "Hungary",
+      "short_name": "HU"
+    },
+    "es": {
+      "name": "Hungría",
+      "short_name": "HU"
+    },
+    "pt": {
+      "name": "Hungria",
+      "short_name": "HU"
+    }
+  },
+  {
+    "en": {
+      "name": "Palau",
+      "short_name": "PW"
+    },
+    "es": {
+      "name": "Palau",
+      "short_name": "PW"
+    },
+    "pt": {
+      "name": "Palau",
+      "short_name": "PW"
+    }
+  },
+  {
+    "en": {
+      "name": "Equatorial Guinea",
+      "short_name": "GQ"
+    },
+    "es": {
+      "name": "Guinea Ecuatorial",
+      "short_name": "GQ"
+    },
+    "pt": {
+      "name": "Guiné Equatorial",
+      "short_name": "GQ"
+    }
+  },
+  {
+    "en": {
+      "name": "Guinea",
+      "short_name": "GN"
+    },
+    "es": {
+      "name": "Guinea",
+      "short_name": "GN"
+    },
+    "pt": {
+      "name": "Guiné",
+      "short_name": "GN"
+    }
+  },
+  {
+    "en": {
+      "name": "United Arab Emirates",
+      "short_name": "AE"
+    },
+    "es": {
+      "name": "Emiratos Árabes Unidos",
+      "short_name": "AE"
+    },
+    "pt": {
+      "name": "Emirados Árabes Unidos",
+      "short_name": "AE"
+    }
+  },
+  {
+    "en": {
+      "name": "Turks and Caicos Islands",
+      "short_name": "TC"
+    },
+    "es": {
+      "name": "Islas Turks y Caicos",
+      "short_name": "TC"
+    },
+    "pt": {
+      "name": "Ilhas Turks e Caicos",
+      "short_name": "TC"
+    }
+  },
+  {
+    "en": {
+      "name": "British Virgin Islands",
+      "short_name": "VG"
+    },
+    "es": {
+      "name": "Islas Vírgenes del Reino Unido",
+      "short_name": "VG"
+    },
+    "pt": {
+      "name": "Ilhas Virgens",
+      "short_name": "VG"
+    }
+  },
+  {
+    "en": {
+      "name": "Liechtenstein",
+      "short_name": "LI"
+    },
+    "es": {
+      "name": "Liechtenstein",
+      "short_name": "LI"
+    },
+    "pt": {
+      "name": "Liechtenstein",
+      "short_name": "LI"
+    }
+  },
+  {
+    "en": {
+      "name": "Bosnia and Herzegovina",
+      "short_name": "BA"
+    },
+    "es": {
+      "name": "Bosnia y Herzegovina",
+      "short_name": "BA"
+    },
+    "pt": {
+      "name": "Bósnia e Herzegovina",
+      "short_name": "BA"
+    }
+  },
+  {
+    "en": {
+      "name": "Malawi",
+      "short_name": "MW"
+    },
+    "es": {
+      "name": "Malawi",
+      "short_name": "MW"
+    },
+    "pt": {
+      "name": "Malawi",
+      "short_name": "MW"
+    }
+  },
+  {
+    "en": {
+      "name": "Bhutan",
+      "short_name": "BT"
+    },
+    "es": {
+      "name": "Bután",
+      "short_name": "BT"
+    },
+    "pt": {
+      "name": "Butão",
+      "short_name": "BT"
+    }
+  },
+  {
+    "en": {
+      "name": "Cameroon",
+      "short_name": "CM"
+    },
+    "es": {
+      "name": "Camerún",
+      "short_name": "CM"
+    },
+    "pt": {
+      "name": "Camarões",
+      "short_name": "CM"
+    }
+  },
+  {
+    "en": {
+      "name": "Andorra",
+      "short_name": "AD"
+    },
+    "es": {
+      "name": "Andorra",
+      "short_name": "AD"
+    },
+    "pt": {
+      "name": "Andorra",
+      "short_name": "AD"
+    }
+  },
+  {
+    "en": {
+      "name": "Guadeloupe",
+      "short_name": "GP"
+    },
+    "es": {
+      "name": "Guadalupe",
+      "short_name": "GP"
+    },
+    "pt": {
+      "name": "Guadalupe",
+      "short_name": "GP"
+    }
+  },
+  {
+    "en": {
+      "name": "Republic of the Congo",
+      "short_name": "CG"
+    },
+    "es": {
+      "name": "Congo",
+      "short_name": "CG"
+    },
+    "pt": {
+      "name": "Congo",
+      "short_name": "CG"
+    }
+  },
+  {
+    "en": {
+      "name": "Réunion",
+      "short_name": "RE"
+    },
+    "es": {
+      "name": "Reunión",
+      "short_name": "RE"
+    },
+    "pt": {
+      "name": "Reunião",
+      "short_name": "RE"
+    }
+  },
+  {
+    "en": {
+      "name": "Burkina Faso",
+      "short_name": "BF"
+    },
+    "es": {
+      "name": "Burkina Faso",
+      "short_name": "BF"
+    },
+    "pt": {
+      "name": "Burkina Faso",
+      "short_name": "BF"
+    }
+  },
+  {
+    "en": {
+      "name": "Jordan",
+      "short_name": "JO"
+    },
+    "es": {
+      "name": "Jordania",
+      "short_name": "JO"
+    },
+    "pt": {
+      "name": "Jordânia",
+      "short_name": "JO"
+    }
+  },
+  {
+    "en": {
+      "name": "DR Congo",
+      "short_name": "CD"
+    },
+    "es": {
+      "name": "Congo (Rep. Dem.)",
+      "short_name": "CD"
+    },
+    "pt": {
+      "name": "República Democrática do Congo",
+      "short_name": "CD"
+    }
+  },
+  {
+    "en": {
+      "name": "Tokelau",
+      "short_name": "TK"
+    },
+    "es": {
+      "name": "Islas Tokelau",
+      "short_name": "TK"
+    },
+    "pt": {
+      "name": "Tokelau",
+      "short_name": "TK"
+    }
+  },
+  {
+    "en": {
+      "name": "Vietnam",
+      "short_name": "VN"
+    },
+    "es": {
+      "name": "Vietnam",
+      "short_name": "VN"
+    },
+    "pt": {
+      "name": "Vietname",
+      "short_name": "VN"
+    }
+  },
+  {
+    "en": {
+      "name": "Sint Maarten",
+      "short_name": "SX"
+    },
+    "es": {
+      "name": "Sint Maarten",
+      "short_name": "SX"
+    },
+    "pt": {
+      "name": "São Martinho",
+      "short_name": "SX"
+    }
+  },
+  {
+    "en": {
+      "name": "Belgium",
+      "short_name": "BE"
+    },
+    "es": {
+      "name": "Bélgica",
+      "short_name": "BE"
+    },
+    "pt": {
+      "name": "Bélgica",
+      "short_name": "BE"
+    }
+  },
+  {
+    "en": {
+      "name": "United States Minor Outlying Islands",
+      "short_name": "UM"
+    },
+    "es": {
+      "name": "Islas Ultramarinas Menores de Estados Unidos",
+      "short_name": "UM"
+    },
+    "pt": {
+      "name": "Ilhas Menores Distantes dos Estados Unidos",
+      "short_name": "UM"
+    }
+  },
+  {
+    "en": {
+      "name": "Brazil",
+      "short_name": "BR"
+    },
+    "es": {
+      "name": "Brasil",
+      "short_name": "BR"
+    },
+    "pt": {
+      "name": "Brasil",
+      "short_name": "BR"
+    }
+  },
+  {
+    "en": {
+      "name": "Belize",
+      "short_name": "BZ"
+    },
+    "es": {
+      "name": "Belice",
+      "short_name": "BZ"
+    },
+    "pt": {
+      "name": "Belize",
+      "short_name": "BZ"
+    }
+  },
+  {
+    "en": {
+      "name": "Antigua and Barbuda",
+      "short_name": "AG"
+    },
+    "es": {
+      "name": "Antigua y Barbuda",
+      "short_name": "AG"
+    },
+    "pt": {
+      "name": "Antígua e Barbuda",
+      "short_name": "AG"
+    }
+  },
+  {
+    "en": {
+      "name": "Paraguay",
+      "short_name": "PY"
+    },
+    "es": {
+      "name": "Paraguay",
+      "short_name": "PY"
+    },
+    "pt": {
+      "name": "Paraguai",
+      "short_name": "PY"
+    }
+  },
+  {
+    "en": {
+      "name": "Benin",
+      "short_name": "BJ"
+    },
+    "es": {
+      "name": "Benín",
+      "short_name": "BJ"
+    },
+    "pt": {
+      "name": "Benin",
+      "short_name": "BJ"
+    }
+  },
+  {
+    "en": {
+      "name": "Brunei",
+      "short_name": "BN"
+    },
+    "es": {
+      "name": "Brunei",
+      "short_name": "BN"
+    },
+    "pt": {
+      "name": "Brunei",
+      "short_name": "BN"
+    }
+  },
+  {
+    "en": {
+      "name": "Bolivia",
+      "short_name": "BO"
+    },
+    "es": {
+      "name": "Bolivia",
+      "short_name": "BO"
+    },
+    "pt": {
+      "name": "Bolívia",
+      "short_name": "BO"
+    }
+  },
+  {
+    "en": {
+      "name": "Djibouti",
+      "short_name": "DJ"
+    },
+    "es": {
+      "name": "Djibouti",
+      "short_name": "DJ"
+    },
+    "pt": {
+      "name": "Djibouti",
+      "short_name": "DJ"
+    }
+  },
+  {
+    "en": {
+      "name": "French Guiana",
+      "short_name": "GF"
+    },
+    "es": {
+      "name": "Guayana Francesa",
+      "short_name": "GF"
+    },
+    "pt": {
+      "name": "Guiana Francesa",
+      "short_name": "GF"
+    }
+  },
+  {
+    "en": {
+      "name": "Canada",
+      "short_name": "CA"
+    },
+    "es": {
+      "name": "Canadá",
+      "short_name": "CA"
+    },
+    "pt": {
+      "name": "Canadá",
+      "short_name": "CA"
+    }
+  },
+  {
+    "en": {
+      "name": "Saint Pierre and Miquelon",
+      "short_name": "PM"
+    },
+    "es": {
+      "name": "San Pedro y Miquelón",
+      "short_name": "PM"
+    },
+    "pt": {
+      "name": "Saint-Pierre e Miquelon",
+      "short_name": "PM"
+    }
+  },
+  {
+    "en": {
+      "name": "Japan",
+      "short_name": "JP"
+    },
+    "es": {
+      "name": "Japón",
+      "short_name": "JP"
+    },
+    "pt": {
+      "name": "Japão",
+      "short_name": "JP"
+    }
+  },
+  {
+    "en": {
+      "name": "Rwanda",
+      "short_name": "RW"
+    },
+    "es": {
+      "name": "Ruanda",
+      "short_name": "RW"
+    },
+    "pt": {
+      "name": "Ruanda",
+      "short_name": "RW"
+    }
+  },
+  {
+    "en": {
+      "name": "Saint Vincent and the Grenadines",
+      "short_name": "VC"
+    },
+    "es": {
+      "name": "San Vicente y Granadinas",
+      "short_name": "VC"
+    },
+    "pt": {
+      "name": "São Vincente e Granadinas",
+      "short_name": "VC"
+    }
+  },
+  {
+    "en": {
+      "name": "Iceland",
+      "short_name": "IS"
+    },
+    "es": {
+      "name": "Islandia",
+      "short_name": "IS"
+    },
+    "pt": {
+      "name": "Islândia",
+      "short_name": "IS"
+    }
+  },
+  {
+    "en": {
+      "name": "Belarus",
+      "short_name": "BY"
+    },
+    "es": {
+      "name": "Bielorrusia",
+      "short_name": "BY"
+    },
+    "pt": {
+      "name": "Bielorússia",
+      "short_name": "BY"
+    }
+  },
+  {
+    "en": {
+      "name": "Hong Kong",
+      "short_name": "HK"
+    },
+    "es": {
+      "name": "Hong Kong",
+      "short_name": "HK"
+    },
+    "pt": {
+      "name": "Hong Kong",
+      "short_name": "HK"
+    }
+  },
+  {
+    "en": {
+      "name": "Lesotho",
+      "short_name": "LS"
+    },
+    "es": {
+      "name": "Lesotho",
+      "short_name": "LS"
+    },
+    "pt": {
+      "name": "Lesoto",
+      "short_name": "LS"
+    }
+  },
+  {
+    "en": {
+      "name": "Fiji",
+      "short_name": "FJ"
+    },
+    "es": {
+      "name": "Fiyi",
+      "short_name": "FJ"
+    },
+    "pt": {
+      "name": "Fiji",
+      "short_name": "FJ"
+    }
+  },
+  {
+    "en": {
+      "name": "Austria",
+      "short_name": "AT"
+    },
+    "es": {
+      "name": "Austria",
+      "short_name": "AT"
+    },
+    "pt": {
+      "name": "Áustria",
+      "short_name": "AT"
+    }
+  },
+  {
+    "en": {
+      "name": "Colombia",
+      "short_name": "CO"
+    },
+    "es": {
+      "name": "Colombia",
+      "short_name": "CO"
+    },
+    "pt": {
+      "name": "Colômbia",
+      "short_name": "CO"
+    }
+  },
+  {
+    "en": {
+      "name": "Gabon",
+      "short_name": "GA"
+    },
+    "es": {
+      "name": "Gabón",
+      "short_name": "GA"
+    },
+    "pt": {
+      "name": "Gabão",
+      "short_name": "GA"
+    }
+  },
+  {
+    "en": {
+      "name": "Saudi Arabia",
+      "short_name": "SA"
+    },
+    "es": {
+      "name": "Arabia Saudí",
+      "short_name": "SA"
+    },
+    "pt": {
+      "name": "Arábia Saudita",
+      "short_name": "SA"
+    }
+  },
+  {
+    "en": {
+      "name": "South Georgia",
+      "short_name": "GS"
+    },
+    "es": {
+      "name": "Islas Georgias del Sur y Sandwich del Sur",
+      "short_name": "GS"
+    },
+    "pt": {
+      "name": "Ilhas Geórgia do Sul e Sandwich do Sul",
+      "short_name": "GS"
+    }
+  },
+  {
+    "en": {
+      "name": "Ethiopia",
+      "short_name": "ET"
+    },
+    "es": {
+      "name": "Etiopía",
+      "short_name": "ET"
+    },
+    "pt": {
+      "name": "Etiópia",
+      "short_name": "ET"
+    }
+  },
+  {
+    "en": {
+      "name": "Caribbean Netherlands",
+      "short_name": "BQ"
+    },
+    "es": {
+      "name": "Caribe Neerlandés",
+      "short_name": "BQ"
+    },
+    "pt": {
+      "name": "Países Baixos Caribenhos",
+      "short_name": "BQ"
+    }
+  },
+  {
+    "en": {
+      "name": "Monaco",
+      "short_name": "MC"
+    },
+    "es": {
+      "name": "Mónaco",
+      "short_name": "MC"
+    },
+    "pt": {
+      "name": "Mónaco",
+      "short_name": "MC"
+    }
+  },
+  {
+    "en": {
+      "name": "North Korea",
+      "short_name": "KP"
+    },
+    "es": {
+      "name": "Corea del Norte",
+      "short_name": "KP"
+    },
+    "pt": {
+      "name": "Coreia do Norte",
+      "short_name": "KP"
+    }
+  },
+  {
+    "en": {
+      "name": "Italy",
+      "short_name": "IT"
+    },
+    "es": {
+      "name": "Italia",
+      "short_name": "IT"
+    },
+    "pt": {
+      "name": "Itália",
+      "short_name": "IT"
+    }
+  },
+  {
+    "en": {
+      "name": "Namibia",
+      "short_name": "NA"
+    },
+    "es": {
+      "name": "Namibia",
+      "short_name": "NA"
+    },
+    "pt": {
+      "name": "Namíbia",
+      "short_name": "NA"
+    }
+  },
+  {
+    "en": {
+      "name": "Mongolia",
+      "short_name": "MN"
+    },
+    "es": {
+      "name": "Mongolia",
+      "short_name": "MN"
+    },
+    "pt": {
+      "name": "Mongólia",
+      "short_name": "MN"
+    }
+  },
+  {
+    "en": {
+      "name": "Solomon Islands",
+      "short_name": "SB"
+    },
+    "es": {
+      "name": "Islas Salomón",
+      "short_name": "SB"
+    },
+    "pt": {
+      "name": "Ilhas Salomão",
+      "short_name": "SB"
+    }
+  },
+  {
+    "en": {
+      "name": "Yemen",
+      "short_name": "YE"
+    },
+    "es": {
+      "name": "Yemen",
+      "short_name": "YE"
+    },
+    "pt": {
+      "name": "Iémen",
+      "short_name": "YE"
+    }
+  },
+  {
+    "en": {
+      "name": "Romania",
+      "short_name": "RO"
+    },
+    "es": {
+      "name": "Rumania",
+      "short_name": "RO"
+    },
+    "pt": {
+      "name": "Roménia",
+      "short_name": "RO"
+    }
+  },
+  {
+    "en": {
+      "name": "Svalbard and Jan Mayen",
+      "short_name": "SJ"
+    },
+    "es": {
+      "name": "Islas Svalbard y Jan Mayen",
+      "short_name": "SJ"
+    },
+    "pt": {
+      "name": "Ilhas Svalbard e Jan Mayen",
+      "short_name": "SJ"
+    }
+  },
+  {
+    "en": {
+      "name": "France",
+      "short_name": "FR"
+    },
+    "es": {
+      "name": "Francia",
+      "short_name": "FR"
+    },
+    "pt": {
+      "name": "França",
+      "short_name": "FR"
+    }
+  }
+]

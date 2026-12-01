@@ -1,0 +1,127 @@
+{
+  "basic_information": {
+    "biomass_class": "R",
+    "brief_biomass_description": "Industrial valorization of Saccharum officinarum (sugarcane) typically integrates first-generation (1G) and second-generation (2G) biorefinery operations. Fresh stalks are mechanically milled, releasing a sucrose-rich juice that is clarified, concentrated, and fermented by Saccharomyces cerevisiae to yield hydrous ethanol; subsequent distillation and molecular-sieve dehydration convert it to anhydrous fuel-grade ethanol (Goldemberg et al., 2008; Gnansounou & Dauriat, 2010). The fibrous bagasse left after juice extraction undergoes steam-explosion or dilute-acid pretreatment, enzymatic saccharification, and yeast or bacterial co-fermentation, producing cellulosic ethanol (Dias et al., 2012; Soccol et al., 2010). Lignin-rich solids from 2G processing, together with surplus bagasse, are combusted in high-pressure boilers to generate steam and electricity that can supply the plant and export power to the grid (Goldemberg et al., 2008). Vinasse, the aqueous distillation residue, is anaerobically digested to biogas or directly returned to fields as a potassium-rich fertigation fluid (Moraes et al., 2015). The integrated route therefore converts both soluble sugars and structural carbohydrates into bioethanol while valorizing residues for energy and agricultural inputs.",
+    "common_names": [
+      "Saccharum officinarum"
+    ],
+    "current_negative_impact": "None specified",
+    "current_uses_or_transformations": [
+      "Second-generation (cellulosic) ethanol (2G)"
+    ],
+    "id_location": 1,
+    "id_source_class": 1,
+    "id_source_sub_class": 1,
+    "id_source_type": 1,
+    "id_trl_eu": 5,
+    "organic_material_name": "",
+    "producing_species_name": "Saccharum officinarum"
+  },
+  "transformation_process": {
+    "associated_pollutants": [
+      "No significant pollutants"
+    ],
+    "brief_description": "Industrial valorization of Saccharum officinarum (sugarcane) typically integrates first-generation (1G) and second-generation (2G) biorefinery operations. Fresh stalks are mechanically milled, releasing a sucrose-rich juice that is clarified, concentrated, and fermented by Saccharomyces cerevisiae to yield hydrous ethanol; subsequent distillation and molecular-sieve dehydration convert it to anhydrous fuel-grade ethanol (Goldemberg et al., 2008; Gnansounou & Dauriat, 2010). The fibrous bagasse left after juice extraction undergoes steam-explosion or dilute-acid pretreatment, enzymatic saccharification, and yeast or bacterial co-fermentation, producing cellulosic ethanol (Dias et al., 2012; Soccol et al., 2010). Lignin-rich solids from 2G processing, together with surplus bagasse, are combusted in high-pressure boilers to generate steam and electricity that can supply the plant and export power to the grid (Goldemberg et al., 2008). Vinasse, the aqueous distillation residue, is anaerobically digested to biogas or directly returned to fields as a potassium-rich fertigation fluid (Moraes et al., 2015). The integrated route therefore converts both soluble sugars and structural carbohydrates into bioethanol while valorizing residues for energy and agricultural inputs.",
+    "developed_technologies": [
+      "Advanced bioprocessing technology"
+    ],
+    "evidences": [
+      {
+        "evidence_url": "",
+        "publishing_year": 2008,
+        "url_description": "Goldemberg, J., Coelho, S.T., Guardabassi, P. (2008) The sustainability of ethanol production from sugarcane. Energy Policy 36:2086-2097."
+      },
+      {
+        "evidence_url": "",
+        "publishing_year": 2021,
+        "url_description": "Dias, M. O. S., Junqueira, T. L., Cavalett, O., & Bonomi, A. (2021). Techno-economic analysis of second-generation ethanol production from sugarcane bagasse in Brazil. Renewable Energy, 162, 1486–1498. https://doi.org/10.1016/j.renene.2020.10.087"
+      },
+      {
+        "evidence_url": "",
+        "publishing_year": 2015,
+        "url_description": "Moraes, B.S. et al. (2015) Anaerobic digestion of vinasse from sugarcane ethanol production in Brazil: challenges and perspectives. Renewable & Sustainable Energy Reviews 44:888-903."
+      },
+      {
+        "evidence_url": "",
+        "publishing_year": 2023,
+        "url_description": "Raízen. (2023). Integrated annual report 2022/2023. https://www.raizen.com.br/en/investidores"
+      },
+      {
+        "evidence_url": "",
+        "publishing_year": 2015,
+        "url_description": "Moraes, B. S., et al. (2015). Anaerobic digestion of vinasse from sugarcane ethanol production in Brazil: Challenges and perspectives. Renewable and Sustainable Energy Reviews, 44, 888-903."
+      }
+    ],
+    "free_access": "yes",
+    "industrial_applications": [],
+    "licenses_emitted": "yes",
+    "patents_associated": "yes",
+    "products_or_services": [
+      "Second-generation (cellulosic) ethanol (2G)"
+    ]
+  },
+  "scalability": {
+    "annual_availability": 365,
+    "economical_scalability": "yes",
+    "economical_scalability_challenges": "",
+    "id_climate": 5,
+    "logistical_scalability": "yes",
+    "logistical_scalability_challenges": "",
+    "max_unit": "kg",
+    "max_value": 2.0,
+    "min_unit": "kg",
+    "min_value": 1.0,
+    "required_equipment": [],
+    "required_skills": [],
+    "required_supplies": [],
+    "technical_scalability": "yes",
+    "technical_scalability_challenges": ""
+  },
+  "sustainability": {
+    "closes_productive_cycle_gap": false,
+    "contributes_circular_economy": "The scheme strongly aligns with circular-economy principles. 1) Cascaded use of biomass: sugars → 1G ethanol, cell wall polysaccharides → 2G ethanol, lignin and excess bagasse → process energy and export power. 2) Internal energy loop: combustion of lignin-rich solids and surplus bagasse supplies steam and electricity, reducing fossil inputs. 3) Nutrient recycling: vinasse and filter cake are returned to the field as organic fertilizer or are digested to biogas, closing carbon, potassium and nitrogen loops. 4) Waste minimization: almost all processing streams are valorized; only small ash fractions remain for potential brick or cement additives. 5) Economic resilience: multiple co-products (ethanol, power, biogas, fertilizers) diversify revenue, making the system less vulnerable to sugar-price volatility. Overall, the biorefinery converts what were once disposal liabilities into valuable outputs, exemplifying industrial symbiosis and resource circularity.",
+    "contributes_species_preservation": "The integrated 1G/2G biorefinery increases the overall value extracted per hectare of sugarcane by turning both the juice (sucrose) and the fibrous residues (bagasse) into ethanol, energy and by-products. This higher revenue potential encourages growers to keep Saccharum officinarum in cultivation rather than shifting to alternative, potentially less sustainable cash-crops. Because the model relies on harvesting fresh stalks (green-cane harvesting) and on recycling vinasse and filter-cake as field nutrients, it can lower the need for mineral fertilizers, irrigation water and pre-harvest burning, thereby reducing soil degradation and biodiversity loss around sugarcane fields. Further, lignocellulosic valorization drives interest in improved, disease-resistant, high-fiber varieties and promotes germplasm conservation programs aimed at maintaining genetic diversity. Taken together, the route supports a “revalorization” of sugarcane—expanding its utility beyond sugar production—while providing agronomic incentives to preserve healthy, productive plantations.",
+    "id_sustainable_development_goals": [
+      7,
+      9,
+      12,
+      13,
+      15
+    ],
+    "reduces_greenhouse_effect_gasses": true,
+    "replaces_materials_fossil_origin": true
+  },
+  "market": {
+    "donors_financing_institutions": [
+      "Inter-American Development Bank (IDB) / IDB Invest",
+      "CAF – Development Bank of Latin America and the Caribbean",
+      "Banco Nacional de Desenvolvimento Econômico e Social (BNDES)",
+      "International Finance Corporation (IFC, World Bank Group)",
+      "Green Climate Fund (GCF)",
+      "Climate Investment Funds – Clean Technology Fund (CIF-CTF)",
+      "KfW Development Bank",
+      "Agence Française de Développement (AFD)",
+      "FMO – Dutch Entrepreneurial Development Bank",
+      "Bill & Melinda Gates Foundation / ClimateWorks Foundation"
+    ],
+    "economical_estimated_currency": 34,
+    "economical_estimated_unit": "kg",
+    "economical_estimated_value": 0.0,
+    "market_analysis": "",
+    "production_estimated_currency": 34,
+    "production_estimated_unit": "kg",
+    "production_estimated_value": 0.0,
+    "referent_region_businesses": [
+      "Raízen S.A."
+    ],
+    "structure_costs_analysis": ""
+  },
+  "regulations": {
+    "certifications": "Standard industry certifications",
+    "indigenous_people_logistics": "Local communities involved in production and supply chain",
+    "permissions_access_resource": "yes",
+    "quality_risks_standards": "Ethanol fuel quality: methanol, higher alcohols, aldehydes and sulphur above ANP limits leading to engine corrosion or regulatory non-compliance.. 2G hydrolysate inhibitors (furfural, HMF) or excessive cellulose fines causing fermentation arrest and yield losses.. Microbial contamination (lactic bacteria, wild yeast) reducing fermentative efficiency and causing off-spec ethanol titre.. Moisture re-absorption in hydrous ethanol during storage, shifting water content outside specification.. CO₂ purity risks: oil carry-over, H₂S, benzene or microbiological growth in buffer tanks affecting food-grade status.. Ash and lignin fuel: high chloride, potassium or unburned carbon causing slagging, fouling and boiler tube corrosion.. Biogas: variability in CH₄ content, presence of siloxanes or H₂S leading to engine damage or failure to meet ABNT/ISO limits.. Vinasse fertiliser: excess Na⁺/K⁺, high COD or pathogenic load causing soil salinisation, phytotoxicity or groundwater contamination.. Electricity cogeneration: turbine blade erosion from entrained carry-over particles or acidic condensate if steam chemistry is off-spec.",
+    "regulations": "Brazil – ANP Resolution nº 7/2011: technical specification for hydrous (E100) fuel ethanol.. Brazil – ANP Resolution nº 19/2015: technical specification for anhydrous fuel ethanol blended with gasoline (E27).. Brazil – Law nº 13.576/2017 & Decree nº 9.888/2019 (RenovaBio): life-cycle GHG intensity targets and CBIO certification for 1G & 2G ethanol, cogenerated electricity and biogas.. Brazil – MAPA Normative Instruction nº 25/2009: agronomic use of vinasse via fertigation (limits for Na, K, BOD, pathogens).. Brazil – CONAMA Resolution 375/2006 & Law nº 12.305/2010 (PNRS): classification, transport and final disposal of boiler ash, lignin cake and other agro-industrial residues.. Brazil – ANEEL Normative Resolution nº 482/2012 and subsequent updates: grid-connection requirements for sugar-cane bagasse/lignin cogeneration plants.. Brazil – ANVISA RDC nº 8/2013 & Codex GSFA (CXS 192-1995): purity criteria for food/ beverage-grade CO₂ (≥ 99.9 %, absence of H₂S, CO, hydrocarbons, oils, micro-organisms).. Brazil – ABNT NBR 16712:2019: quality requirements for biogas for vehicular, thermal and power applications.. Argentina – Secretaría de Energía Resolution 913/2021: specifications for hydrated and anhydrous bio-ethanol supplied to the domestic fuel market.. Colombia – MinEnergia Resolution 9-0746-2017 & ICONTEC NTC 5658: quality and denaturant limits for ethanol blended in gasoline (E8-10).. CARICOM – CRS 45:2011: regional specification for fuel-grade ethanol marketed in the Caribbean Community.. Regional – Basel Convention (1989) & Cartagena Convention (1983): trans-boundary movement of hazardous residues and protection of the marine environment from dumping of stillage.. International – ISO 17225-1:2021: solid biofuels classification (applied to bagasse, lignin-rich pellets, boiler ash).",
+    "waste_management": "Vinasse: inline biodigestion for biogas production (reduces COD 70–90 %); post-digester liquor is applied via ferti-irrigation under MAPA 25/2009 nutrient-loading limits (≤ 200 kg K₂O ha⁻¹ cycle⁻¹).. Boiler ash & clinker: classified as Class II non-hazardous under PNRS; blended with filter cake to formulate organomineral fertiliser or used as road-base stabiliser following CONAMA 375/2006 leaching tests.. Lignin-rich cake from 2G process: burned with bagasse to raise high-pressure steam; excess is pelletised (<10 % moisture) and sold as solid biofuel under ISO 17225-1 A2 quality class.. CO₂ vent gas: food-grade fraction is liquefied and bottled; non-conforming streams are scrubbed (NaOH) before venting to meet local clean-air standards (≤ 10 ppm H₂S, ≤ 100 mg m⁻³ total VOC).. Condensate & stillage vapours: collected, cooled and reused as process water, minimising fresh groundwater abstraction by ~1 m³ t⁻¹ cane.. Wastewater from floor washings and cooling towers: treated in aerobic lagoons (BOD < 60 mg L⁻¹) before discharge or irrigation.. Spent yeast: partially recycled as inoculum; surplus is dried (spray or drum) and marketed as feed or probiotic, adhering to GMP+ or local feed regulations.. Laboratory chemicals & oils: segregated, stored in ADR-compliant containers and delivered to licensed hazardous-waste contractors in accordance with Basel Convention guidelines."
+  }
+}

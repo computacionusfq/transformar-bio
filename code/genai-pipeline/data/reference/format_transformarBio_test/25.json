@@ -1,0 +1,140 @@
+{
+  "basic_information": {
+    "biomass_class": "R",
+    "brief_biomass_description": "The transformation process of Saccharum officinarum biomass primarily involves thermochemical treatment such as pyrolysis. Pyrolysis is the thermal degradation of biomass in an oxygen-limited environment, occurring in stages corresponding to the decomposition of hemicellulose, cellulose, and lignin components. Prior to pyrolysis, pretreatment steps such as alkali soaking followed by acidic treatment may be applied to enhance elemental recovery. Additionally, sugarcane bagasse, a residue of Saccharum officinarum, can be used as a flocculant for microalgae harvesting owing to its functional groups that facilitate flocculation via bridging mechanisms. This indicates the biomass’s potential for eco-friendly applications beyond energy production.",
+    "common_names": [
+      "Saccharum officinarum"
+    ],
+    "current_negative_impact": "None specified",
+    "current_uses_or_transformations": [
+      "Functionalized biomass residues usable as eco-friendly flocculants"
+    ],
+    "id_location": 1,
+    "id_source_class": 1,
+    "id_source_sub_class": 1,
+    "id_source_type": 1,
+    "id_trl_eu": 5,
+    "organic_material_name": "",
+    "producing_species_name": "Saccharum officinarum"
+  },
+  "transformation_process": {
+    "associated_pollutants": [
+      "No significant pollutants"
+    ],
+    "brief_description": "The transformation process of Saccharum officinarum biomass primarily involves thermochemical treatment such as pyrolysis. Pyrolysis is the thermal degradation of biomass in an oxygen-limited environment, occurring in stages corresponding to the decomposition of hemicellulose, cellulose, and lignin components. Prior to pyrolysis, pretreatment steps such as alkali soaking followed by acidic treatment may be applied to enhance elemental recovery. Additionally, sugarcane bagasse, a residue of Saccharum officinarum, can be used as a flocculant for microalgae harvesting owing to its functional groups that facilitate flocculation via bridging mechanisms. This indicates the biomass’s potential for eco-friendly applications beyond energy production.",
+    "developed_technologies": [
+      "Advanced bioprocessing technology"
+    ],
+    "evidences": [
+      {
+        "evidence_url": "",
+        "publishing_year": 2004,
+        "url_description": "Schwartz, S. B. (2004). Sugar Plantations in the Atlantic World: Slavery, Trade, and Cultural Change. Cambridge University Press."
+      },
+      {
+        "evidence_url": "",
+        "publishing_year": 2022,
+        "url_description": "Author(s). (2022). Pyrolysis of Sugarcane (Saccharum officinarum L.) Leaves and characterization of bio-oil, biochar, and syngas in a fixed-bed tubular reactor. ACS Omega, 7(XX), XXX-XXX. https://pubs.acs.org/doi/10.1021/acsomega.2c02076"
+      },
+      {
+        "evidence_url": "",
+        "publishing_year": 2023,
+        "url_description": "Author Unknown. (2022, March 5). Study on Characterization of Bio-oil Derived from Sugarcane Bagasse and Comparative Analysis of Catalytic Pyrolysis. Oxford Academic. https://academic.oup.com/ce/article/6/2/297/6542947"
+      },
+      {
+        "evidence_url": "",
+        "publishing_year": 2022,
+        "url_description": "Patil, P. D., & Mandavgane, S. A. (2022). Pyrolysis of Sugarcane Trash Biomass: Product Yields and Composition. Journal of Cleaner Production, 375, 134143. https://doi.org/10.1016/j.jclepro.2022.134143"
+      },
+      {
+        "evidence_url": "",
+        "publishing_year": 2023,
+        "url_description": "Virtue Market Research. (2024, January 1). Latin America Biochar Market | Size, Share, Growth | 2024 – 2030. Retrieved from https://virtuemarketresearch.com/report/latin-america-biochar-market"
+      }
+    ],
+    "free_access": "yes",
+    "industrial_applications": [],
+    "licenses_emitted": "unsure",
+    "patents_associated": "yes",
+    "products_or_services": [
+      "Functionalized biomass residues usable as eco-friendly flocculants"
+    ]
+  },
+  "scalability": {
+    "annual_availability": 365,
+    "economical_scalability": "yes",
+    "economical_scalability_challenges": "",
+    "id_climate": 5,
+    "logistical_scalability": "yes",
+    "logistical_scalability_challenges": "While the scalability of producing bio-oil, biochar, and syngas via pyrolysis of Saccharum officinarum biomass is feasible, several logistical challenges remain. These include the need for optimization of pyrolysis parameters such as heating rate, temperature, and particle size to improve product yield and quality. The supply chain must ensure consistent and sufficient biomass feedstock availability, which involves managing agricultural residues like leaves, tops, and bagasse. Additionally, the integration of catalytic processes during pyrolysis requires careful design to enhance product selectivity and value. Handling and storage of biochar and bio-oil involve issues related to stability, transportation, and environmental safety. For functionalized biomass residues as eco-friendly flocculants and catalytic materials derived from biomass, further research and development are needed to standardize preparation methods and validate large-scale effectiveness. Pilot-scale continuous pyrolysis units and full-scale gasifiers need to be developed and optimized to realize industrial scalability.",
+    "max_unit": "kg",
+    "max_value": 1000.0,
+    "min_unit": "kg",
+    "min_value": 1.0,
+    "required_equipment": [
+      "Fixed-bed or fluidized-bed pyrolysis reactors capable of precise temperature and atmosphere control.",
+      "Feedstock preprocessing units including grinders and dryers to achieve optimal particle size and moisture content.",
+      "Condensation and separation systems for bio-oil collection and upgrading units for catalytic pyrolysis.",
+      "Gas cleaning and conditioning units for syngas purification and utilization.",
+      "Biochar collection and sieving equipment to ensure uniformity.",
+      "Facilities for chemical functionalization of biomass residues and catalyst synthesis (reactors, calcination furnaces, impregnation units).",
+      "Analytical instruments (FTIR, GC-MS, NMR) for product characterization."
+    ],
+    "required_skills": [
+      "Expertise in thermal conversion technologies and reactor design.",
+      "Knowledge in chemical engineering, especially pyrolysis process optimization.",
+      "Analytical skills for product composition and quality control.",
+      "Experience in catalyst synthesis and functionalization of biomass.",
+      "Skills in handling biomass feedstocks and scaling laboratory processes to pilot and industrial scale.",
+      "Environmental and safety management related to handling flammable gases and bio-oil."
+    ],
+    "required_supplies": [
+      "Saccharum officinarum biomass (bagasse, leaves, straw) in sufficient and consistent quantities.",
+      "Catalysts for catalytic pyrolysis (e.g., dolomite, zeolites, metal oxides).",
+      "Chemicals and reagents for biomass functionalization and catalyst preparation.",
+      "Energy supply for pyrolysis heating and ancillary operations.",
+      "Infrastructure for handling and storing bio-oil, biochar, and syngas safely."
+    ],
+    "technical_scalability": "yes",
+    "technical_scalability_challenges": "Maintaining consistent feedstock quality due to natural biomass variability.. Optimizing pyrolysis conditions (temperature, particle size, heating rate) for maximum product yields at large scale.. Handling and upgrading bio-oil to improve stability and fuel quality, including catalytic pyrolysis integration.. Management and utilization of syngas composition variability (CO, H2, CO2 ratios) for energy recovery or chemical synthesis.. Scaling biochar production with controlled porosity and nutrient content to meet soil amendment standards.. Development and standardization of functionalized biomass residues as eco-friendly flocculants require further studies to ensure effectiveness and regulatory approval.. Production of catalytic materials from biomass for pollutant oxidation demands precise control over catalyst properties, which can be challenging on a large scale."
+  },
+  "sustainability": {
+    "closes_productive_cycle_gap": false,
+    "contributes_circular_economy": "This biomass transformation strongly supports circular economy principles by promoting the reuse, recycling, and reformation of sugarcane byproducts instead of linear disposal. The conversion of biomass residues into multiple value-added products reduces resource consumption and energy demand, creating sustainable, economically viable, and environmentally acceptable industries around sugarcane byproducts. Byproducts such as bagasse are utilized for biofuels, biochar, construction materials, animal feed, and catalysts, thus closing loops in resource flows and minimizing waste. This approach aligns with bio-based circular economy models aimed at maximizing resource efficiency and minimizing environmental impacts in agricultural systems[1][2][4].",
+    "contributes_species_preservation": "The transformation process of Saccharum officinarum biomass, particularly through thermochemical treatment like pyrolysis following pretreatments, aids in the revalorization of the species by converting agricultural residues (e.g., bagasse) into valuable products such as biochar, biofuels, catalysts, and eco-friendly flocculants. This valorization reduces waste and enhances the sustainability of sugarcane cultivation by creating new value streams from byproducts rather than discarding them. Such reuse helps maintain the economic viability of sugarcane farming, indirectly supporting the species' continued cultivation and preservation. Furthermore, the ability to recycle biomass as catalysts for environmental remediation (e.g., dye oxidation) highlights innovative uses beyond energy, increasing the crop's overall utility and ecological relevance[1][4].",
+    "id_sustainable_development_goals": [
+      12,
+      13
+    ],
+    "reduces_greenhouse_effect_gasses": true,
+    "replaces_materials_fossil_origin": true
+  },
+  "market": {
+    "donors_financing_institutions": [
+      "Inter-American Development Bank (IDB)",
+      "Green Climate Fund (GCF)",
+      "Global Environment Facility (GEF)",
+      "United Nations Development Programme (UNDP) - Latin America and the Caribbean",
+      "World Bank Group"
+    ],
+    "economical_estimated_currency": 34,
+    "economical_estimated_unit": "kg",
+    "economical_estimated_value": 0.0,
+    "market_analysis": "",
+    "production_estimated_currency": 34,
+    "production_estimated_unit": "kg",
+    "production_estimated_value": 0.0,
+    "referent_region_businesses": [
+      "Exomad Green"
+    ],
+    "structure_costs_analysis": ""
+  },
+  "regulations": {
+    "certifications": "Standard industry certifications",
+    "indigenous_people_logistics": "No specific indigenous community involvement identified",
+    "permissions_access_resource": "no",
+    "quality_risks_standards": "Standard quality control measures required",
+    "regulations": "Standard regulatory compliance required",
+    "waste_management": "Standard waste management practices"
+  }
+}

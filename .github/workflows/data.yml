@@ -1,0 +1,37 @@
+# Verifies the anonymized database backup in data/ on a clean PostgreSQL 14:
+# checksums, clean restoration, row counts, a complete data dictionary and no
+# e-mail addresses outside example.invalid. Same script anyone can run locally.
+name: Data
+
+on:
+  push:
+    branches: [main]
+    paths: ['data/**', '.github/workflows/data.yml']
+  pull_request:
+    paths: ['data/**', '.github/workflows/data.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:14
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      PGHOST: localhost
+      PGUSER: postgres
+      PGPASSWORD: postgres
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify data/
+        run: bash data/verify.sh

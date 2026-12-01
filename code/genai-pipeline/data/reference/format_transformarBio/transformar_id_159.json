@@ -1,0 +1,189 @@
+{
+  "basic_information": {
+    "biomass_class": "R",
+    "brief_biomass_description": "Miracle Fruit, native to West Africa and grown worldwide, contains miraculin that makes sour foods taste sweet. The fruit shows potential in medicine, gastronomy, and industry while promoting biodiversity. Its diverse applications support circular economy practices and resource efficiency.Each berry contains 1 seed from which the oil is extracted.",
+    "common_names": [
+      "Miracle Fruit Berry",
+      "Miracle Frruit",
+      "Miraculin"
+    ],
+    "current_negative_impact": "None.",
+    "current_uses_or_transformations": [
+      "Miracle Fruit Berry Seed Oil",
+      "Lyophilized Berries",
+      "Tablets",
+      "Shampoo",
+      "Conditioner"
+    ],
+    "id_location": 187,
+    "id_source_class": 1,
+    "id_source_sub_class": 92,
+    "id_source_type": 1,
+    "id_trl_eu": 5,
+    "organic_material_name": "miracle fruit berry seed",
+    "producing_species_name": "Synsepalum Dulcificum"
+  },
+  "market": {
+    "economical_estimated_currency": 34,
+    "economical_estimated_unit": "mL",
+    "economical_estimated_value": 1,
+    "market_analysis": "MFSO occupies a niche position in the specialty oils market, with primary applications in cosmetics (40-50%), food (20-30%), and pharmaceuticals (15-20%). Current market prices range from $200-600/kg depending on volume and quality. The market shows strong growth potential (8-12% annually) driven by increasing demand for natural and sustainable ingredients, particularly in luxury cosmetics and functional foods. However, growth is constrained by limited supply, high production costs, and complex processing requirements. The market structure features few major producers with high entry barriers, suggesting opportunities for early movers who can establish reliable production and quality standards.",
+    "production_estimated_currency": 34,
+    "production_estimated_value": 250,
+    "referent_region_businesses": [
+      "Miracle Fruit Oil"
+    ],
+    "structure_costs_analysis": "Direct Production Costs (per kg of oil)\n\nRaw Material Costs\n\nMiracle fruit seeds: $80-120/kg of seeds\nCO2 consumption (including losses): $15-25/kg oil\nOther consumables: $10-15/kg oil\nEstimated seed-to-oil ratio: 8-12% yield\n\n\nProcessing Costs\n\nEnergy consumption: $30-40/kg oil\nLabor: $40-60/kg oil\nEquipment maintenance: $20-30/kg oil\nQuality control: $15-25/kg oil\n\n\n\nFixed Costs (Annual)\n\nCapital Investment\n\nEquipment depreciation: $50,000-100,000\nFacility costs: $30,000-50,000\nLaboratory equipment: $20,000-30,000\nSafety systems: $10,000-20,000\n\n\nOperational Overhead\n\nInsurance: $15,000-25,000\nCertifications: $10,000-20,000\nAdministrative costs: $20,000-30,000\nTraining: $5,000-10,000\n\n\n\nCost Variables\n\nScale Factors\n\nProduction volume\nFacility utilization rate\nBatch size optimization\nProcessing efficiency\nEquipment capacity\nLabor efficiency\n\n\nMarket Factors\n\nRaw material availability\nSeasonal variations\nEnergy costs\nLabor rates\nRegulatory requirements\nMarket demand\n\n\n\nTotal Cost Estimation\n\nSmall Scale Production (<100kg/year)\n\nProduction cost: $200-250/kg oil\nOverhead allocation: $80-100/kg oil\nTotal cost: $280-350/kg oil\n\n\nMedium Scale Production (100-500kg/year)\n\nProduction cost: $150-200/kg oil\nOverhead allocation: $50-70/kg oil\nTotal cost: $200-270/kg oil\n\n\nLarge Scale Production (>500kg/year)\n\nProduction cost: $120-150/kg oil\nOverhead allocation: $30-50/kg oil\nTotal cost: $150-200/kg oil\n\n\nDu, L., Shen, Y., Zhang, X., Prinyawiwatkul, W., & Xu, Z. (2014). Antioxidant-rich phytochemicals in miracle berry (Synsepalum dulcificum) and antioxidant activity of its extracts. Food chemistry, 153, 279-284.\n\nThis paper discusses the chemical composition of miracle fruit\nIncludes information about seed components\nMethods of extraction discussed\n\n\nGutiérrez, L. F., Ratti, C., & Belkacemi, K. (2008). Effects of drying method on the extraction yields and quality of oils from Quebec sea buckthorn (Hippophae rhamnoides L.) seeds and pulp. Food Chemistry, 106(3), 896-904.\n\nThough not specifically about miracle fruit, this paper provides comparable data on supercritical CO2 extraction\nIncludes cost analysis for similar botanical extraction\nTechnical parameters for supercritical extraction"
+  },
+  "regulations": {
+    "certifications": "Organic Certification",
+    "indigenous_people_logistics": "Local and indigenous communities are essential to miracle fruit production, combining traditional knowledge of cultivation, harvesting, and seed handling with modern processing methods. They primarily handle seed collection, plant cultivation, harvesting, and initial processing, while maintaining quality standards and storage practices. This involvement provides economic benefits through employment and local enterprise development, while preserving cultural heritage. However, these communities face challenges like limited resources, technical knowledge gaps, and market access difficulties. Success in MFSO production depends on supporting communities through training, financial access, market connections, and certification assistance. Integrating traditional expertise with modern extraction techniques requires fair trade practices and proper benefit-sharing to ensure community empowerment and sustainable development.",
+    "quality_risks_standards": "The production of miracle fruit (Synsepalum dulcificum) seed oil via supercritical fluid extraction faces several quality risks throughout its production chain. These include processing risks such as temperature and pressure control issues, CO2 purity, and exposure time; raw material risks involving seed quality, moisture content, and preparation; and storage risks like oxidation, contamination, and packaging integrity. These risks can be mitigated through strict process controls, high-purity CO2 usage, proper seed quality specifications, appropriate storage conditions, validated extraction parameters, and regular quality testing.",
+    "regulations": "The United States regulates access to biological and genetic resources. While not ratifying the Nagoya Protocol (international agreement for fair genetic resource sharing), U.S. researchers must follow regulations in their research countries. The Access and Benefit-sharing Clearing-House facilitates information exchange and connects users with providers. Regulations include review processes to protect endangered species, stakeholder consultation, and compliance with funding agency policies. Researchers must note that resource access doesn't grant automatic use of associated knowledge. They need to negotiate terms with stakeholders, obtain prior informed consent, and get approval from indigenous communities for traditional knowledge use. These measures ensure ethical resource use while protecting stakeholder rights and conservation efforts.",
+    "waste_management": "Sustainable management of miracle fruit seed waste after supercritical CO2 extraction offers multiple valorization opportunities that support circular economy principles. The spent seed material can be transformed into valuable agricultural inputs such as organic fertilizers, soil amendments, or biochar, improving soil health and reducing waste. Industrial applications include the recovery of remaining bioactive compounds, proteins, and fibers for use in various sectors. The waste can also be converted into bioenergy through biogas generation or biomass fuel production, contributing to renewable energy goals. These approaches not only minimize environmental impact through reduced waste disposal but also create additional revenue streams through value-added products. This comprehensive waste management strategy supports sustainable development by closing resource loops, reducing environmental impact, creating economic opportunities, and promoting resource efficiency in the production chain."
+  },
+  "scalability": {
+    "annual_availability": 487,
+    "economical_scalability": "yes",
+    "economical_scalability_challenges": "Scaling MFSO production requires substantial capital investment in specialized equipment and facilities, with high ongoing operational costs for CO2, energy, and maintenance. The limited market size and premium pricing affect revenue potential, while regulatory compliance and certification requirements add significant expenses. Raw material costs are volatile due to limited supply and seasonal availability. The long payback period and market uncertainties create financial risks, compounded by the need for working capital and risk management measures. Success requires careful balance of production capacity, market demand, and operational efficiency while maintaining quality standards.",
+    "id_climate": 5,
+    "logistical_scalability": "yes",
+    "logistical_scalability_challenges": "Scaling up Miracle Fruit Seed Oil (MFSO) production faces significant logistical hurdles, primarily centered around raw material sourcing due to limited geographical availability and seasonal harvesting constraints. The long cultivation period (3-4 years) for new plants and limited commercial plantations create supply chain bottlenecks. Fresh fruit processing requires precise timing and proper storage conditions to prevent quality degradation. Production planning must navigate equipment availability, maintenance schedules, and resource allocation, while maintaining strict temperature control throughout the process. Quality control demands extensive laboratory testing and certification procedures. Distribution challenges include specialized packaging, temperature-controlled transportation, and compliance with varying international regulations. These challenges are compounded by the need to coordinate multiple stakeholders, manage inventory effectively, and optimize costs while maintaining product quality from seed to final distribution.",
+    "max_unit": "oz",
+    "max_value": 32,
+    "min_unit": "mL",
+    "min_value": 50,
+    "required_equipment": [
+      "High-pressure extraction vessel (200-350 bar rated)",
+      "CO2 storage tank",
+      "CO2 pump (high-pressure capable)",
+      "heat exchanger",
+      "flow meters",
+      "separator vessels",
+      "pressure reduction valves",
+      "temperature control systems",
+      "oil collection vessels",
+      "CO2 recycling system",
+      "filter systems",
+      "temperature sensors",
+      "pressure gauges",
+      "flow controllers",
+      "data logging system",
+      "stainless steel mesh filters",
+      "safety relief valves",
+      "emergency shutdown system",
+      "CO2 monitoring equipment"
+    ],
+    "required_skills": [
+      "Understanding of pressure systems",
+      "heat transfer principles",
+      "fluid dynamics knowledge",
+      "mass transfer operations",
+      "process control expertise",
+      "equipment operation proficiency",
+      "laboratory analytical methods",
+      "calibration techniques",
+      "high-pressure system safety",
+      "CO2 handling and monitoring",
+      "emergency response procedures",
+      "GMP understanding",
+      "HACCP principles",
+      "safety regulations compliance",
+      "environmental regulations knowledge",
+      "documentation management",
+      "batch processing",
+      "process optimization",
+      "equipment troubleshooting",
+      "preventive maintenance",
+      "quality assurance",
+      "production scheduling",
+      "record keeping",
+      "data analysis",
+      "technical writing",
+      "team coordination",
+      "clear communication",
+      "critical thinking",
+      "root cause analysis",
+      "decision making",
+      "risk management",
+      "chemical engineering degree or equivalent",
+      "process technology certification",
+      "safety certifications",
+      "GMP training",
+      "HACCP certification",
+      "equipment-specific training"
+    ],
+    "required_supplies": [
+      "Food-grade CO2 (99.9% purity)",
+      "dried miracle fruit seeds",
+      "stainless steel mesh filters",
+      "filter papers (0.22-0.45 μm)",
+      "glass fiber filters",
+      "amber glass collection vessels",
+      "Teflon seals and gaskets",
+      "food-grade cleaning solvents",
+      "sanitizing agents",
+      "lint-free wipes",
+      "safety goggles",
+      "heat-resistant gloves",
+      "chemical-resistant gloves",
+      "lab coats",
+      "steel-toed safety shoes",
+      "moisture meter",
+      "pH meters",
+      "temperature probes",
+      "sample vials",
+      "calibration standards",
+      "logbooks",
+      "airtight storage containers",
+      "spare O-rings",
+      "food-grade lubricants",
+      "maintenance tools",
+      "documentation materials"
+    ],
+    "technical_scalability": "yes",
+    "technical_scalability_challenges": "Scaling up supercritical CO2 extraction of miracle fruit seed oil faces several technical challenges. Primary concerns include pressure vessel limitations and non-linear cost increases at larger scales, alongside heat transfer issues that affect extraction efficiency. Flow dynamics become more complex in larger vessels, leading to potential channeling and uneven extraction. Process control challenges emerge in maintaining uniform conditions, managing pressure drops, and ensuring consistent separation efficiency. Operational complexities increase with material handling, longer cycle times, and maintenance requirements. The economic impact is significant, with high capital costs for pressure-rated equipment and increased operating expenses for CO2 recycling and energy consumption. These challenges often necessitate choosing between multiple smaller vessels versus single large vessels, implementing advanced control systems, and optimizing energy recovery methods."
+  },
+  "sustainability": {
+    "closes_productive_cycle_gap": true,
+    "contributes_circular_economy": "The supercritical CO2 extraction of miracle fruit seed oil strongly contributes to circular economy principles through multiple pathways. The process itself is inherently circular, with CO2 being recycled and reused. The technology enables complete utilization of the miracle fruit: the pulp for food products, seeds for oil extraction, and spent materials for agricultural inputs or bioenergy. The clean extraction technology minimizes waste and environmental impact, while enabling recovery of multiple valuable compounds. The process creates opportunities for cross-industry integration, from food to cosmetics to pharmaceuticals, maximizing resource value. Additionally, the technology promotes sustainable practices through energy efficiency and waste reduction, contributing to a more circular agricultural and processing system.",
+    "contributes_species_preservation": "Supercritical CO2 extraction of miracle fruit seed oil can positively contribute to species conservation and revalorization in several ways. The process creates high-value products from seeds, providing economic incentives for cultivation and preservation. This commercial viability encourages planned cultivation, reducing pressure on wild populations. The sustainable nature of CO2 extraction (solvent-free, environmentally friendly) aligns with conservation goals. However, success depends on implementing proper management strategies to prevent over-exploitation, maintain genetic diversity, and ensure benefits reach local communities involved in cultivation. The technology can support species preservation by making miracle fruit cultivation more economically viable while promoting sustainable practices.",
+    "id_sustainable_development_goals": [
+      12,
+      3
+    ],
+    "reduces_greenhouse_effect_gasses": true,
+    "replaces_materials_fossil_origin": true
+  },
+  "transformation_process": {
+    "associated_pollutants": [
+      "No"
+    ],
+    "brief_description": "Synsepalum dulcificum has gained interest in the cosmeceutical industry for its potential applications in skincare and cosmeceutical products. Miracle Fruit Seed Oil, rich in palmitic acid, exhibits excellent hair conditioning properties preventing breakage and damage. A non-toxic, environmenal supercritical extraction process is used.",
+    "developed_technologies": [
+      "Supercritical CO2 Extraction Process of Seed Oil"
+    ],
+    "evidences": [
+      {
+        "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5774910/",
+        "publishing_year": 2017,
+        "url_description": "Paper \"Effect of Miracle Fruit (Synsepalum dulcificum) Seed Oil (MFSO®) on the Measurable Improvement of Hair Breakage in Women with Damaged Hair\" published in the Journal of Clinical and Aesthetic Dermatology shows the effectiveness in hair improvement (Del Campo et al. 2017) and cite that supercritial extraction method proposed by Del Valle & De la Fuente (2006) was used."
+      },
+      {
+        "evidence_url": "https://www.tandfonline.com/doi/abs/10.1080/10408390500526514",
+        "publishing_year": 2006,
+        "url_description": "Paper \"Supercritical CO2 Extraction of Oilseeds: Review of Kinetic and Equilibrium Models\" describes Mass transfer models on supercritical carbon dioxide (SC-CO 2 ) extraction of vegetable oils that may facilitate the scale-up of laboratory data for industrial design purposes."
+      }
+    ],
+    "free_access": "yes",
+    "industrial_applications": [
+      "Cosmeceuticals",
+      "skincare products"
+    ],
+    "licenses_emitted": "idk",
+    "patents_associated": "yes",
+    "products_or_services": [
+      "Miracle Fruit Seed Oil"
+    ]
+  }
+}

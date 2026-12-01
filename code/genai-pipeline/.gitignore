@@ -1,0 +1,87 @@
+# Environment variables and secrets
+.env
+.env.local
+.env.production
+.env.development
+Secrets.py
+
+# Logs
+/logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Data files (default ignore csv/json at root)
+*.csv
+*.json
+
+# Generated pipeline output
+/output/
+/database_output/
+/database_output_flat/
+/database_split_output/
+/database_split_output_flat/
+/database_split_output_to_bio/
+/output_custom_data/
+/reports/
+/reports_perplexity/
+/report_gpt/
+/report_custom_gpt/
+/report_custom_perplexity/
+/report_bulk_gpt/
+/reports_bulk_perplexity/
+
+# Archive files
+*.zip
+
+# Virtual environment
+/.venv/
+activate_env.sh
+
+# Explicitly track reference data and docs (override *.json / *.log rules)
+!data/reference/
+!data/reference/**
+!docs/
+!docs/**
+
+# Claude Code layer (settings.json and tools must be versioned)
+!claude_code_agents/
+!claude_code_agents/**
+# …salvo los artefactos de Python que genera al ejecutarse
+claude_code_agents/**/__pycache__/

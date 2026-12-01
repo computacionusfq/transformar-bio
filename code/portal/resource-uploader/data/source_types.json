@@ -1,0 +1,134 @@
+[
+  {
+    "en": {
+      "type": "Agricultural crops"
+    },
+    "es": {
+      "type": "Cultivos agrÍcolas"
+    },
+    "pt": {
+      "type": "Culturas agrícolas"
+    }
+  },
+  {
+    "en": {
+      "type": "Agricultural residues"
+    },
+    "es": {
+      "type": "Residuos agrícolas"
+    },
+    "pt": {
+      "type": "Resíduos agrícolas"
+    }
+  },
+  {
+    "en": {
+      "type": "Animal residues"
+    },
+    "es": {
+      "type": "Residuos animales"
+    },
+    "pt": {
+      "type": "Resíduos animais"
+    }
+  },
+  {
+    "en": {
+      "type": "Animals"
+    },
+    "es": {
+      "type": "Animales"
+    },
+    "pt": {
+      "type": "Animais"
+    }
+  },
+  {
+    "en": {
+      "type": "Forestry crops"
+    },
+    "es": {
+      "type": "Cultivos forestales"
+    },
+    "pt": {
+      "type": "Culturas silvícolas"
+    }
+  },
+  {
+    "en": {
+      "type": "Forestry residues"
+    },
+    "es": {
+      "type": "Residuos forestales"
+    },
+    "pt": {
+      "type": "Resíduos florestais"
+    }
+  },
+  {
+    "en": {
+      "type": "Industrial residues"
+    },
+    "es": {
+      "type": "Residuos industriales"
+    },
+    "pt": {
+      "type": "Resíduos industriais"
+    }
+  },
+  {
+    "en": {
+      "type": "Marine"
+    },
+    "es": {
+      "type": "Marina"
+    },
+    "pt": {
+      "type": "Marinha"
+    }
+  },
+  {
+    "en": {
+      "type": "Microorganism"
+    },
+    "es": {
+      "type": "Microorganismo"
+    },
+    "pt": {
+      "type": "Micro-organismo"
+    }
+  },
+  {
+    "en": {
+      "type": "Municipal solid waste"
+    },
+    "es": {
+      "type": "Residuos sólidos urbanos"
+    },
+    "pt": {
+      "type": "Resíduos sólidos urbanos"
+    }
+  },
+  {
+    "en": {
+      "type": "Plants"
+    },
+    "es": {
+      "type": "Plantas"
+    },
+    "pt": {
+      "type": "Plantas"
+    }
+  },
+  {
+    "en": {
+      "type": "Sewage"
+    },
+    "es": {
+      "type": "Aguas residuales"
+    },
+    "pt": {
+      "type": "Esgotos"
+    }
+  }
+]
